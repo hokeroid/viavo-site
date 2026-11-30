@@ -773,6 +773,7 @@ footer { color: var(--muted); font-size: 12px; margin-top: 24px; }
     hideTip();
     redrawers = [];
     clear(app);
+    if (data.days === "all_time") { renderAllTime(data); return; }
     if (data.days === 0 || data.days === 1) { renderDay(data); redrawCharts(); return; }
     // VIA-581: «Неделю назад» — the seven whole days 14 to 8 days ago; the server sends only their days
     var weekAgo = data.days === "week_ago", partial = !weekAgo;
@@ -984,13 +985,35 @@ footer { color: var(--muted); font-size: 12px; margin-top: 24px; }
     redrawCharts();
   }
 
+  function renderAllTime(data) {
+    var t = data.totals;
+    app.appendChild(el("h1", { text: "Viavo · за всё время" }));
+    app.appendChild(el("p", { class: "sub", text: "Обновлено " + dayLabel(data.generated_at) + " в " + timeUtc(data.generated_at) + " UTC" }));
+    periodSwitch();
+    app.appendChild(el("h2", { text: "Пользователи и подписки" }));
+    var funnel = el("div", { class: "tiles" });
+    funnel.appendChild(plainTile("Зарегистрировались", "≥ " + fmt(t.users), "По сохранившимся данным"));
+    funnel.appendChild(plainTile("Начали триал", fmt(t.trials)));
+    funnel.appendChild(plainTile("Отменили триал", fmt(t.trial_cancelled), "Отключили продление и не перешли на оплату"));
+    funnel.appendChild(plainTile("Оплатили подписку", fmt(t.buyers), "Хотя бы одна оплата"));
+    app.appendChild(funnel);
+    app.appendChild(el("h2", { text: "Из " + fmt(t.buyers) + " оплативших" }));
+    var paid = el("div", { class: "tiles" });
+    paid.appendChild(plainTile("Активные подписчики", fmt(t.active), "Оплаченный период действует, продление включено"));
+    paid.appendChild(plainTile("Отменили подписку", fmt(t.paid_cancelled), "Отключили продление после оплаты"));
+    paid.appendChild(plainTile("Остальные", fmt(t.other_paid), "Например, оплаченный период истёк или деньги вернули"));
+    app.appendChild(paid);
+    app.appendChild(el("p", { class: "sub", text: "Каждый аккаунт учтён один раз в каждом показателе. Продления и покупки пакетов не увеличивают число покупателей подписки. Команда и тестовые аккаунты исключены." }));
+    app.appendChild(el("p", { class: "sub", text: "Регистраций могло быть больше: часть ранее удалённых аккаунтов не оставила записей. Новые удаления сохраняются в общем счётчике." }));
+  }
+
   function periodSwitch() {
     var row = el("div", { class: "row" });
     // the periods up to now, then «Неделю назад» apart (VIA-581): whole days 14 to 8 days ago, a look back
-    [[0, 1, 7, 14, 30], ["week_ago"], ["people"]].forEach(function (group) {
+    [[0, 1, 7, 14, 30], ["week_ago"], ["all_time"], ["people"]].forEach(function (group) {
       var seg = el("div", { class: "seg", role: "group", "aria-label": group[0] === "people" ? "Люди" : group[0] === "week_ago" ? "Неделю назад" : "Период" });
       group.forEach(function (d) {
-        var b = el("button", { type: "button", "aria-pressed": (d === "people" ? state.view !== "report" : state.view === "report" && d === state.days) ? "true" : "false", text: d === "people" ? "Люди" : d === "week_ago" ? "Неделю назад" : d === 0 ? "Сегодня" : d === 1 ? "Вчера" : d + " д." });
+        var b = el("button", { type: "button", "aria-pressed": (d === "people" ? state.view !== "report" : state.view === "report" && d === state.days) ? "true" : "false", text: d === "all_time" ? "За всё время" : d === "people" ? "Люди" : d === "week_ago" ? "Неделю назад" : d === 0 ? "Сегодня" : d === 1 ? "Вчера" : d + " д." });
         b.addEventListener("click", function () { if (d === "people") loadPeople(); else if (state.view !== "report" || state.days !== d) load(d); });
         seg.appendChild(b);
       });
@@ -1757,6 +1780,7 @@ footer { color: var(--muted); font-size: 12px; margin-top: 24px; }
       if (!data || data.days !== days || (days === 0
         ? !data.today || !data.same_hours_yesterday || !data.hourly || !Array.isArray(data.hourly.today) || data.hourly.today.length !== 24 || !Array.isArray(data.hourly.yesterday) || data.hourly.yesterday.length !== 24
         : days === 1 ? !data.yesterday || !Object.prototype.hasOwnProperty.call(data, "base") || !data.hourly || !Array.isArray(data.hourly.yesterday) || data.hourly.yesterday.length !== 24 || !Array.isArray(data.hourly.day_before) || data.hourly.day_before.length !== 24
+        : days === "all_time" ? !data.totals || !["users", "trials", "trial_cancelled", "buyers", "paid_cancelled", "active", "other_paid"].every(function (k) { return Number.isSafeInteger(data.totals[k]) && data.totals[k] >= 0; })
         : days === "week_ago" ? !Array.isArray(data.series) || !data.period || !data.previous || !Object.prototype.hasOwnProperty.call(data, "cohort") || (data.cohort !== null && !Array.isArray(data.cohort.drivers))
         : !Array.isArray(data.series) || !data.yesterday || !data.today || !data.period)) throw new Error("Сервер ответил не отчётом");
       state.data = data;
