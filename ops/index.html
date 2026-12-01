@@ -216,6 +216,7 @@ footer { color: var(--muted); font-size: 12px; margin-top: 24px; }
     return detail ? label + " (" + detail + ")" : label;
   }
   function deviceFailures(r) { var d = r.quality.device; return d ? d.failed + d.partial : 0; }
+  function lostTurns(r) { return sum(r.quality.errors.filter(function (e) { return e.error_type === "turn_lost"; }), function (e) { return e.n; }); }
   function deviceRows(r) {
     var d = r.quality.device;
     return d ? d.by_action.map(function (a) {
@@ -809,6 +810,7 @@ footer { color: var(--muted); font-size: 12px; margin-top: 24px; }
       ["Пуши, дошло", period.pushes.delivered, prev && prev.pushes.delivered],
       ["Пуши, открыто", period.pushes.opened, prev && prev.pushes.opened],
       ["Ошибки", errorsOf(period), prev && errorsOf(prev), false],
+      ["Оборванные ходы", lostTurns(period), prev && lostTurns(prev), false],
       ["Сбои на телефоне", deviceFailures(period), prev && deviceFailures(prev), false]
     ].forEach(function (v) { tiles.appendChild(tile(v[0], v[1], prev ? v[2] : undefined, null, v[3], "previous")); });
     app.appendChild(tiles);
@@ -1003,7 +1005,15 @@ footer { color: var(--muted); font-size: 12px; margin-top: 24px; }
     paid.appendChild(plainTile("Отменили подписку", fmt(t.paid_cancelled), "Отключили продление после оплаты"));
     paid.appendChild(plainTile("Остальные", fmt(t.other_paid), "Например, оплаченный период истёк или деньги вернули"));
     app.appendChild(paid);
-    app.appendChild(el("p", { class: "sub", text: "Каждый аккаунт учтён один раз в каждом показателе. Продления и покупки пакетов не увеличивают число покупателей подписки. Команда и тестовые аккаунты исключены." }));
+    if (t.subscription_payments !== undefined) {
+      app.appendChild(el("h2", { text: "Оплаты" }));
+      var payments = el("div", { class: "tiles" });
+      payments.appendChild(plainTile("Оплат подписки", fmt(t.subscription_payments), "Каждый оплаченный период отдельно: первая оплата и каждое продление"));
+      if (t.subscription_refunds) payments.appendChild(plainTile("Возвраты подписки", fmt(t.subscription_refunds), "Деньги вернули через Apple"));
+      payments.appendChild(plainTile("Покупки пакетов", fmt(t.pack_purchases), t.pack_refunds ? "Из них возвращено " + fmt(t.pack_refunds) : null));
+      app.appendChild(payments);
+    }
+    app.appendChild(el("p", { class: "sub", text: "В пользователях и подписках каждый аккаунт учтён один раз: продления и пакеты не увеличивают число покупателей. В оплатах считается каждый платёж. Команда и тестовые аккаунты исключены." }));
     app.appendChild(el("p", { class: "sub", text: "Регистраций могло быть больше: часть ранее удалённых аккаунтов не оставила записей. Новые удаления сохраняются в общем счётчике." }));
   }
 
@@ -1359,6 +1369,7 @@ footer { color: var(--muted); font-size: 12px; margin-top: 24px; }
       ["Пуши, дошло", td.pushes.delivered, todayMode ? prev.pushes.delivered : base.pushes_delivered],
       ["Пуши, открыто", td.pushes.opened, todayMode ? prev.pushes.opened : base.pushes_opened],
       ["Ошибки", errors(td), todayMode ? errors(prev) : base.errors, false],
+      ["Оборванные ходы", lostTurns(td), todayMode ? lostTurns(prev) : base.lost_turns, false],
       ["Сбои на телефоне", deviceFailures(td), todayMode ? deviceFailures(prev) : base.device_failures, false]
     ].forEach(function (v) { tiles.appendChild(tile(v[0], v[1], v[2], null, v[3], todayMode)); });
     app.appendChild(tiles);
