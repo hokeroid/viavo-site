@@ -26,7 +26,7 @@
    "title": "Mobitel u ruci povećava rizik od sudara i do 12 puta.",
    "sub": "Koliko je puta rizik od sudara veći nego pri pažljivoj vožnji:",
    "fix": "Nazivaš glasom, po imenu, pa broj ne biraš rukom. Poruke se čitaju naglas, a odgovaraš glasom (iOS 27).",
-   "handsfree": "U naknadnoj analizi istih podataka o vožnji telefoniranje bez ruku nije bilo povezano s većim rizikom od sudara."
+   "handsfree": "Ponovna analiza istih podataka, objavljena 2019. godine, odvojila je držanje mobitela od razgovora: sam razgovor, bilo s mobitelom u ruci, bilo bez ruku, nije bio povezan s većim rizikom od sudara, dok je držanje mobitela u ruci bilo povezano s otprilike dvostruko većim rizikom."
   },
   "tiles": [
    {
@@ -52,7 +52,7 @@
   "riskTitle": "Mobitel u ruci umnožava rizik",
   "riskLead": "U jednom američkom istraživanju snimana je svakodnevna vožnja više od 3.500 ljudi, a trenutci prije sudara uspoređeni su s pažljivom vožnjom. Najveći rizik nose radnje koje odvlače pogled s ceste.[[dingus]] Europski opservatorij za sigurnost cestovnog prometa navodi podatke tog istraživanja o biranju broja i pisanju poruka.[[erso]]",
   "riskCaption": "Koliko je puta rizik od sudara veći nego pri pažljivoj vožnji.[[dingus]]",
-  "riskHandsfree": "U naknadnoj analizi istih podataka o vožnji telefoniranje bez ruku nije bilo povezano s većim rizikom od sudara.[[dingus19]]",
+  "riskHandsfree": "Ponovna analiza istih podataka, objavljena 2019. godine, odvojila je držanje mobitela od razgovora.[[dingus19]] Sam razgovor, bilo s mobitelom u ruci, bilo bez ruku, nije bio povezan s većim rizikom od sudara, dok je držanje mobitela u ruci bilo povezano s otprilike dvostruko većim rizikom.[[erso]]",
   "riskFix": {
    "talk": "Viavo pokreće poziv, a ti razgovaraš preko zvučnika automobila. Mobitel ostaje odložen.",
    "reach": "Mobitel ostaje gdje jest: sve počinje jednim gumbom na zaslonu automobila.",

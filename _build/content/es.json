@@ -1,7 +1,7 @@
 {
  "meta": {
   "title": "Asistente de voz para CarPlay en español | Viavo",
-  "description": "Toca Viavo y di «Llévame a casa y para en una gasolinera». La ruta se abre en tu aplicación de navegación. También puedes llamar a un contacto o poner una emisora por su nombre.",
+  "description": "Toca Viavo y di «Llévame a casa y para en una gasolinera». La ruta se abre en tu aplicación de navegación. También puedes llamar a un contacto o preguntar si hay algo nuevo en tus chats.",
   "ogTitle": "Asistente de voz para CarPlay en español | Viavo"
  },
  "qo": "«",
@@ -13,7 +13,7 @@
  "eyebrow": "Asistente de IA para CarPlay",
  "h1a": "Asistente de voz para CarPlay",
  "h1b": "en español",
- "sub": "Toca Viavo y di «Llévame a casa y para en una gasolinera». La ruta se abre en tu aplicación de navegación. También puedes llamar a un contacto o poner una emisora por su nombre.",
+ "sub": "Toca Viavo y di «Llévame a casa y para en una gasolinera». La ruta se abre en tu aplicación de navegación. También puedes llamar a un contacto o preguntar si hay algo nuevo en tus chats.",
  "demoLabel": "Ver ejemplos de comandos",
  "heroAlt": "Viavo en la pantalla de CarPlay",
  "bandPre": "Siri no habla ",
@@ -67,7 +67,6 @@
    "Música y sonido",
    [
     "Apple Music, Spotify, YouTube Music, Amazon Music, Deezer",
-    "Radio en directo por nombre de emisora o frecuencia",
     "Qué canción suena en la radio",
     "Podcasts en Apple Podcasts"
    ],
@@ -181,7 +180,7 @@
  "faqItems": [
   [
    "¿En qué se diferencia Viavo de ChatGPT o Gemini en CarPlay?",
-   "ChatGPT y Gemini en CarPlay están pensados para conversar. Viavo, además, hace lo que le pides: llama a un contacto, también por WhatsApp, lee los mensajes nuevos de WhatsApp y SMS y envía la respuesta que le dictas (desde iOS 27), pone música o una emisora de radio y, con una sola frase, abre en tu app de navegación una ruta con parada o un lugar en el camino."
+   "ChatGPT y Gemini en CarPlay están pensados para conversar. Viavo, además, hace lo que le pides: llama a un contacto, también por WhatsApp, lee los mensajes nuevos de WhatsApp y SMS y envía la respuesta que le dictas (desde iOS 27), pone música y, con una sola frase, abre en tu app de navegación una ruta con parada o un lugar en el camino."
   ],
   [
    "¿Qué idiomas habla Viavo?",
@@ -205,7 +204,7 @@
   ],
   [
    "¿Con qué apps funciona?",
-   "Apple Maps, Google Maps y Waze; Apple Music, Spotify, YouTube Music, Amazon Music, Deezer y Apple Podcasts; Simple Radio, TuneIn y iHeartRadio; WhatsApp, Viber, SMS, Telegram y Slack; correo de Gmail, iCloud y Yahoo; HomeKit, Calendario y Recordatorios. También abre otras apps con solo decir su nombre."
+   "Apple Maps, Google Maps y Waze; Apple Music, Spotify, YouTube Music, Amazon Music, Deezer y Apple Podcasts; WhatsApp, Viber, SMS, Telegram y Slack; correo de Gmail, iCloud y Yahoo; HomeKit, Calendario y Recordatorios. También abre otras apps con solo decir su nombre."
   ],
   [
    "¿Cuánto cuesta?",

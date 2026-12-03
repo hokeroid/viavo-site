@@ -26,7 +26,7 @@
    "title": "S telefonom v roki je verjetnost nesreče do 12-krat večja.",
    "sub": "Kolikokrat večja je verjetnost nesreče kot pri pozorni vožnji:",
    "fix": "Kličete po imenu, z glasom, zato številke ne izbirate ročno. Sporočila slišite na glas, odgovor pa narekujete (iOS 27).",
-   "handsfree": "V nadaljnji analizi istih podatkov o vožnji prostoročno telefoniranje ni bilo povezano z večjim tveganjem za nesrečo."
+   "handsfree": "Ponovna analiza istih podatkov, objavljena leta 2019, je ločila držanje telefona od pogovora: sam pogovor, bodisi s telefonom v roki bodisi prostoročno, ni bil povezan z večjim tveganjem za nesrečo, držanje telefona v roki pa je bilo povezano s približno dvakrat večjim tveganjem."
   },
   "tiles": [
    {
@@ -52,7 +52,7 @@
   "riskTitle": "Telefon v roki pomnoži tveganje",
   "riskLead": "V ameriški raziskavi so posneli vsakdanjo vožnjo več kot 3500 ljudi in trenutke pred nesrečami primerjali s pozorno vožnjo. Največje tveganje prinašajo opravila, ki odvrnejo pogled s ceste.[[dingus]] Evropski observatorij za varnost v cestnem prometu navaja podatke iste raziskave o izbiranju številke in tipkanju sporočil.[[erso]]",
   "riskCaption": "Kolikokrat večja je verjetnost nesreče kot pri pozorni vožnji.[[dingus]]",
-  "riskHandsfree": "V nadaljnji analizi istih podatkov o vožnji prostoročno telefoniranje ni bilo povezano z večjim tveganjem za nesrečo.[[dingus19]]",
+  "riskHandsfree": "Ponovna analiza istih podatkov, objavljena leta 2019, je ločila držanje telefona od pogovora.[[dingus19]] Sam pogovor, bodisi s telefonom v roki bodisi prostoročno, ni bil povezan z večjim tveganjem za nesrečo, držanje telefona v roki pa je bilo povezano s približno dvakrat večjim tveganjem.[[erso]]",
   "riskFix": {
    "talk": "Viavo vzpostavi klic, vi pa govorite prek zvočnikov avtomobila. Telefon ostane odložen.",
    "reach": "Telefon ostane, kjer je: vse se začne z enim gumbom na zaslonu avtomobila.",

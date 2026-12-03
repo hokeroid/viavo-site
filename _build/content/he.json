@@ -1,7 +1,7 @@
 {
  "meta": {
   "title": "עוזר קולי ל־CarPlay בעברית | Viavo",
-  "description": "מקישים על Viavo ואומרים ״קח אותי הביתה עם עצירה בתחנת דלק״. המסלול נפתח באפליקציית הניווט. אפשר גם להתקשר לאיש קשר או להפעיל תחנת רדיו לפי שמה.",
+  "description": "מקישים על Viavo ואומרים ״קח אותי הביתה עם עצירה בתחנת דלק״. המסלול נפתח באפליקציית הניווט. אפשר גם להתקשר לאיש קשר או לשאול מה חדש בצ׳אטים שלך.",
   "ogTitle": "עוזר קולי ל־CarPlay בעברית | Viavo"
  },
  "qo": "\"",
@@ -13,7 +13,7 @@
  "eyebrow": "עוזר AI ל-CarPlay",
  "h1a": "עוזר קולי ל־CarPlay",
  "h1b": "בעברית",
- "sub": "מקישים על Viavo ואומרים ״קח אותי הביתה עם עצירה בתחנת דלק״. המסלול נפתח באפליקציית הניווט. אפשר גם להתקשר לאיש קשר או להפעיל תחנת רדיו לפי שמה.",
+ "sub": "מקישים על Viavo ואומרים ״קח אותי הביתה עם עצירה בתחנת דלק״. המסלול נפתח באפליקציית הניווט. אפשר גם להתקשר לאיש קשר או לשאול מה חדש בצ׳אטים שלך.",
  "demoLabel": "דוגמאות לפקודות קוליות",
  "heroAlt": "Viavo על מסך CarPlay",
  "bandPre": "Siri לא מדברת ",
@@ -67,7 +67,6 @@
    "מוזיקה ושמע",
    [
     "Apple Music, \u200fSpotify, \u200fYouTube Music, \u200fAmazon Music ו-Deezer",
-    "רדיו בשידור חי לפי שם התחנה או התדר",
     "זיהוי השיר שמתנגן ברדיו",
     "פודקאסטים ב-Apple Podcasts"
    ],
@@ -181,7 +180,7 @@
  "faqItems": [
   [
    "במה Viavo שונה מ-ChatGPT או מ-Gemini ב-CarPlay?",
-   "ChatGPT ו-Gemini ב-CarPlay נועדו לשיחה. Viavo גם עושה את מה שאומרים לו: מתקשר לאיש קשר, גם ב-WhatsApp, מקריא הודעות WhatsApp ו-SMS חדשות ושולח תשובה בהכתבה (ב-iOS 27), מנגן מוזיקה או תחנת רדיו, ומתוך משפט אחד פותח באפליקציית הניווט שלך מסלול עם עצירה או מקום לאורך הדרך."
+   "ChatGPT ו-Gemini ב-CarPlay נועדו לשיחה. Viavo גם עושה את מה שאומרים לו: מתקשר לאיש קשר, גם ב-WhatsApp, מקריא הודעות WhatsApp ו-SMS חדשות ושולח תשובה בהכתבה (ב-iOS 27), מנגן מוזיקה, ומתוך משפט אחד פותח באפליקציית הניווט שלך מסלול עם עצירה או מקום לאורך הדרך."
   ],
   [
    "באילו שפות Viavo מדבר?",
@@ -205,7 +204,7 @@
   ],
   [
    "עם אילו אפליקציות Viavo עובד?",
-   "Apple Maps, \u200fGoogle Maps ו-Waze; \u200fApple Music, \u200fSpotify, \u200fYouTube Music, \u200fAmazon Music, \u200fDeezer ו-Apple Podcasts; \u200fSimple Radio, \u200fTuneIn ו-iHeartRadio; \u200fWhatsApp, \u200fViber, \u200fSMS, \u200fTelegram ו-Slack; דואר ב-Gmail, ב-iCloud וב-Yahoo; \u200fHomeKit, לוח שנה ותזכורות. Viavo גם פותח אפליקציות אחרות לפי השם."
+   "Apple Maps, \u200fGoogle Maps ו-Waze; \u200fApple Music, \u200fSpotify, \u200fYouTube Music, \u200fAmazon Music, \u200fDeezer ו-Apple Podcasts; \u200fWhatsApp, \u200fViber, \u200fSMS, \u200fTelegram ו-Slack; דואר ב-Gmail, ב-iCloud וב-Yahoo; \u200fHomeKit, לוח שנה ותזכורות. Viavo גם פותח אפליקציות אחרות לפי השם."
   ],
   [
    "כמה זה עולה?",

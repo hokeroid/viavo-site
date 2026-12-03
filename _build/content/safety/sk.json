@@ -26,7 +26,7 @@
    "title": "S telefónom v ruke je nehoda až 12-krát pravdepodobnejšia.",
    "sub": "Koľkokrát je nehoda pravdepodobnejšia v porovnaní s pozornou jazdou:",
    "fix": "Voláte hlasom podľa mena, takže nič nevytáčate ručne. Správy vám Viavo prečíta nahlas a vy na ne odpoviete hlasom (iOS 27).",
-   "handsfree": "V nadväzujúcej analýze tých istých údajov z jázd nebolo telefonovanie cez hands-free spojené s vyšším rizikom nehody."
+   "handsfree": "Nová analýza tých istých údajov, publikovaná v roku 2019, oddelila držanie telefónu od hovoru: samotný hovor, či už s telefónom v ruke, alebo cez hands-free, nebol spojený s vyšším rizikom nehody, zatiaľ čo držanie telefónu v ruke bolo spojené približne s dvojnásobným rizikom."
   },
   "tiles": [
    {
@@ -52,7 +52,7 @@
   "riskTitle": "Telefón v ruke násobí riziko",
   "riskLead": "Americká štúdia zaznamenávala bežnú jazdu viac ako 3 500 ľudí a porovnávala chvíle pred nehodami s pozornou jazdou. Najvyššie riziko predstavujú činnosti, pri ktorých spúšťate oči z cesty.[[dingus]] Na tú istú štúdiu sa pri vytáčaní čísla a písaní správ odvoláva aj Európske observatórium bezpečnosti cestnej premávky.[[erso]]",
   "riskCaption": "Koľkokrát je nehoda pravdepodobnejšia v porovnaní s pozornou jazdou.[[dingus]]",
-  "riskHandsfree": "V nadväzujúcej analýze tých istých údajov z jázd nebolo telefonovanie cez hands-free spojené s vyšším rizikom nehody.[[dingus19]]",
+  "riskHandsfree": "Nová analýza tých istých údajov, publikovaná v roku 2019, oddelila držanie telefónu od hovoru.[[dingus19]] Samotný hovor, či už s telefónom v ruke, alebo cez hands-free, nebol spojený s vyšším rizikom nehody, zatiaľ čo držanie telefónu v ruke bolo spojené približne s dvojnásobným rizikom.[[erso]]",
   "riskFix": {
    "talk": "Viavo hovor spustí a vy rozprávate cez reproduktory auta. Telefón zostáva odložený.",
    "reach": "Telefón zostáva tam, kde je: všetko začína jedným tlačidlom na obrazovke auta.",

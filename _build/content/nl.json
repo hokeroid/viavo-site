@@ -1,7 +1,7 @@
 {
  "meta": {
   "title": "Spraakassistent voor CarPlay in het Nederlands | Viavo",
-  "description": "Tik op Viavo en zeg ‘Breng me naar huis met een tussenstop bij een tankstation’. De route opent in je navigatie-app. Je kunt ook een contact bellen of een radiozender aanzetten door de naam te noemen.",
+  "description": "Tik op Viavo en zeg ‘Breng me naar huis met een tussenstop bij een tankstation’. De route opent in je navigatie-app. Je kunt ook een contact bellen of vragen wat er nieuw is in je chats.",
   "ogTitle": "Spraakassistent voor CarPlay in het Nederlands | Viavo"
  },
  "qo": "„",
@@ -13,7 +13,7 @@
  "eyebrow": "AI-assistent voor CarPlay",
  "h1a": "Spraakassistent voor CarPlay",
  "h1b": "in het Nederlands",
- "sub": "Tik op Viavo en zeg ‘Breng me naar huis met een tussenstop bij een tankstation’. De route opent in je navigatie-app. Je kunt ook een contact bellen of een radiozender aanzetten door de naam te noemen.",
+ "sub": "Tik op Viavo en zeg ‘Breng me naar huis met een tussenstop bij een tankstation’. De route opent in je navigatie-app. Je kunt ook een contact bellen of vragen wat er nieuw is in je chats.",
  "demoLabel": "Bekijk voorbeeldopdrachten",
  "heroAlt": "Viavo op een CarPlay-scherm",
  "bandPre": "Siri spreekt geen ",
@@ -67,7 +67,6 @@
    "Muziek en geluid",
    [
     "Apple Music, Spotify, YouTube Music, Amazon Music, Deezer",
-    "Liveradio op zendernaam of frequentie",
     "Welk nummer er op de radio speelt",
     "Podcasts in Apple Podcasts"
    ],
@@ -181,7 +180,7 @@
  "faqItems": [
   [
    "Wat is het verschil tussen Viavo en ChatGPT of Gemini in CarPlay?",
-   "ChatGPT en Gemini in CarPlay zijn gemaakt om mee te praten. Viavo doet ook echt wat je zegt: het belt een contact, ook via WhatsApp, leest nieuwe WhatsApp-berichten en sms’jes voor en verstuurt je ingesproken antwoord (vanaf iOS 27), speelt muziek of een radiozender af en opent met één zin een route met een tussenstop, of een plek onderweg, in je navigatie-app."
+   "ChatGPT en Gemini in CarPlay zijn gemaakt om mee te praten. Viavo doet ook echt wat je zegt: het belt een contact, ook via WhatsApp, leest nieuwe WhatsApp-berichten en sms’jes voor en verstuurt je ingesproken antwoord (vanaf iOS 27), speelt muziek af en opent met één zin een route met een tussenstop, of een plek onderweg, in je navigatie-app."
   ],
   [
    "Welke talen spreekt Viavo?",
@@ -205,7 +204,7 @@
   ],
   [
    "Met welke apps werkt Viavo?",
-   "Apple Maps, Google Maps en Waze; Apple Music, Spotify, YouTube Music, Amazon Music, Deezer en Apple Podcasts; Simple Radio, TuneIn en iHeartRadio; WhatsApp, Viber, sms, Telegram en Slack; e-mail van Gmail, iCloud en Yahoo; HomeKit, Agenda en Herinneringen. Andere apps opent Viavo op naam."
+   "Apple Maps, Google Maps en Waze; Apple Music, Spotify, YouTube Music, Amazon Music, Deezer en Apple Podcasts; WhatsApp, Viber, sms, Telegram en Slack; e-mail van Gmail, iCloud en Yahoo; HomeKit, Agenda en Herinneringen. Andere apps opent Viavo op naam."
   ],
   [
    "Wat kost het?",

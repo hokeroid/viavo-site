@@ -1,7 +1,7 @@
 {
  "meta": {
   "title": "Glasovni asistent za CarPlay na hrvatskom | Viavo",
-  "description": "Dodirni Viavo i reci „Vodi me kući uz stajanje na benzinskoj postaji”. Ruta će se otvoriti u tvojoj navigaciji. Možeš i nazvati kontakt ili pustiti radijsku postaju po imenu.",
+  "description": "Dodirni Viavo i reci „Vodi me kući uz stajanje na benzinskoj postaji”. Ruta će se otvoriti u tvojoj navigaciji. Možeš i nazvati kontakt ili pitati što ima novo u porukama.",
   "ogTitle": "Glasovni asistent za CarPlay na hrvatskom | Viavo"
  },
  "qo": "„",
@@ -13,7 +13,7 @@
  "eyebrow": "AI asistent za CarPlay",
  "h1a": "Glasovni asistent za CarPlay",
  "h1b": "na hrvatskom",
- "sub": "Dodirni Viavo i reci „Vodi me kući uz stajanje na benzinskoj postaji”. Ruta će se otvoriti u tvojoj navigaciji. Možeš i nazvati kontakt ili pustiti radijsku postaju po imenu.",
+ "sub": "Dodirni Viavo i reci „Vodi me kući uz stajanje na benzinskoj postaji”. Ruta će se otvoriti u tvojoj navigaciji. Možeš i nazvati kontakt ili pitati što ima novo u porukama.",
  "demoLabel": "Pogledaj primjere naredbi",
  "heroAlt": "Viavo na zaslonu CarPlaya",
  "bandPre": "Siri ne govori ",
@@ -67,7 +67,6 @@
    "Glazba i zvuk",
    [
     "Apple Music, Spotify, YouTube Music, Amazon Music, Deezer",
-    "Radio uživo po nazivu postaje ili frekvenciji",
     "Koja pjesma svira na radiju",
     "Podcasti u aplikaciji Apple Podcasts"
    ],
@@ -181,7 +180,7 @@
  "faqItems": [
   [
    "Po čemu se Viavo razlikuje od ChatGPT-a ili Geminija u CarPlayu?",
-   "ChatGPT i Gemini u CarPlayu stvoreni su za razgovor. Viavo ono što kažeš i obavi: nazove kontakt, i preko WhatsAppa, naglas pročita nove poruke iz WhatsAppa i SMS-ove te na njih odgovori glasom (na iOS-u 27), pusti glazbu ili radiopostaju, a iz jedne rečenice otvori u tvojoj navigaciji rutu s usputnim zaustavljanjem ili mjesto uz put."
+   "ChatGPT i Gemini u CarPlayu stvoreni su za razgovor. Viavo ono što kažeš i obavi: nazove kontakt, i preko WhatsAppa, naglas pročita nove poruke iz WhatsAppa i SMS-ove te na njih odgovori glasom (na iOS-u 27), pusti glazbu, a iz jedne rečenice otvori u tvojoj navigaciji rutu s usputnim zaustavljanjem ili mjesto uz put."
   ],
   [
    "Koje jezike Viavo govori?",
@@ -205,7 +204,7 @@
   ],
   [
    "S kojim aplikacijama radi?",
-   "Apple Maps, Google Maps i Waze; Apple Music, Spotify, YouTube Music, Amazon Music, Deezer i Apple Podcasts; Simple Radio, TuneIn i iHeartRadio; WhatsApp, Viber, SMS, Telegram i Slack; e-pošta Gmail, iCloud i Yahoo; HomeKit, Kalendar i Podsjetnici. Otvara i druge aplikacije po nazivu."
+   "Apple Maps, Google Maps i Waze; Apple Music, Spotify, YouTube Music, Amazon Music, Deezer i Apple Podcasts; WhatsApp, Viber, SMS, Telegram i Slack; e-pošta Gmail, iCloud i Yahoo; HomeKit, Kalendar i Podsjetnici. Otvara i druge aplikacije po nazivu."
   ],
   [
    "Koliko košta?",

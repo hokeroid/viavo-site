@@ -40,8 +40,7 @@ Tap one button on the car screen and say it the way you'd say it to a person, in
 | Route in Apple Maps, Google Maps or Waze, with a stop on the way | No | Yes: "Take me home with a stop for petrol" |
 | Places on the way with ratings and opening hours | No | Yes: "A good restaurant on the way, in about an hour" |
 | Travel time with traffic | No | Yes: "Will I get to work by nine?" |
-| Music in Apple Music, Spotify, YouTube Music, Amazon Music, Deezer | No | Yes: an artist, an album, a playlist or a mood |
-| Live radio by name or frequency | No | Yes, in Apple Music, Simple Radio, TuneIn or iHeartRadio |
+| Music in Apple Music, Spotify, YouTube Music, Amazon Music, Deezer | No | Yes, for example “Play something for the road” |
 | Call a contact | No | Yes, on iOS 27 also inside WhatsApp: "Call Anna on WhatsApp" |
 | SMS | No | On iOS 27: new messages read aloud, a reply by voice, a text to anyone in your contacts. Earlier iOS: the message opens ready on your phone |
 | WhatsApp | — | On iOS 27: new messages read aloud, a reply by voice, calls from the car screen. Earlier iOS: the message opens ready on your phone |

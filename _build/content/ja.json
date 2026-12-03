@@ -1,7 +1,7 @@
 {
  "meta": {
   "title": "CarPlayで使える日本語の音声アシスタント | Viavo",
-  "description": "Viavoをタップして「ガソリンスタンドに寄ってから家に帰りたい」と話すと、ナビアプリに経由地を含むルートが開きます。連絡先に電話をかけたり、局名を指定してラジオを流したりすることもできます。",
+  "description": "Viavoをタップして「ガソリンスタンドに寄ってから家に帰りたい」と話すと、ナビアプリに経由地を含むルートが開きます。連絡先に電話をかけたり、チャットの新着を聞いたりすることもできます。",
   "ogTitle": "CarPlayで使える日本語の音声アシスタント | Viavo"
  },
  "qo": "「",
@@ -13,7 +13,7 @@
  "eyebrow": "CarPlay対応のAIアシスタント",
  "h1a": "CarPlayで使える",
  "h1b": "日本語の音声アシスタント",
- "sub": "Viavoをタップして「ガソリンスタンドに寄ってから家に帰りたい」と話すと、ナビアプリに経由地を含むルートが開きます。連絡先に電話をかけたり、局名を指定してラジオを流したりすることもできます。",
+ "sub": "Viavoをタップして「ガソリンスタンドに寄ってから家に帰りたい」と話すと、ナビアプリに経由地を含むルートが開きます。連絡先に電話をかけたり、チャットの新着を聞いたりすることもできます。",
  "demoLabel": "音声操作の例を見る",
  "heroAlt": "CarPlayの画面に表示されたViavo",
  "bandPre": "Siriは",
@@ -67,7 +67,6 @@
    "音楽と聴きもの",
    [
     "Apple Music、Spotify、YouTube Music、Amazon Music、Deezer",
-    "局名や周波数で、ラジオの生放送",
     "ラジオで流れている曲の名前",
     "Apple Podcastsでポッドキャスト"
    ],
@@ -181,7 +180,7 @@
  "faqItems": [
   [
    "CarPlayのChatGPTやGeminiと、Viavoはどう違いますか？",
-   "CarPlayのChatGPTやGeminiは、会話のためのアプリです。Viavoは会話に加えて、話した内容を実行します。連絡先に電話をかけ（WhatsApp通話も可能）、WhatsAppとSMSの新着メッセージを読み上げ、話した内容で返信し（iOS 27）、音楽やラジオ局を再生します。ひと言で、立ち寄り先を入れたルートやルート沿いのスポットを、いつものナビアプリで開きます。"
+   "CarPlayのChatGPTやGeminiは、会話のためのアプリです。Viavoは会話に加えて、話した内容を実行します。連絡先に電話をかけ（WhatsApp通話も可能）、WhatsAppとSMSの新着メッセージを読み上げ、話した内容で返信し（iOS 27）、音楽を再生します。ひと言で、立ち寄り先を入れたルートやルート沿いのスポットを、いつものナビアプリで開きます。"
   ],
   [
    "Viavoは何語に対応していますか？",
@@ -205,7 +204,7 @@
   ],
   [
    "どのアプリと連携しますか？",
-   "ナビはApple Maps、Google Maps、Waze。音楽とポッドキャストはApple Music、Spotify、YouTube Music、Amazon Music、Deezer、Apple Podcasts。ラジオはSimple Radio、TuneIn、iHeartRadio。メッセージはWhatsApp、Viber、SMS、Telegram、Slack。メールはGmail、iCloud、Yahoo。さらにHomeKit、カレンダー、リマインダー。ほかのアプリも、名前を言えば開きます。"
+   "ナビはApple Maps、Google Maps、Waze。音楽とポッドキャストはApple Music、Spotify、YouTube Music、Amazon Music、Deezer、Apple Podcasts。メッセージはWhatsApp、Viber、SMS、Telegram、Slack。メールはGmail、iCloud、Yahoo。さらにHomeKit、カレンダー、リマインダー。ほかのアプリも、名前を言えば開きます。"
   ],
   [
    "料金はいくらですか？",

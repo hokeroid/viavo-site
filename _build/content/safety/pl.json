@@ -26,7 +26,7 @@
    "title": "Z telefonem w ręce ryzyko wypadku jest do 12 razy większe.",
    "sub": "Ile razy większe jest ryzyko wypadku w porównaniu z uważną jazdą:",
    "fix": "Dzwonisz głosem, po imieniu, więc nie wybierasz numeru ręcznie. Wiadomości są czytane na głos, a Ty odpowiadasz na nie głosem (iOS 27).",
-   "handsfree": "W kolejnej analizie tych samych danych o jeździe rozmowa przez zestaw głośnomówiący nie wiązała się z wyższym ryzykiem wypadku."
+   "handsfree": "W ponownej analizie tych samych danych, opublikowanej w 2019 roku, oddzielono trzymanie telefonu od rozmowy: sama rozmowa, czy to z telefonem w ręce, czy przez zestaw głośnomówiący, nie wiązała się z wyższym ryzykiem wypadku, natomiast trzymanie telefonu w ręce wiązało się z około dwukrotnie wyższym ryzykiem."
   },
   "tiles": [
    {
@@ -52,7 +52,7 @@
   "riskTitle": "Telefon w ręce mnoży ryzyko",
   "riskLead": "W amerykańskim badaniu zarejestrowano codzienną jazdę ponad 3500 osób i porównano chwile przed wypadkami z uważną jazdą. Najwyższe ryzyko niosą czynności, które odrywają wzrok od drogi.[[dingus]] Europejskie Obserwatorium Bezpieczeństwa Ruchu Drogowego przytacza dane z tego badania dotyczące wybierania numeru i pisania wiadomości.[[erso]]",
   "riskCaption": "Ile razy większe jest ryzyko wypadku w porównaniu z uważną jazdą.[[dingus]]",
-  "riskHandsfree": "W kolejnej analizie tych samych danych o jeździe rozmowa przez zestaw głośnomówiący nie wiązała się z wyższym ryzykiem wypadku.[[dingus19]]",
+  "riskHandsfree": "W ponownej analizie tych samych danych, opublikowanej w 2019 roku, oddzielono trzymanie telefonu od rozmowy.[[dingus19]] Sama rozmowa, czy to z telefonem w ręce, czy przez zestaw głośnomówiący, nie wiązała się z wyższym ryzykiem wypadku, natomiast trzymanie telefonu w ręce wiązało się z około dwukrotnie wyższym ryzykiem.[[erso]]",
   "riskFix": {
    "talk": "Viavo nawiązuje połączenie, a Ty rozmawiasz przez głośniki samochodu. Telefon zostaje na miejscu.",
    "reach": "Telefon zostaje tam, gdzie jest: wszystko zaczyna się od jednego przycisku na ekranie samochodu.",

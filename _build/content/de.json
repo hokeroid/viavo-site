@@ -1,7 +1,7 @@
 {
  "meta": {
   "title": "Sprachassistent für CarPlay auf Deutsch | Viavo",
-  "description": "Tippe auf Viavo und sag „Bring mich nach Hause, mit einem Stopp an der Tankstelle“. Die Route öffnet sich in deiner Navi-App. Du kannst auch einen Kontakt anrufen oder einen Radiosender einschalten.",
+  "description": "Tippe auf Viavo und sag „Bring mich nach Hause, mit einem Stopp an der Tankstelle“. Die Route öffnet sich in deiner Navi-App. Du kannst auch einen Kontakt anrufen oder fragen, was es Neues in den Chats gibt.",
   "ogTitle": "Sprachassistent für CarPlay auf Deutsch | Viavo"
  },
  "qo": "„",
@@ -13,7 +13,7 @@
  "eyebrow": "KI-Assistent für CarPlay",
  "h1a": "Sprachassistent für CarPlay",
  "h1b": "auf Deutsch",
- "sub": "Tippe auf Viavo und sag „Bring mich nach Hause, mit einem Stopp an der Tankstelle“. Die Route öffnet sich in deiner Navi-App. Du kannst auch einen Kontakt anrufen oder einen Radiosender einschalten.",
+ "sub": "Tippe auf Viavo und sag „Bring mich nach Hause, mit einem Stopp an der Tankstelle“. Die Route öffnet sich in deiner Navi-App. Du kannst auch einen Kontakt anrufen oder fragen, was es Neues in den Chats gibt.",
  "demoLabel": "Sprachbefehle ausprobieren",
  "heroAlt": "Viavo auf einem CarPlay-Display",
  "bandPre": "Siri spricht kein ",
@@ -67,7 +67,6 @@
    "Musik und Audio",
    [
     "Apple Music, Spotify, YouTube Music, Amazon Music, Deezer",
-    "Live-Radio nach Sendername oder Frequenz",
     "Welcher Song gerade im Radio läuft",
     "Podcasts in Apple Podcasts"
    ],
@@ -181,7 +180,7 @@
  "faqItems": [
   [
    "Was unterscheidet Viavo von ChatGPT oder Gemini in CarPlay?",
-   "ChatGPT und Gemini sind in CarPlay fürs Gespräch gemacht. Viavo setzt auch um, was du sagst: Es ruft einen Kontakt an, auch über WhatsApp, liest neue WhatsApp-Nachrichten und SMS vor und schickt deine gesprochene Antwort (ab iOS 27), spielt Musik oder einen Radiosender und öffnet mit einem einzigen Satz eine Route mit Zwischenstopp oder einen Ort unterwegs in deinem Navi."
+   "ChatGPT und Gemini sind in CarPlay fürs Gespräch gemacht. Viavo setzt auch um, was du sagst: Es ruft einen Kontakt an, auch über WhatsApp, liest neue WhatsApp-Nachrichten und SMS vor und schickt deine gesprochene Antwort (ab iOS 27), spielt Musik und öffnet mit einem einzigen Satz eine Route mit Zwischenstopp oder einen Ort unterwegs in deinem Navi."
   ],
   [
    "Welche Sprachen spricht Viavo?",
@@ -205,7 +204,7 @@
   ],
   [
    "Mit welchen Apps funktioniert Viavo?",
-   "Apple Maps, Google Maps und Waze; Apple Music, Spotify, YouTube Music, Amazon Music, Deezer und Apple Podcasts; Simple Radio, TuneIn und iHeartRadio; WhatsApp, Viber, SMS, Telegram und Slack; E-Mail von Gmail, iCloud und Yahoo; HomeKit, Kalender und Erinnerungen. Andere Apps öffnet Viavo, wenn du ihren Namen sagst."
+   "Apple Maps, Google Maps und Waze; Apple Music, Spotify, YouTube Music, Amazon Music, Deezer und Apple Podcasts; WhatsApp, Viber, SMS, Telegram und Slack; E-Mail von Gmail, iCloud und Yahoo; HomeKit, Kalender und Erinnerungen. Andere Apps öffnet Viavo, wenn du ihren Namen sagst."
   ],
   [
    "Was kostet Viavo?",

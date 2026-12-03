@@ -1,7 +1,7 @@
 {
  "meta": {
   "title": "Röstassistent för CarPlay på svenska | Viavo",
-  "description": "Tryck på Viavo och säg ”Kör mig hem med ett stopp på en bensinstation”. Rutten öppnas i din navigationsapp. Du kan också ringa en kontakt eller starta en radiokanal genom att säga namnet.",
+  "description": "Tryck på Viavo och säg ”Kör mig hem med ett stopp på en bensinstation”. Rutten öppnas i din navigationsapp. Du kan också ringa en kontakt eller fråga vad som är nytt i dina chattar.",
   "ogTitle": "Röstassistent för CarPlay på svenska | Viavo"
  },
  "qo": "”",
@@ -13,7 +13,7 @@
  "eyebrow": "AI-assistent för CarPlay",
  "h1a": "Röstassistent för CarPlay",
  "h1b": "på svenska",
- "sub": "Tryck på Viavo och säg ”Kör mig hem med ett stopp på en bensinstation”. Rutten öppnas i din navigationsapp. Du kan också ringa en kontakt eller starta en radiokanal genom att säga namnet.",
+ "sub": "Tryck på Viavo och säg ”Kör mig hem med ett stopp på en bensinstation”. Rutten öppnas i din navigationsapp. Du kan också ringa en kontakt eller fråga vad som är nytt i dina chattar.",
  "demoLabel": "Se exempel på röstkommandon",
  "heroAlt": "Viavo på en CarPlay-skärm",
  "bandPre": "Siri talar inte ",
@@ -67,7 +67,6 @@
    "Musik och ljud",
    [
     "Apple Music, Spotify, YouTube Music, Amazon Music, Deezer",
-    "Direktsänd radio via kanalnamn eller frekvens",
     "Vilken låt som spelas på radion",
     "Poddar i Apple Podcasts"
    ],
@@ -181,7 +180,7 @@
  "faqItems": [
   [
    "Hur skiljer sig Viavo från ChatGPT eller Gemini i CarPlay?",
-   "ChatGPT och Gemini i CarPlay är byggda för konversation. Viavo gör också det du säger: ringer en kontakt, även via WhatsApp, läser upp nya meddelanden i WhatsApp och sms och skickar svaret du dikterar (från iOS 27), spelar musik eller en radiokanal, och med en enda mening öppnar den en rutt med stopp, eller ett ställe längs vägen, i din navigeringsapp."
+   "ChatGPT och Gemini i CarPlay är byggda för konversation. Viavo gör också det du säger: ringer en kontakt, även via WhatsApp, läser upp nya meddelanden i WhatsApp och sms och skickar svaret du dikterar (från iOS 27), spelar musik, och med en enda mening öppnar den en rutt med stopp, eller ett ställe längs vägen, i din navigeringsapp."
   ],
   [
    "Vilka språk talar Viavo?",
@@ -205,7 +204,7 @@
   ],
   [
    "Vilka appar fungerar Viavo med?",
-   "Apple Maps, Google Maps och Waze; Apple Music, Spotify, YouTube Music, Amazon Music, Deezer och Apple Podcasts; Simple Radio, TuneIn och iHeartRadio; WhatsApp, Viber, sms, Telegram och Slack; mejl i Gmail, iCloud och Yahoo; HomeKit, Kalender och Påminnelser. Viavo öppnar också andra appar när du säger namnet."
+   "Apple Maps, Google Maps och Waze; Apple Music, Spotify, YouTube Music, Amazon Music, Deezer och Apple Podcasts; WhatsApp, Viber, sms, Telegram och Slack; mejl i Gmail, iCloud och Yahoo; HomeKit, Kalender och Påminnelser. Viavo öppnar också andra appar när du säger namnet."
   ],
   [
    "Vad kostar det?",

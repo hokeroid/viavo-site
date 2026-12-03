@@ -26,7 +26,7 @@
    "title": "Cầm điện thoại trên tay, nguy cơ tai nạn cao gấp tới 12 lần.",
    "sub": "Nguy cơ tai nạn cao gấp bao nhiêu lần so với khi lái xe tập trung:",
    "fix": "Bạn gọi theo tên bằng giọng nói, không phải bấm số bằng tay. Tin nhắn được đọc to và trả lời bằng giọng nói (iOS 27).",
-   "handsfree": "Trong một phân tích tiếp theo trên cùng dữ liệu lái xe, việc nghe gọi rảnh tay không cho thấy mối liên quan với nguy cơ tai nạn cao hơn."
+   "handsfree": "Khi phân tích lại cùng dữ liệu này vào năm 2019, các nhà nghiên cứu đã tách việc cầm điện thoại khỏi việc nói chuyện: bản thân cuộc nói chuyện, dù cầm điện thoại trên tay hay nghe gọi rảnh tay, không cho thấy mối liên quan với nguy cơ tai nạn cao hơn, còn việc cầm điện thoại trên tay thì liên quan đến nguy cơ cao gấp khoảng hai lần."
   },
   "tiles": [
    {
@@ -52,7 +52,7 @@
   "riskTitle": "Điện thoại trên tay làm nguy cơ tăng gấp nhiều lần",
   "riskLead": "Một nghiên cứu ở Mỹ đã ghi lại việc lái xe hằng ngày của hơn 3.500 người và so sánh những khoảnh khắc trước khi xảy ra tai nạn với lúc lái xe tập trung. Những việc khiến mắt rời đường có nguy cơ cao nhất.[[dingus]] Đài quan sát An toàn Đường bộ châu Âu cũng dẫn cùng nghiên cứu này về việc bấm số và nhắn tin.[[erso]]",
   "riskCaption": "Nguy cơ tai nạn cao gấp bao nhiêu lần so với khi lái xe tập trung.[[dingus]]",
-  "riskHandsfree": "Trong một phân tích tiếp theo trên cùng dữ liệu lái xe, việc nghe gọi rảnh tay không cho thấy mối liên quan với nguy cơ tai nạn cao hơn.[[dingus19]]",
+  "riskHandsfree": "Khi phân tích lại cùng dữ liệu này vào năm 2019, các nhà nghiên cứu đã tách việc cầm điện thoại khỏi việc nói chuyện.[[dingus19]] Bản thân cuộc nói chuyện, dù cầm điện thoại trên tay hay nghe gọi rảnh tay, không cho thấy mối liên quan với nguy cơ tai nạn cao hơn, còn việc cầm điện thoại trên tay thì liên quan đến nguy cơ cao gấp khoảng hai lần.[[erso]]",
   "riskFix": {
    "talk": "Viavo bắt đầu cuộc gọi, bạn nói chuyện qua loa xe. Điện thoại cứ để yên.",
    "reach": "Điện thoại cứ ở nguyên chỗ: mọi thứ bắt đầu từ một nút trên màn hình xe.",

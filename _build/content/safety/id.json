@@ -26,7 +26,7 @@
    "title": "Dengan ponsel di tangan, kemungkinan kecelakaan hingga 12 kali lebih besar.",
    "sub": "Berapa kali lebih besar kemungkinan kecelakaan, dibandingkan mengemudi dengan fokus:",
    "fix": "Anda menelepon cukup dengan menyebut nama, jadi tidak ada nomor yang ditekan dengan tangan. Pesan dibacakan dan dibalas dengan suara (iOS 27).",
-   "handsfree": "Dalam analisis lanjutan atas data mengemudi yang sama, menelepon secara hands-free tidak terkait dengan risiko kecelakaan yang lebih tinggi."
+   "handsfree": "Pada tahun 2019, analisis ulang atas data yang sama memisahkan memegang ponsel dari berbicara di telepon: percakapannya sendiri, baik sambil memegang ponsel maupun hands-free, tidak terkait dengan risiko kecelakaan yang lebih tinggi, sedangkan memegang ponsel di tangan terkait dengan risiko sekitar dua kali lipat."
   },
   "tiles": [
    {
@@ -52,7 +52,7 @@
   "riskTitle": "Ponsel di tangan melipatgandakan risiko",
   "riskLead": "Sebuah studi di AS merekam kegiatan mengemudi sehari-hari lebih dari 3.500 orang dan membandingkan saat-saat sebelum kecelakaan dengan mengemudi yang fokus. Risiko tertinggi ada pada kegiatan yang membuat mata lepas dari jalan.[[dingus]] Observatorium Keselamatan Jalan Eropa mengutip studi yang sama untuk menekan nomor dan berkirim pesan.[[erso]]",
   "riskCaption": "Berapa kali lebih besar kemungkinan kecelakaan, dibandingkan mengemudi dengan fokus.[[dingus]]",
-  "riskHandsfree": "Dalam analisis lanjutan atas data mengemudi yang sama, menelepon secara hands-free tidak terkait dengan risiko kecelakaan yang lebih tinggi.[[dingus19]]",
+  "riskHandsfree": "Pada tahun 2019, analisis ulang atas data yang sama memisahkan memegang ponsel dari berbicara di telepon.[[dingus19]] Percakapannya sendiri, baik sambil memegang ponsel maupun hands-free, tidak terkait dengan risiko kecelakaan yang lebih tinggi, sedangkan memegang ponsel di tangan terkait dengan risiko sekitar dua kali lipat.[[erso]]",
   "riskFix": {
    "talk": "Viavo memulai panggilan, dan Anda berbicara lewat speaker mobil. Ponsel tetap di tempatnya.",
    "reach": "Ponsel tetap di tempatnya: semuanya dimulai dari satu tombol di layar mobil.",

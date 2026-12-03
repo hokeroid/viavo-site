@@ -26,7 +26,7 @@
    "title": "With a phone in your hand, a crash is up to 12 times more likely.",
    "sub": "How many times more likely a crash is, compared with attentive driving:",
    "fix": "You call by name with your voice, so nothing is dialled by hand. Messages are read aloud and answered by voice (iOS 27).",
-   "handsfree": "In a follow-up analysis of the same driving data, talking on a hands-free phone was not associated with a higher crash risk."
+   "handsfree": "A 2019 re-analysis of the same data separated holding the phone from talking: the conversation itself, hand-held or hands-free, was not linked to a higher crash risk, while holding the phone in the hand was linked to about twice the risk."
   },
   "tiles": [
    {
@@ -52,7 +52,7 @@
   "riskTitle": "The phone in your hand multiplies the risk",
   "riskLead": "A US study recorded the everyday driving of more than 3,500 people and compared the moments before crashes with attentive driving. Tasks that take your eyes off the road carry the highest risk.[[dingus]] The European Road Safety Observatory cites the same study for dialling and texting.[[erso]]",
   "riskCaption": "How many times more likely a crash is, compared with attentive driving.[[dingus]]",
-  "riskHandsfree": "In a follow-up analysis of the same driving data, talking on a hands-free phone was not associated with a higher crash risk.[[dingus19]]",
+  "riskHandsfree": "A 2019 re-analysis of the same data separated holding the phone from talking.[[dingus19]] The conversation itself, hand-held or hands-free, was not linked to a higher crash risk, while holding the phone in the hand was linked to about twice the risk.[[erso]]",
   "riskFix": {
    "talk": "Viavo starts the call, and you talk through the car’s speakers. The phone stays down.",
    "reach": "The phone stays where it is: everything starts from one button on the car screen.",

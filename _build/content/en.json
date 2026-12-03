@@ -1,7 +1,7 @@
 {
  "meta": {
   "title": "A voice assistant for Apple CarPlay | Viavo",
-  "description": "Tap Viavo and say “Take me home with a stop for gas.” The route opens in your navigation app. You can also call a contact or put on a radio station by name.",
+  "description": "Tap Viavo and say “Take me home with a stop for gas.” The route opens in your navigation app. You can also call a contact or ask what’s new in your chats.",
   "ogTitle": "A voice assistant for Apple CarPlay | Viavo",
   "pressTitle": "Press kit · Viavo",
   "pressDescription": "Facts, logos, the app icon and real CarPlay and iPhone screenshots of Viavo, the AI voice assistant for CarPlay."
@@ -15,7 +15,7 @@
  "eyebrow": "AI assistant for CarPlay",
  "h1a": "A voice assistant",
  "h1b": "for Apple CarPlay",
- "sub": "Tap Viavo and say “Take me home with a stop for gas.” The route opens in your navigation app. You can also call a contact or put on a radio station by name.",
+ "sub": "Tap Viavo and say “Take me home with a stop for gas.” The route opens in your navigation app. You can also call a contact or ask what’s new in your chats.",
  "demoLabel": "See example commands",
  "heroAlt": "Viavo on a CarPlay screen",
  "bandPre": "Siri doesn’t speak ",
@@ -69,7 +69,6 @@
    "Music and listening",
    [
     "Apple Music, Spotify, YouTube Music, Amazon Music, Deezer",
-    "Live radio by station name or frequency",
     "The name of the song on the radio",
     "Podcasts in Apple Podcasts"
    ],
@@ -148,7 +147,7 @@
  "faqItems": [
   [
    "How is Viavo different from ChatGPT or Gemini in CarPlay?",
-   "ChatGPT and Gemini in CarPlay are built for conversation. Viavo also acts on what you say: it calls a contact, also in WhatsApp, reads new WhatsApp and SMS messages and replies by voice (on iOS 27), plays music or a radio station, and from one sentence opens a route with a stop, or a place along the way, in your navigator."
+   "ChatGPT and Gemini in CarPlay are built for conversation. Viavo also acts on what you say: it calls a contact, also in WhatsApp, reads new WhatsApp and SMS messages and replies by voice (on iOS 27), plays music, and from one sentence opens a route with a stop, or a place along the way, in your navigator."
   ],
   [
    "Which languages does Viavo speak?",
@@ -172,7 +171,7 @@
   ],
   [
    "Which apps does it work with?",
-   "Apple Maps, Google Maps and Waze; Apple Music, Spotify, YouTube Music, Amazon Music, Deezer and Apple Podcasts; Simple Radio, TuneIn and iHeartRadio; WhatsApp, Viber, SMS, Telegram and Slack; Gmail, iCloud and Yahoo mail; HomeKit, Calendar and Reminders. It also opens other apps by name."
+   "Apple Maps, Google Maps and Waze; Apple Music, Spotify, YouTube Music, Amazon Music, Deezer and Apple Podcasts; WhatsApp, Viber, SMS, Telegram and Slack; Gmail, iCloud and Yahoo mail; HomeKit, Calendar and Reminders. It also opens other apps by name."
   ],
   [
    "How much does it cost?",

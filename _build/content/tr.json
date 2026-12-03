@@ -1,7 +1,7 @@
 {
  "meta": {
   "title": "CarPlay için Türkçe sesli asistan | Viavo",
-  "description": "Viavo’ya dokunup “Beni eve götür, yolda benzinliğe uğrayalım” deyin. Durak eklenmiş rota navigasyon uygulamanızda açılır. Adını söyleyerek bir kişiyi arayabilir veya bir radyo istasyonunu açabilirsiniz.",
+  "description": "Viavo’ya dokunup “Beni eve götür, yolda benzinliğe uğrayalım” deyin. Durak eklenmiş rota navigasyon uygulamanızda açılır. Ayrıca bir kişiyi adıyla arayabilir veya sohbetlerinizde yeni ne olduğunu sorabilirsiniz.",
   "ogTitle": "CarPlay için Türkçe sesli asistan | Viavo"
  },
  "qo": "“",
@@ -13,7 +13,7 @@
  "eyebrow": "CarPlay için yapay zekâ asistanı",
  "h1a": "CarPlay için",
  "h1b": "Türkçe sesli asistan",
- "sub": "Viavo’ya dokunup “Beni eve götür, yolda benzinliğe uğrayalım” deyin. Durak eklenmiş rota navigasyon uygulamanızda açılır. Adını söyleyerek bir kişiyi arayabilir veya bir radyo istasyonunu açabilirsiniz.",
+ "sub": "Viavo’ya dokunup “Beni eve götür, yolda benzinliğe uğrayalım” deyin. Durak eklenmiş rota navigasyon uygulamanızda açılır. Ayrıca bir kişiyi adıyla arayabilir veya sohbetlerinizde yeni ne olduğunu sorabilirsiniz.",
  "demoLabel": "Sesli komut örneklerini görün",
  "heroAlt": "CarPlay ekranında Viavo",
  "bandPre": "Siri ",
@@ -67,7 +67,6 @@
    "Müzik ve ses",
    [
     "Apple Music, Spotify, YouTube Music, Amazon Music, Deezer",
-    "İstasyon adıyla ya da frekansıyla canlı radyo",
     "Radyoda çalan şarkının adı",
     "Apple Podcasts'te podcast'ler"
    ],
@@ -181,7 +180,7 @@
  "faqItems": [
   [
    "Viavo'nun CarPlay'deki ChatGPT ya da Gemini'den farkı ne?",
-   "CarPlay'deki ChatGPT ve Gemini sohbet için tasarlandı. Viavo ise sohbetle kalmaz, söylediğinizi yapar: bir kişiyi telefonla ya da WhatsApp'tan arar, yeni WhatsApp mesajlarını ve SMS'leri sesli okuyup sesle yanıt vermenizi sağlar (iOS 27'de), müzik ya da bir radyo istasyonu çalar ve tek bir cümleyle navigasyon uygulamanızda molalı bir rota ya da yol üstündeki bir yeri açar."
+   "CarPlay'deki ChatGPT ve Gemini sohbet için tasarlandı. Viavo ise sohbetle kalmaz, söylediğinizi yapar: bir kişiyi telefonla ya da WhatsApp'tan arar, yeni WhatsApp mesajlarını ve SMS'leri sesli okuyup sesle yanıt vermenizi sağlar (iOS 27'de), müzik çalar ve tek bir cümleyle navigasyon uygulamanızda molalı bir rota ya da yol üstündeki bir yeri açar."
   ],
   [
    "Viavo hangi dilleri konuşuyor?",
@@ -205,7 +204,7 @@
   ],
   [
    "Hangi uygulamalarla çalışır?",
-   "Apple Maps, Google Maps ve Waze; Apple Music, Spotify, YouTube Music, Amazon Music, Deezer ve Apple Podcasts; Simple Radio, TuneIn ve iHeartRadio; WhatsApp, Viber, SMS, Telegram ve Slack; Gmail, iCloud ve Yahoo e-postası; HomeKit, Takvim ve Anımsatıcılar. Başka uygulamaları da adını söylediğinizde açar."
+   "Apple Maps, Google Maps ve Waze; Apple Music, Spotify, YouTube Music, Amazon Music, Deezer ve Apple Podcasts; WhatsApp, Viber, SMS, Telegram ve Slack; Gmail, iCloud ve Yahoo e-postası; HomeKit, Takvim ve Anımsatıcılar. Başka uygulamaları da adını söylediğinizde açar."
   ],
   [
    "Ücreti ne kadar?",

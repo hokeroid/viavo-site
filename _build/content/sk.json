@@ -1,7 +1,7 @@
 {
  "meta": {
   "title": "Hlasový asistent pre CarPlay v slovenčine | Viavo",
-  "description": "Klepnite na Viavo a povedzte „Zaveď ma domov so zastávkou na čerpacej stanici“. Trasa sa otvorí vo vašej navigácii. Hlasom môžete aj zavolať niekomu z kontaktov alebo si pustiť obľúbenú rozhlasovú stanicu.",
+  "description": "Klepnite na Viavo a povedzte „Zaveď ma domov so zastávkou na čerpacej stanici“. Trasa sa otvorí vo vašej navigácii. Hlasom môžete aj zavolať niekomu z kontaktov alebo sa opýtať, čo je nové v chatoch.",
   "ogTitle": "Hlasový asistent pre CarPlay v slovenčine | Viavo",
   "pressTitle": "Pre médiá · Viavo",
   "pressDescription": "Fakty, logá, ikona aplikácie a skutočné snímky obrazovky z CarPlay a iPhonu: Viavo, hlasový AI asistent pre CarPlay."
@@ -15,7 +15,7 @@
  "eyebrow": "AI asistent pre CarPlay",
  "h1a": "Hlasový asistent pre CarPlay",
  "h1b": "v slovenčine",
- "sub": "Klepnite na Viavo a povedzte „Zaveď ma domov so zastávkou na čerpacej stanici“. Trasa sa otvorí vo vašej navigácii. Hlasom môžete aj zavolať niekomu z kontaktov alebo si pustiť obľúbenú rozhlasovú stanicu.",
+ "sub": "Klepnite na Viavo a povedzte „Zaveď ma domov so zastávkou na čerpacej stanici“. Trasa sa otvorí vo vašej navigácii. Hlasom môžete aj zavolať niekomu z kontaktov alebo sa opýtať, čo je nové v chatoch.",
  "demoLabel": "Pozrite si príklady príkazov",
  "heroAlt": "Viavo na obrazovke CarPlay",
  "bandPre": "Siri nevie ",
@@ -69,7 +69,6 @@
    "Hudba a zvuk",
    [
     "Apple Music, Spotify, YouTube Music, Amazon Music, Deezer",
-    "Rádio naživo podľa názvu stanice alebo frekvencie",
     "Rozpoznanie skladby, ktorá hrá v rádiu",
     "Podcasty v Apple Podcasts"
    ],
@@ -183,7 +182,7 @@
  "faqItems": [
   [
    "Čím sa Viavo líši od ChatGPT alebo Gemini v CarPlay?",
-   "ChatGPT a Gemini sú v CarPlay určené na rozhovor. Viavo navyše urobí, čo poviete: zavolá kontaktu, aj cez WhatsApp, prečíta nové správy z WhatsAppu a SMS a odpovie na ne hlasom (v iOS 27), pustí hudbu alebo rozhlasovú stanicu a z jedinej vety otvorí vo vašej navigácii trasu so zastávkou alebo miesto po ceste."
+   "ChatGPT a Gemini sú v CarPlay určené na rozhovor. Viavo navyše urobí, čo poviete: zavolá kontaktu, aj cez WhatsApp, prečíta nové správy z WhatsAppu a SMS a odpovie na ne hlasom (v iOS 27), pustí hudbu a z jedinej vety otvorí vo vašej navigácii trasu so zastávkou alebo miesto po ceste."
   ],
   [
    "Ktoré jazyky Viavo ovláda?",
@@ -207,7 +206,7 @@
   ],
   [
    "S ktorými aplikáciami Viavo funguje?",
-   "Apple Maps, Google Maps a Waze; Apple Music, Spotify, YouTube Music, Amazon Music, Deezer a Apple Podcasts; Simple Radio, TuneIn a iHeartRadio; WhatsApp, Viber, SMS, Telegram a Slack; pošta Gmail, iCloud a Yahoo; HomeKit, Kalendár a Pripomienky. Ďalšie aplikácie otvorí podľa názvu."
+   "Apple Maps, Google Maps a Waze; Apple Music, Spotify, YouTube Music, Amazon Music, Deezer a Apple Podcasts; WhatsApp, Viber, SMS, Telegram a Slack; pošta Gmail, iCloud a Yahoo; HomeKit, Kalendár a Pripomienky. Ďalšie aplikácie otvorí podľa názvu."
   ],
   [
    "Koľko to stojí?",

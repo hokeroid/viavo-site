@@ -1,7 +1,7 @@
 {
  "meta": {
   "title": "CarPlay에서 쓰는 한국어 음성 비서 | Viavo",
-  "description": "Viavo를 누르고 “집에 가는 길에 주유소에 들러 줘”라고 말하세요. 내비게이션 앱에 주유소를 거치는 경로가 열립니다. 연락처에 있는 사람에게 전화를 걸거나 방송국 이름을 말해 라디오를 켤 수도 있습니다.",
+  "description": "Viavo를 누르고 “집에 가는 길에 주유소에 들러 줘”라고 말하세요. 내비게이션 앱에 주유소를 거치는 경로가 열립니다. 연락처에 있는 사람에게 전화를 걸거나 채팅에 새 소식이 있는지 물어볼 수도 있습니다.",
   "ogTitle": "CarPlay에서 쓰는 한국어 음성 비서 | Viavo"
  },
  "qo": "“",
@@ -13,7 +13,7 @@
  "eyebrow": "CarPlay용 AI 비서",
  "h1a": "CarPlay에서 쓰는",
  "h1b": "한국어 음성 비서",
- "sub": "Viavo를 누르고 “집에 가는 길에 주유소에 들러 줘”라고 말하세요. 내비게이션 앱에 주유소를 거치는 경로가 열립니다. 연락처에 있는 사람에게 전화를 걸거나 방송국 이름을 말해 라디오를 켤 수도 있습니다.",
+ "sub": "Viavo를 누르고 “집에 가는 길에 주유소에 들러 줘”라고 말하세요. 내비게이션 앱에 주유소를 거치는 경로가 열립니다. 연락처에 있는 사람에게 전화를 걸거나 채팅에 새 소식이 있는지 물어볼 수도 있습니다.",
  "demoLabel": "음성 명령 예시 보기",
  "heroAlt": "CarPlay 화면의 Viavo",
  "bandPre": "Siri는 ",
@@ -67,7 +67,6 @@
    "음악과 오디오",
    [
     "Apple Music, Spotify, YouTube Music, Amazon Music, Deezer",
-    "방송국 이름이나 주파수로 듣는 실시간 라디오",
     "라디오에서 나오는 노래 제목 찾기",
     "Apple Podcasts에서 팟캐스트 듣기"
    ],
@@ -181,7 +180,7 @@
  "faqItems": [
   [
    "Viavo는 CarPlay의 ChatGPT나 Gemini와 무엇이 다른가요?",
-   "CarPlay의 ChatGPT와 Gemini는 대화를 위해 만들어졌어요. Viavo는 말한 것을 실행까지 해요. 연락처에 전화를 걸고(WhatsApp 통화도 가능), 새 WhatsApp 메시지와 문자를 읽어 주고 말로 답장도 보내 주고(iOS 27), 음악이나 라디오 방송을 틀고, 한 문장만으로 내비게이션에서 경유지를 넣은 경로나 가는 길의 장소를 열어 줘요."
+   "CarPlay의 ChatGPT와 Gemini는 대화를 위해 만들어졌어요. Viavo는 말한 것을 실행까지 해요. 연락처에 전화를 걸고(WhatsApp 통화도 가능), 새 WhatsApp 메시지와 문자를 읽어 주고 말로 답장도 보내 주고(iOS 27), 음악을 틀고, 한 문장만으로 내비게이션에서 경유지를 넣은 경로나 가는 길의 장소를 열어 줘요."
   ],
   [
    "Viavo는 어떤 언어로 말하나요?",
@@ -205,7 +204,7 @@
   ],
   [
    "어떤 앱과 함께 쓸 수 있나요?",
-   "Apple Maps, Google Maps, Waze, Apple Music, Spotify, YouTube Music, Amazon Music, Deezer, Apple Podcasts, Simple Radio, TuneIn, iHeartRadio, WhatsApp, Viber, 문자, Telegram, Slack, Gmail·iCloud·Yahoo 메일, HomeKit, 캘린더, 미리 알림과 함께 쓸 수 있어요. 다른 앱도 이름만 말하면 열어 줘요."
+   "Apple Maps, Google Maps, Waze, Apple Music, Spotify, YouTube Music, Amazon Music, Deezer, Apple Podcasts, WhatsApp, Viber, 문자, Telegram, Slack, Gmail·iCloud·Yahoo 메일, HomeKit, 캘린더, 미리 알림과 함께 쓸 수 있어요. 다른 앱도 이름만 말하면 열어 줘요."
   ],
   [
    "가격은 얼마인가요?",

@@ -74,13 +74,12 @@ LATIN_HEADLINES = {'en', 'hr', 'cs', 'sk', 'nl', 'fr', 'de', 'hu', 'id', 'it', '
 APPS = [
     ('nav', ['Apple Maps', 'Google Maps', 'Waze']),
     ('music', ['Apple Music', 'Spotify', 'YouTube Music', 'Amazon Music', 'Deezer', 'Apple Podcasts']),
-    ('radio', ['Simple Radio', 'TuneIn', 'iHeartRadio']),
     ('msg', ['WhatsApp', 'SMS', 'Telegram', 'Slack']),
     ('home', ['HomeKit', 'Calendar', 'Reminders']),
 ]
 APP_ICON = {'Apple Maps': 'apple_maps', 'Google Maps': 'google_maps', 'Waze': 'waze', 'Apple Music': 'apple_music',
             'Spotify': 'spotify', 'YouTube Music': 'youtube_music', 'Amazon Music': 'amazon_music', 'Deezer': 'deezer',
-            'Apple Podcasts': 'apple_podcasts', 'Simple Radio': 'simple_radio', 'TuneIn': 'tunein', 'iHeartRadio': 'iheartradio',
+            'Apple Podcasts': 'apple_podcasts',
             'WhatsApp': 'whatsapp', 'Telegram': 'telegram', 'Slack': 'slack', 'HomeKit': 'home', 'Calendar': 'calendar',
             'Reminders': 'reminders'}
 GROUP_ICONS = ['road', 'music', 'people', 'plans', 'more', 'carplay']
@@ -521,7 +520,7 @@ def safety_block(lang, r):
     S = safety_copy(lang)
     H = S['home']
     C = H['chart']
-    links = ' · '.join(f'<a href="{e(src["url"])}" rel="noopener">{e(src["short"])}</a>' for src in (source(k)[1] for k in ('dingus', 'dingus19')))
+    links = ' · '.join(f'<a href="{e(src["url"])}" rel="noopener">{e(src["short"])}</a>' for src in (source(k)[1] for k in ('dingus', 'dingus19', 'erso')))
     cards = (f'<div class="sf wide"><figure><h3>{brandsafe(C["title"])}</h3><figcaption class="l">{brandsafe(C["sub"])}</figcaption>{risk_bars(S, RISK_ORDER)}'
              f'<p class="note">{uncited(C["handsfree"])}</p><p class="src">{e(S["page"]["sourcesTitle"])}: {links}</p></figure>'
              f'<p class="fix"><span class="who">{e(S["with"])}</span>{brandsafe(C["fix"])}</p></div>')

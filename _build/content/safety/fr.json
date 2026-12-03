@@ -26,7 +26,7 @@
    "title": "Téléphone en main, un accident est jusqu’à 12 fois plus probable.",
    "sub": "Combien de fois un accident est plus probable qu’en conduite attentive :",
    "fix": "Vous appelez vos contacts par leur nom, à la voix : aucun numéro n’est composé à la main. Les messages sont lus à voix haute et vous y répondez à la voix (iOS 27).",
-   "handsfree": "Dans une analyse ultérieure des mêmes données de conduite, téléphoner en mains libres n’était pas associé à un risque d’accident plus élevé."
+   "handsfree": "En 2019, une nouvelle analyse des mêmes données a distingué le fait de tenir le téléphone de celui de parler : la conversation elle-même, téléphone en main ou en mains libres, n’était pas associée à un risque d’accident plus élevé, alors que le fait de tenir le téléphone en main était associé à un risque environ deux fois plus élevé."
   },
   "tiles": [
    {
@@ -52,7 +52,7 @@
   "riskTitle": "Le téléphone en main multiplie le risque",
   "riskLead": "Une étude américaine a enregistré la conduite quotidienne de plus de 3 500 personnes et comparé les instants précédant les accidents à une conduite attentive. Les tâches qui détournent les yeux de la route sont les plus risquées.[[dingus]] Pour la composition d’un numéro et l’écriture de messages, l’Observatoire européen de la sécurité routière cite la même étude.[[erso]]",
   "riskCaption": "Combien de fois un accident est plus probable qu’en conduite attentive.[[dingus]]",
-  "riskHandsfree": "Dans une analyse ultérieure des mêmes données de conduite, téléphoner en mains libres n’était pas associé à un risque d’accident plus élevé.[[dingus19]]",
+  "riskHandsfree": "En 2019, une nouvelle analyse des mêmes données a distingué le fait de tenir le téléphone de celui de parler.[[dingus19]] La conversation elle-même, téléphone en main ou en mains libres, n’était pas associée à un risque d’accident plus élevé, alors que le fait de tenir le téléphone en main était associé à un risque environ deux fois plus élevé.[[erso]]",
   "riskFix": {
    "talk": "Viavo lance l’appel, et vous parlez par les haut-parleurs de la voiture. Le téléphone reste posé.",
    "reach": "Le téléphone reste où il est : tout part d’un seul bouton sur l’écran de la voiture.",

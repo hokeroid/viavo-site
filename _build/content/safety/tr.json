@@ -26,7 +26,7 @@
    "title": "Telefon elinizdeyken kaza olasılığı 12 kata kadar artıyor.",
    "sub": "Dikkatli sürüşe kıyasla kaza olasılığı kaç kat daha yüksek:",
    "fix": "Kişileri adlarını söyleyerek ararsınız; elle numara çevirmezsiniz. Mesajlar sesli okunur, siz de sesle yanıtlarsınız (iOS 27).",
-   "handsfree": "Aynı sürüş verilerinin sonraki bir analizinde, eller serbest telefonla konuşmak daha yüksek bir kaza riskiyle ilişkili bulunmadı."
+   "handsfree": "Aynı verilerin 2019’da yayımlanan yeni bir analizi, telefonu elde tutmak ile konuşmayı birbirinden ayırdı: konuşmanın kendisi, ister elde telefonla ister eller serbest yapılsın, daha yüksek bir kaza riskiyle ilişkili bulunmadı; telefonu elde tutmak ise yaklaşık iki kat daha yüksek bir riskle ilişkili bulundu."
   },
   "tiles": [
    {
@@ -52,7 +52,7 @@
   "riskTitle": "Eldeki telefon riski katlıyor",
   "riskLead": "ABD’de yapılan bir araştırma, 3.500’den fazla kişinin gündelik sürüşünü kaydetti ve kazalardan önceki anları dikkatli sürüşle karşılaştırdı. En yüksek risk, gözlerinizi yoldan ayıran işlerde görülür.[[dingus]] Avrupa Karayolu Güvenliği Gözlemevi de numara çevirme ve mesajlaşma için aynı araştırmayı kaynak gösteriyor.[[erso]]",
   "riskCaption": "Dikkatli sürüşe kıyasla kaza olasılığı kaç kat daha yüksek.[[dingus]]",
-  "riskHandsfree": "Aynı sürüş verilerinin sonraki bir analizinde, eller serbest telefonla konuşmak daha yüksek bir kaza riskiyle ilişkili bulunmadı.[[dingus19]]",
+  "riskHandsfree": "Aynı verilerin 2019’da yayımlanan yeni bir analizi, telefonu elde tutmak ile konuşmayı birbirinden ayırdı.[[dingus19]] Konuşmanın kendisi, ister elde telefonla ister eller serbest yapılsın, daha yüksek bir kaza riskiyle ilişkili bulunmadı; telefonu elde tutmak ise yaklaşık iki kat daha yüksek bir riskle ilişkili bulundu.[[erso]]",
   "riskFix": {
    "talk": "Aramayı Viavo başlatır, siz de aracın hoparlörlerinden konuşursunuz. Telefon yerinde kalır.",
    "reach": "Telefon olduğu yerde kalır: her şey araç ekranındaki tek düğmeyle başlar.",

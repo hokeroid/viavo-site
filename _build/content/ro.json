@@ -1,7 +1,7 @@
 {
  "meta": {
   "title": "Asistent vocal pentru CarPlay în română | Viavo",
-  "description": "Atingeți Viavo și spuneți „Du-mă acasă cu o oprire la benzinărie”. Traseul se deschide în aplicația de navigație. De asemenea, puteți suna un contact sau porni un post de radio spunându-i numele.",
+  "description": "Atingeți Viavo și spuneți „Du-mă acasă cu o oprire la benzinărie”. Traseul se deschide în aplicația de navigație. De asemenea, puteți suna un contact sau întreba ce e nou în conversații.",
   "ogTitle": "Asistent vocal pentru CarPlay în română | Viavo"
  },
  "qo": "„",
@@ -13,7 +13,7 @@
  "eyebrow": "Asistent cu AI pentru CarPlay",
  "h1a": "Asistent vocal pentru CarPlay",
  "h1b": "în română",
- "sub": "Atingeți Viavo și spuneți „Du-mă acasă cu o oprire la benzinărie”. Traseul se deschide în aplicația de navigație. De asemenea, puteți suna un contact sau porni un post de radio spunându-i numele.",
+ "sub": "Atingeți Viavo și spuneți „Du-mă acasă cu o oprire la benzinărie”. Traseul se deschide în aplicația de navigație. De asemenea, puteți suna un contact sau întreba ce e nou în conversații.",
  "demoLabel": "Vedeți exemple de comenzi",
  "heroAlt": "Viavo pe un ecran CarPlay",
  "bandPre": "Siri nu vorbește ",
@@ -67,7 +67,6 @@
    "Muzică și sunet",
    [
     "Apple Music, Spotify, YouTube Music, Amazon Music, Deezer",
-    "Radio în direct, după numele postului sau frecvență",
     "Numele melodiei care se aude la radio",
     "Podcasturi în Apple Podcasts"
    ],
@@ -181,7 +180,7 @@
  "faqItems": [
   [
    "Prin ce diferă Viavo de ChatGPT sau Gemini în CarPlay?",
-   "ChatGPT și Gemini în CarPlay sunt gândite pentru conversație. Viavo și face ce îi spuneți: sună un contact, inclusiv pe WhatsApp, citește mesajele noi din WhatsApp și SMS și răspunde la ele prin voce (pe iOS 27), pune muzică sau un post de radio și, dintr-o singură frază, deschide în aplicația dvs. de navigație un traseu cu o oprire sau un loc de pe drum."
+   "ChatGPT și Gemini în CarPlay sunt gândite pentru conversație. Viavo și face ce îi spuneți: sună un contact, inclusiv pe WhatsApp, citește mesajele noi din WhatsApp și SMS și răspunde la ele prin voce (pe iOS 27), pune muzică și, dintr-o singură frază, deschide în aplicația dvs. de navigație un traseu cu o oprire sau un loc de pe drum."
   ],
   [
    "Ce limbi vorbește Viavo?",
@@ -205,7 +204,7 @@
   ],
   [
    "Cu ce aplicații funcționează?",
-   "Apple Maps, Google Maps și Waze; Apple Music, Spotify, YouTube Music, Amazon Music, Deezer și Apple Podcasts; Simple Radio, TuneIn și iHeartRadio; WhatsApp, Viber, SMS, Telegram și Slack; e-mail pe Gmail, iCloud și Yahoo; HomeKit, Calendar și Mementouri. Deschide și alte aplicații după nume."
+   "Apple Maps, Google Maps și Waze; Apple Music, Spotify, YouTube Music, Amazon Music, Deezer și Apple Podcasts; WhatsApp, Viber, SMS, Telegram și Slack; e-mail pe Gmail, iCloud și Yahoo; HomeKit, Calendar și Mementouri. Deschide și alte aplicații după nume."
   ],
   [
    "Cât costă?",

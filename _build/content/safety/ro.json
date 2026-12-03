@@ -26,7 +26,7 @@
    "title": "Cu telefonul în mână, un accident e de până la 12 ori mai probabil.",
    "sub": "De câte ori e mai probabil un accident, față de condusul atent:",
    "fix": "Sunați pe cineva spunându-i numele, deci nu formați nimic cu mâna. Mesajele sunt citite cu voce tare, iar dvs. răspundeți la ele prin voce (iOS 27).",
-   "handsfree": "Într-o analiză ulterioară a acelorași date de condus, vorbitul la telefon în sistem mâini libere nu a fost asociat cu un risc mai mare de accident."
+   "handsfree": "O nouă analiză a acelorași date, publicată în 2019, a separat ținerea telefonului de convorbire: convorbirea în sine, fie cu telefonul în mână, fie în sistem mâini libere, nu a fost asociată cu un risc mai mare de accident, în timp ce ținerea telefonului în mână a fost asociată cu un risc aproximativ dublu."
   },
   "tiles": [
    {
@@ -52,7 +52,7 @@
   "riskTitle": "Telefonul în mână multiplică riscul",
   "riskLead": "Un studiu american a înregistrat cum conduc zi de zi peste 3.500 de oameni și a comparat momentele dinaintea accidentelor cu condusul atent. Cel mai mare risc îl prezintă activitățile care vă fac să luați ochii de pe drum.[[dingus]] Observatorul European pentru Siguranță Rutieră citează același studiu pentru formarea numărului și scrierea de mesaje.[[erso]]",
   "riskCaption": "De câte ori e mai probabil un accident, față de condusul atent.[[dingus]]",
-  "riskHandsfree": "Într-o analiză ulterioară a acelorași date de condus, vorbitul la telefon în sistem mâini libere nu a fost asociat cu un risc mai mare de accident.[[dingus19]]",
+  "riskHandsfree": "O nouă analiză a acelorași date, publicată în 2019, a separat ținerea telefonului de convorbire.[[dingus19]] Convorbirea în sine, fie cu telefonul în mână, fie în sistem mâini libere, nu a fost asociată cu un risc mai mare de accident, în timp ce ținerea telefonului în mână a fost asociată cu un risc aproximativ dublu.[[erso]]",
   "riskFix": {
    "talk": "Viavo inițiază apelul, iar dvs. vorbiți prin difuzoarele mașinii. Telefonul rămâne deoparte.",
    "reach": "Telefonul rămâne unde este: totul pornește de la un singur buton pe ecranul mașinii.",

@@ -1,7 +1,7 @@
 {
  "meta": {
   "title": "Trợ lý giọng nói cho CarPlay bằng tiếng Việt | Viavo",
-  "description": "Chạm vào Viavo và nói “Dẫn tôi về nhà, ghé trạm xăng trên đường”. Lộ trình có điểm dừng sẽ mở trong ứng dụng chỉ đường. Bạn cũng có thể gọi cho một người trong danh bạ hoặc mở đài phát thanh theo tên.",
+  "description": "Chạm vào Viavo và nói “Dẫn tôi về nhà, ghé trạm xăng trên đường”. Lộ trình có điểm dừng sẽ mở trong ứng dụng chỉ đường. Bạn cũng có thể gọi cho một người trong danh bạ hoặc hỏi xem có tin nhắn gì mới không.",
   "ogTitle": "Trợ lý giọng nói cho CarPlay bằng tiếng Việt | Viavo"
  },
  "qo": "“",
@@ -13,7 +13,7 @@
  "eyebrow": "Trợ lý AI cho CarPlay",
  "h1a": "Trợ lý giọng nói cho CarPlay",
  "h1b": "bằng tiếng Việt",
- "sub": "Chạm vào Viavo và nói “Dẫn tôi về nhà, ghé trạm xăng trên đường”. Lộ trình có điểm dừng sẽ mở trong ứng dụng chỉ đường. Bạn cũng có thể gọi cho một người trong danh bạ hoặc mở đài phát thanh theo tên.",
+ "sub": "Chạm vào Viavo và nói “Dẫn tôi về nhà, ghé trạm xăng trên đường”. Lộ trình có điểm dừng sẽ mở trong ứng dụng chỉ đường. Bạn cũng có thể gọi cho một người trong danh bạ hoặc hỏi xem có tin nhắn gì mới không.",
  "demoLabel": "Xem ví dụ về lệnh thoại",
  "heroAlt": "Viavo trên màn hình CarPlay",
  "bandPre": "Siri không nói được ",
@@ -64,10 +64,9 @@
    "Tôi có kịp đến công ty trước 9 giờ không?"
   ],
   [
-   "Nhạc, radio và podcast",
+   "Nhạc và podcast",
    [
     "Apple Music, Spotify, YouTube Music, Amazon Music, Deezer",
-    "Radio trực tiếp theo tên đài hoặc tần số",
     "Tên bài hát đang phát trên radio",
     "Podcast trên Apple Podcasts"
    ],
@@ -181,7 +180,7 @@
  "faqItems": [
   [
    "Viavo khác gì ChatGPT hay Gemini trên CarPlay?",
-   "ChatGPT và Gemini trên CarPlay được thiết kế để trò chuyện. Viavo còn làm theo lời bạn nói: gọi cho một liên hệ, kể cả qua WhatsApp, đọc to tin nhắn WhatsApp và SMS mới, giúp bạn trả lời bằng giọng nói (trên iOS 27), phát nhạc hay một đài radio, và chỉ từ một câu nói là mở lộ trình kèm điểm dừng, hoặc một địa điểm dọc đường, trong ứng dụng dẫn đường của bạn."
+   "ChatGPT và Gemini trên CarPlay được thiết kế để trò chuyện. Viavo còn làm theo lời bạn nói: gọi cho một liên hệ, kể cả qua WhatsApp, đọc to tin nhắn WhatsApp và SMS mới, giúp bạn trả lời bằng giọng nói (trên iOS 27), phát nhạc, và chỉ từ một câu nói là mở lộ trình kèm điểm dừng, hoặc một địa điểm dọc đường, trong ứng dụng dẫn đường của bạn."
   ],
   [
    "Viavo nói được những ngôn ngữ nào?",
@@ -205,7 +204,7 @@
   ],
   [
    "Viavo hoạt động với những ứng dụng nào?",
-   "Apple Maps, Google Maps và Waze; Apple Music, Spotify, YouTube Music, Amazon Music, Deezer và Apple Podcasts; Simple Radio, TuneIn và iHeartRadio; WhatsApp, Viber, SMS, Telegram và Slack; email Gmail, iCloud và Yahoo; HomeKit, Lịch và Lời nhắc. Viavo cũng mở các ứng dụng khác khi bạn nói tên."
+   "Apple Maps, Google Maps và Waze; Apple Music, Spotify, YouTube Music, Amazon Music, Deezer và Apple Podcasts; WhatsApp, Viber, SMS, Telegram và Slack; email Gmail, iCloud và Yahoo; HomeKit, Lịch và Lời nhắc. Viavo cũng mở các ứng dụng khác khi bạn nói tên."
   ],
   [
    "Viavo giá bao nhiêu?",

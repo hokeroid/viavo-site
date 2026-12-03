@@ -26,7 +26,7 @@
    "title": "Mit dem Handy in der Hand ist ein Unfall bis zu 12-mal wahrscheinlicher.",
    "sub": "Wie viel Mal wahrscheinlicher ein Unfall ist als bei aufmerksamem Fahren:",
    "fix": "Du nennst einen Namen und rufst per Sprache an, also wird nichts von Hand gewählt. Nachrichten werden vorgelesen und per Sprache beantwortet (iOS 27).",
-   "handsfree": "In einer Folgeanalyse derselben Fahrdaten ging Telefonieren über die Freisprecheinrichtung nicht mit einem höheren Unfallrisiko einher."
+   "handsfree": "Eine Neuauswertung derselben Daten trennte 2019 das Halten des Handys vom Telefonieren: Das Gespräch selbst, ob mit dem Handy in der Hand oder über die Freisprecheinrichtung, ging nicht mit einem höheren Unfallrisiko einher, das Halten des Handys in der Hand dagegen mit einem etwa doppelt so hohen Risiko."
   },
   "tiles": [
    {
@@ -52,7 +52,7 @@
   "riskTitle": "Das Handy in der Hand vervielfacht das Risiko",
   "riskLead": "Eine US-Studie zeichnete das alltägliche Fahren von mehr als 3.500 Menschen auf und verglich die Momente vor Unfällen mit aufmerksamem Fahren. Am riskantesten sind Tätigkeiten, bei denen der Blick die Straße verlässt.[[dingus]] Für das Wählen und das Tippen von Nachrichten führt die Europäische Beobachtungsstelle für Straßenverkehrssicherheit dieselbe Studie an.[[erso]]",
   "riskCaption": "Wie viel Mal wahrscheinlicher ein Unfall ist als bei aufmerksamem Fahren.[[dingus]]",
-  "riskHandsfree": "In einer Folgeanalyse derselben Fahrdaten ging Telefonieren über die Freisprecheinrichtung nicht mit einem höheren Unfallrisiko einher.[[dingus19]]",
+  "riskHandsfree": "Eine Neuauswertung derselben Daten trennte 2019 das Halten des Handys vom Telefonieren.[[dingus19]] Das Gespräch selbst, ob mit dem Handy in der Hand oder über die Freisprecheinrichtung, ging nicht mit einem höheren Unfallrisiko einher, das Halten des Handys in der Hand dagegen mit einem etwa doppelt so hohen Risiko.[[erso]]",
   "riskFix": {
    "talk": "Viavo startet den Anruf, und du sprichst über die Lautsprecher im Auto. Das Handy bleibt liegen.",
    "reach": "Das Handy bleibt, wo es ist: Alles beginnt mit einer Taste auf dem Autodisplay.",

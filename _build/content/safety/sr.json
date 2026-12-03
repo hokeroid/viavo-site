@@ -26,7 +26,7 @@
    "title": "Sa telefonom u ruci rizik od sudara je i do 12 puta veći.",
    "sub": "Koliko je puta rizik od sudara veći nego pri pažljivoj vožnji:",
    "fix": "Pozivaš glasom, po imenu, pa broj ne biraš rukom. Poruke se čitaju naglas, a odgovaraš glasom (iOS 27).",
-   "handsfree": "U naknadnoj analizi istih podataka o vožnji razgovor preko hendsfri uređaja nije bio povezan sa većim rizikom od sudara."
+   "handsfree": "Ponovna analiza istih podataka, objavljena 2019. godine, odvojila je držanje telefona od razgovora: sam razgovor, bilo sa telefonom u ruci, bilo preko hendsfri uređaja, nije bio povezan sa većim rizikom od sudara, dok je držanje telefona u ruci bilo povezano sa otprilike dvostruko većim rizikom."
   },
   "tiles": [
    {
@@ -52,7 +52,7 @@
   "riskTitle": "Telefon u ruci umnožava rizik",
   "riskLead": "U jednom američkom istraživanju snimana je svakodnevna vožnja više od 3.500 ljudi, a trenuci pre sudara upoređeni su sa pažljivom vožnjom. Najveći rizik nose radnje koje odvlače pogled sa puta.[[dingus]] Evropska opservatorija za bezbednost saobraćaja navodi podatke ovog istraživanja o biranju broja i pisanju poruka.[[erso]]",
   "riskCaption": "Koliko je puta rizik od sudara veći nego pri pažljivoj vožnji.[[dingus]]",
-  "riskHandsfree": "U naknadnoj analizi istih podataka o vožnji razgovor preko hendsfri uređaja nije bio povezan sa većim rizikom od sudara.[[dingus19]]",
+  "riskHandsfree": "Ponovna analiza istih podataka, objavljena 2019. godine, odvojila je držanje telefona od razgovora.[[dingus19]] Sam razgovor, bilo sa telefonom u ruci, bilo preko hendsfri uređaja, nije bio povezan sa većim rizikom od sudara, dok je držanje telefona u ruci bilo povezano sa otprilike dvostruko većim rizikom.[[erso]]",
   "riskFix": {
    "talk": "Viavo pokreće poziv, a ti razgovaraš preko zvučnika automobila. Telefon ostaje po strani.",
    "reach": "Telefon ostaje gde jeste: sve počinje jednim dugmetom na ekranu automobila.",

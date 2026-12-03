@@ -26,7 +26,7 @@
    "title": "Med telefonen i handen är risken för en olycka upp till 12 gånger högre.",
    "sub": "Hur många gånger högre risken för en olycka är jämfört med uppmärksam körning:",
    "fix": "Du ringer med namn och med rösten, så inget nummer slås för hand. Meddelanden läses upp och besvaras med rösten (iOS 27).",
-   "handsfree": "I en uppföljande analys av samma kördata var samtal med handsfree inte förknippade med en högre olycksrisk."
+   "handsfree": "En ny analys från 2019 av samma data skilde mellan att hålla telefonen och att prata: själva samtalet, med telefonen i handen eller med handsfree, var inte förknippat med en högre olycksrisk; att hålla telefonen i handen var däremot förknippat med ungefär dubbelt så hög risk."
   },
   "tiles": [
    {
@@ -52,7 +52,7 @@
   "riskTitle": "Telefonen i handen mångdubblar risken",
   "riskLead": "En amerikansk studie spelade in vardagskörningen hos fler än 3 500 personer och jämförde ögonblicken före olyckor med uppmärksam körning. Uppgifter som tar blicken från vägen innebär högst risk.[[dingus]] Europeiska observatoriet för trafiksäkerhet hänvisar till samma studie när det gäller att slå nummer och skriva meddelanden.[[erso]]",
   "riskCaption": "Hur många gånger högre risken för en olycka är jämfört med uppmärksam körning.[[dingus]]",
-  "riskHandsfree": "I en uppföljande analys av samma kördata var samtal med handsfree inte förknippade med en högre olycksrisk.[[dingus19]]",
+  "riskHandsfree": "En ny analys från 2019 av samma data skilde mellan att hålla telefonen och att prata.[[dingus19]] Själva samtalet, med telefonen i handen eller med handsfree, var inte förknippat med en högre olycksrisk; att hålla telefonen i handen var däremot förknippat med ungefär dubbelt så hög risk.[[erso]]",
   "riskFix": {
    "talk": "Viavo startar samtalet, och du pratar genom bilens högtalare. Telefonen ligger kvar.",
    "reach": "Telefonen ligger där den ligger: allt börjar med en knapp på bilens skärm.",

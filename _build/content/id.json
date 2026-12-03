@@ -1,7 +1,7 @@
 {
  "meta": {
   "title": "Asisten suara untuk CarPlay dalam bahasa Indonesia | Viavo",
-  "description": "Ketuk Viavo dan katakan, “Antar saya pulang, mampir dulu ke pom bensin.” Rute akan terbuka di aplikasi navigasi Anda. Anda juga bisa menelepon kontak atau memutar stasiun radio dengan menyebutkan namanya.",
+  "description": "Ketuk Viavo dan katakan, “Antar saya pulang, mampir dulu ke pom bensin.” Rute akan terbuka di aplikasi navigasi Anda. Anda juga bisa menelepon kontak atau menanyakan ada kabar apa di obrolan Anda.",
   "ogTitle": "Asisten suara untuk CarPlay dalam bahasa Indonesia | Viavo"
  },
  "qo": "“",
@@ -13,7 +13,7 @@
  "eyebrow": "Asisten AI untuk CarPlay",
  "h1a": "Asisten suara untuk CarPlay",
  "h1b": "dalam bahasa Indonesia",
- "sub": "Ketuk Viavo dan katakan, “Antar saya pulang, mampir dulu ke pom bensin.” Rute akan terbuka di aplikasi navigasi Anda. Anda juga bisa menelepon kontak atau memutar stasiun radio dengan menyebutkan namanya.",
+ "sub": "Ketuk Viavo dan katakan, “Antar saya pulang, mampir dulu ke pom bensin.” Rute akan terbuka di aplikasi navigasi Anda. Anda juga bisa menelepon kontak atau menanyakan ada kabar apa di obrolan Anda.",
  "demoLabel": "Lihat contoh perintah",
  "heroAlt": "Viavo di layar CarPlay",
  "bandPre": "Siri tidak bisa berbahasa ",
@@ -67,7 +67,6 @@
    "Musik dan audio",
    [
     "Apple Music, Spotify, YouTube Music, Amazon Music, Deezer",
-    "Radio langsung lewat nama stasiun atau frekuensinya",
     "Judul lagu yang sedang diputar di radio",
     "Podcast di Apple Podcasts"
    ],
@@ -181,7 +180,7 @@
  "faqItems": [
   [
    "Apa bedanya Viavo dengan ChatGPT atau Gemini di CarPlay?",
-   "ChatGPT dan Gemini di CarPlay dibuat untuk mengobrol. Viavo juga menjalankan apa yang Anda ucapkan: menelepon kontak, juga lewat WhatsApp, membacakan pesan WhatsApp dan SMS baru serta mengirim balasan yang Anda ucapkan (di iOS 27), memutar musik atau stasiun radio, dan cukup dengan satu kalimat membuka rute dengan tempat singgah, atau tempat di sepanjang jalan, di aplikasi navigasi Anda."
+   "ChatGPT dan Gemini di CarPlay dibuat untuk mengobrol. Viavo juga menjalankan apa yang Anda ucapkan: menelepon kontak, juga lewat WhatsApp, membacakan pesan WhatsApp dan SMS baru serta mengirim balasan yang Anda ucapkan (di iOS 27), memutar musik, dan cukup dengan satu kalimat membuka rute dengan tempat singgah, atau tempat di sepanjang jalan, di aplikasi navigasi Anda."
   ],
   [
    "Viavo bisa berbahasa apa saja?",
@@ -205,7 +204,7 @@
   ],
   [
    "Bekerja dengan aplikasi apa saja?",
-   "Apple Maps, Google Maps, dan Waze; Apple Music, Spotify, YouTube Music, Amazon Music, Deezer, dan Apple Podcasts; Simple Radio, TuneIn, dan iHeartRadio; WhatsApp, Viber, SMS, Telegram, dan Slack; email Gmail, iCloud, dan Yahoo; HomeKit, Kalender, dan Pengingat. Viavo juga bisa membuka aplikasi lain, cukup sebut namanya."
+   "Apple Maps, Google Maps, dan Waze; Apple Music, Spotify, YouTube Music, Amazon Music, Deezer, dan Apple Podcasts; WhatsApp, Viber, SMS, Telegram, dan Slack; email Gmail, iCloud, dan Yahoo; HomeKit, Kalender, dan Pengingat. Viavo juga bisa membuka aplikasi lain, cukup sebut namanya."
   ],
   [
    "Berapa biayanya?",

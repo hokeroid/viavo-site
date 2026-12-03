@@ -1,12 +1,12 @@
 # Viavo
 
-> Viavo: AI Car Voice Assistant — a tap-to-talk voice assistant for drivers on iPhone and Apple CarPlay. Press one button, say what you need in your own words, and Viavo does it and answers out loud: routes in your navigator with stops on the way, places along the route, music and live radio, calls (also inside WhatsApp), WhatsApp and SMS messages read aloud and answered by voice, Telegram and Slack, email, reminders, calendar and questions. It speaks 31 languages with a native voice, including Polish, Czech, Slovak, Romanian, Greek, Hungarian, Croatian, Serbian and Ukrainian, which Siri does not speak.
+> Viavo: AI Car Voice Assistant — a tap-to-talk voice assistant for drivers on iPhone and Apple CarPlay. Press one button, say what you need in your own words, and Viavo does it and answers out loud: routes in your navigator with stops on the way, places along the route, music, calls (also inside WhatsApp), WhatsApp and SMS messages read aloud and answered by voice, Telegram and Slack, email, reminders, calendar and questions. It speaks 31 languages with a native voice, including Polish, Czech, Slovak, Romanian, Greek, Hungarian, Croatian, Serbian and Ukrainian, which Siri does not speak.
 
 Key facts:
 - Platforms: iPhone (iOS 17 or later) and Apple CarPlay. App Store: https://apps.apple.com/app/id6761760437
 - Price: free to try: a new account starts with free credits or a free week of Viavo Plus, on the monthly or the yearly plan (one free week per person); then a monthly or yearly subscription.
 - How it starts: one big button on the CarPlay screen, no wake word; the steering-wheel voice button stays with Siri.
-- Works with Apple Maps, Google Maps, Waze; Apple Music, Spotify, YouTube Music, Amazon Music, Deezer; Simple Radio, TuneIn, iHeartRadio.
+- Works with Apple Maps, Google Maps, Waze; Apple Music, Spotify, YouTube Music, Amazon Music, Deezer.
 - Made by a small team in Serbia.
 
 ## WhatsApp, SMS and calls

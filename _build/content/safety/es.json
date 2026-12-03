@@ -26,7 +26,7 @@
    "title": "Con el teléfono en la mano, un accidente es hasta 12 veces más probable.",
    "sub": "Cuántas veces más probable es un accidente que con una conducción atenta:",
    "fix": "Llamas por nombre con la voz, así que no se marca nada a mano. Los mensajes se leen en voz alta y se responden por voz (iOS 27).",
-   "handsfree": "En un análisis posterior de los mismos datos de conducción, hablar por teléfono con manos libres no se asoció con un mayor riesgo de accidente."
+   "handsfree": "En 2019, un nuevo análisis de los mismos datos distinguió entre sostener el teléfono y hablar: la conversación en sí, con el teléfono en la mano o con manos libres, no se asoció con un mayor riesgo de accidente, mientras que sostener el teléfono en la mano se asoció con alrededor del doble de riesgo."
   },
   "tiles": [
    {
@@ -52,7 +52,7 @@
   "riskTitle": "El teléfono en la mano multiplica el riesgo",
   "riskLead": "Un estudio estadounidense registró la conducción diaria de más de 3500 personas y comparó los momentos previos a los accidentes con la conducción atenta. Las tareas que apartan la vista de la carretera son las de mayor riesgo.[[dingus]] El Observatorio Europeo de Seguridad Vial cita el mismo estudio en el caso de marcar un número y escribir mensajes.[[erso]]",
   "riskCaption": "Cuántas veces más probable es un accidente que con una conducción atenta.[[dingus]]",
-  "riskHandsfree": "En un análisis posterior de los mismos datos de conducción, hablar por teléfono con manos libres no se asoció con un mayor riesgo de accidente.[[dingus19]]",
+  "riskHandsfree": "En 2019, un nuevo análisis de los mismos datos distinguió entre sostener el teléfono y hablar.[[dingus19]] La conversación en sí, con el teléfono en la mano o con manos libres, no se asoció con un mayor riesgo de accidente, mientras que sostener el teléfono en la mano se asoció con alrededor del doble de riesgo.[[erso]]",
   "riskFix": {
    "talk": "Viavo inicia la llamada y tú hablas por los altavoces del coche. El teléfono se queda en su sitio.",
    "reach": "El teléfono se queda donde está: todo empieza con un botón en la pantalla del coche.",

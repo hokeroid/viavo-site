@@ -1,7 +1,7 @@
 {
  "meta": {
   "title": "Magyar hangasszisztens CarPlayhez | Viavo",
-  "description": "Koppints a Viavóra, és mondd: „Vigyél haza, útközben álljunk meg tankolni.” Az útvonal megnyílik a navigációs alkalmazásodban. Egy név bemondásával fel is hívhatsz valakit, vagy rádióadót választhatsz.",
+  "description": "Koppints a Viavóra, és mondd: „Vigyél haza, útközben álljunk meg tankolni.” Az útvonal megnyílik a navigációs alkalmazásodban. Név szerint fel is hívhatsz valakit, vagy megkérdezheted, mi újság a chatekben.",
   "ogTitle": "Magyar hangasszisztens CarPlayhez | Viavo"
  },
  "qo": "„",
@@ -13,7 +13,7 @@
  "eyebrow": "AI-asszisztens CarPlay-hez",
  "h1a": "Magyar hangasszisztens",
  "h1b": "CarPlayhez",
- "sub": "Koppints a Viavóra, és mondd: „Vigyél haza, útközben álljunk meg tankolni.” Az útvonal megnyílik a navigációs alkalmazásodban. Egy név bemondásával fel is hívhatsz valakit, vagy rádióadót választhatsz.",
+ "sub": "Koppints a Viavóra, és mondd: „Vigyél haza, útközben álljunk meg tankolni.” Az útvonal megnyílik a navigációs alkalmazásodban. Név szerint fel is hívhatsz valakit, vagy megkérdezheted, mi újság a chatekben.",
  "demoLabel": "Példák hangutasításokra",
  "heroAlt": "A Viavo egy CarPlay-kijelzőn",
  "bandPre": "A Siri nem beszél ",
@@ -64,10 +64,9 @@
    "Beérek kilencre dolgozni?"
   ],
   [
-   "Zene, rádió, podcastok",
+   "Zene és podcastok",
    [
     "Apple Music, Spotify, YouTube Music, Amazon Music, Deezer",
-    "Élő rádió az adó neve vagy frekvenciája alapján",
     "Megmondja, milyen dal szól éppen a rádióban",
     "Podcastok az Apple Podcasts appban"
    ],
@@ -181,7 +180,7 @@
  "faqItems": [
   [
    "Miben más a Viavo, mint a ChatGPT vagy a Gemini a CarPlay-ben?",
-   "A ChatGPT és a Gemini a CarPlay-ben beszélgetésre készült. A Viavo el is intézi, amit mondasz: felhív egy kontaktot, WhatsAppon is, felolvassa az új WhatsApp-üzeneteket és SMS-eket, és hanggal válaszol rájuk (iOS 27-en), zenét vagy rádióadót indít, egyetlen mondatból pedig megnyitja a navigációdban az útvonalat egy megállóval, vagy egy útba eső helyet."
+   "A ChatGPT és a Gemini a CarPlay-ben beszélgetésre készült. A Viavo el is intézi, amit mondasz: felhív egy kontaktot, WhatsAppon is, felolvassa az új WhatsApp-üzeneteket és SMS-eket, és hanggal válaszol rájuk (iOS 27-en), zenét indít, egyetlen mondatból pedig megnyitja a navigációdban az útvonalat egy megállóval, vagy egy útba eső helyet."
   ],
   [
    "Milyen nyelveken beszél a Viavo?",
@@ -205,7 +204,7 @@
   ],
   [
    "Milyen appokkal működik?",
-   "Apple Maps, Google Maps és Waze; Apple Music, Spotify, YouTube Music, Amazon Music, Deezer és Apple Podcasts; Simple Radio, TuneIn és iHeartRadio; WhatsApp, Viber, SMS, Telegram és Slack; Gmail-, iCloud- és Yahoo-levelezés; HomeKit, Naptár és Emlékeztetők. Más appokat is megnyit, ha kimondod a nevüket."
+   "Apple Maps, Google Maps és Waze; Apple Music, Spotify, YouTube Music, Amazon Music, Deezer és Apple Podcasts; WhatsApp, Viber, SMS, Telegram és Slack; Gmail-, iCloud- és Yahoo-levelezés; HomeKit, Naptár és Emlékeztetők. Más appokat is megnyit, ha kimondod a nevüket."
   ],
   [
    "Mennyibe kerül?",

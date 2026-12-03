@@ -26,7 +26,7 @@
    "title": "Con il telefono in mano, un incidente è fino a 12 volte più probabile.",
    "sub": "Quante volte è più probabile un incidente rispetto alla guida attenta:",
    "fix": "Chiami per nome, con la voce: nessun numero da comporre a mano. I messaggi vengono letti ad alta voce e rispondi a voce (iOS 27).",
-   "handsfree": "In un’analisi successiva degli stessi dati di guida, parlare al telefono a mani libere non è risultato associato a un rischio di incidente più alto."
+   "handsfree": "Nel 2019 una nuova analisi degli stessi dati ha separato il tenere in mano il telefono dal parlare: la conversazione in sé, con il telefono in mano o a mani libere, non è risultata associata a un rischio di incidente più alto, mentre tenere il telefono in mano è risultato associato a un rischio circa doppio."
   },
   "tiles": [
    {
@@ -52,7 +52,7 @@
   "riskTitle": "Il telefono in mano moltiplica il rischio",
   "riskLead": "Uno studio statunitense ha registrato la guida di tutti i giorni di oltre 3.500 persone e ha confrontato i momenti prima degli incidenti con la guida attenta. Le attività che distolgono lo sguardo dalla strada sono le più rischiose.[[dingus]] Per la composizione di un numero e la scrittura di messaggi, l’Osservatorio europeo per la sicurezza stradale cita lo stesso studio.[[erso]]",
   "riskCaption": "Quante volte è più probabile un incidente rispetto alla guida attenta.[[dingus]]",
-  "riskHandsfree": "In un’analisi successiva degli stessi dati di guida, parlare al telefono a mani libere non è risultato associato a un rischio di incidente più alto.[[dingus19]]",
+  "riskHandsfree": "Nel 2019 una nuova analisi degli stessi dati ha separato il tenere in mano il telefono dal parlare.[[dingus19]] La conversazione in sé, con il telefono in mano o a mani libere, non è risultata associata a un rischio di incidente più alto, mentre tenere il telefono in mano è risultato associato a un rischio circa doppio.[[erso]]",
   "riskFix": {
    "talk": "Viavo avvia la chiamata e tu parli attraverso gli altoparlanti dell’auto. Il telefono resta al suo posto.",
    "reach": "Il telefono resta dov’è: tutto parte da un solo pulsante sullo schermo dell’auto.",

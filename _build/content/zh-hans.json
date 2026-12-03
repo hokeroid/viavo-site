@@ -1,7 +1,7 @@
 {
  "meta": {
   "title": "CarPlay 上的中文语音助手 | Viavo",
-  "description": "轻点 Viavo，说“带我回家，顺路去一趟加油站”。导航应用就会打开途经加油站的路线。你也可以说出联系人姓名拨打电话，或说出电台名称收听广播。",
+  "description": "轻点 Viavo，说“带我回家，顺路去一趟加油站”。导航应用就会打开途经加油站的路线。你也可以说出联系人姓名拨打电话，或问问聊天里有什么新消息。",
   "ogTitle": "CarPlay 上的中文语音助手 | Viavo"
  },
  "qo": "“",
@@ -13,7 +13,7 @@
  "eyebrow": "CarPlay AI 助手",
  "h1a": "CarPlay 上的",
  "h1b": "中文语音助手",
- "sub": "轻点 Viavo，说“带我回家，顺路去一趟加油站”。导航应用就会打开途经加油站的路线。你也可以说出联系人姓名拨打电话，或说出电台名称收听广播。",
+ "sub": "轻点 Viavo，说“带我回家，顺路去一趟加油站”。导航应用就会打开途经加油站的路线。你也可以说出联系人姓名拨打电话，或问问聊天里有什么新消息。",
  "demoLabel": "查看语音指令示例",
  "heroAlt": "CarPlay 屏幕上的 Viavo",
  "bandPre": "Siri 不会说",
@@ -67,7 +67,6 @@
    "音乐与收听",
    [
     "Apple Music、Spotify、YouTube Music、Amazon Music、Deezer",
-    "电台直播：说出电台名称或频率",
     "识别电台里正在播放的歌曲",
     "在 Apple Podcasts 中收听播客"
    ],
@@ -181,7 +180,7 @@
  "faqItems": [
   [
    "Viavo 和 CarPlay 里的 ChatGPT、Gemini 有什么区别？",
-   "CarPlay 里的 ChatGPT 和 Gemini 是为对话而设计的。Viavo 还会照你说的去做：给联系人打电话（也能打 WhatsApp 电话），朗读新的 WhatsApp 消息和短信并按你口述的内容回复（iOS 27），播放音乐或电台；一句话就能在你的导航应用里打开中途加一站的路线，或沿途的某个地点。"
+   "CarPlay 里的 ChatGPT 和 Gemini 是为对话而设计的。Viavo 还会照你说的去做：给联系人打电话（也能打 WhatsApp 电话），朗读新的 WhatsApp 消息和短信并按你口述的内容回复（iOS 27），播放音乐；一句话就能在你的导航应用里打开中途加一站的路线，或沿途的某个地点。"
   ],
   [
    "Viavo 会说哪些语言？",
@@ -205,7 +204,7 @@
   ],
   [
    "Viavo 支持哪些应用？",
-   "Apple Maps、Google Maps 和 Waze；Apple Music、Spotify、YouTube Music、Amazon Music、Deezer 和 Apple Podcasts；Simple Radio、TuneIn 和 iHeartRadio；WhatsApp、Viber、短信、Telegram 和 Slack；Gmail、iCloud 和 Yahoo 邮箱；HomeKit、日历和提醒事项。说出名称，还能打开其他应用。"
+   "Apple Maps、Google Maps 和 Waze；Apple Music、Spotify、YouTube Music、Amazon Music、Deezer 和 Apple Podcasts；WhatsApp、Viber、短信、Telegram 和 Slack；Gmail、iCloud 和 Yahoo 邮箱；HomeKit、日历和提醒事项。说出名称，还能打开其他应用。"
   ],
   [
    "费用是多少？",

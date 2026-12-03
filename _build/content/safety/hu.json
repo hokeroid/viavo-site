@@ -26,7 +26,7 @@
    "title": "Telefonnal a kézben akár 12-szer valószínűbb a baleset.",
    "sub": "Hányszor valószínűbb a baleset, mint figyelmes vezetés közben:",
    "fix": "Hanggal, név szerint telefonálsz, így semmit sem tárcsázol kézzel. Az üzeneteket a Viavo felolvassa, te pedig hanggal válaszolsz rájuk (iOS 27).",
-   "handsfree": "Ugyanezen vezetési adatok egy későbbi elemzésében a kihangosított telefonálás nem járt együtt nagyobb balesetkockázattal."
+   "handsfree": "Ugyanezen adatok egy 2019-es újraelemzése elkülönítette a telefon kézben tartását a beszélgetéstől: maga a beszélgetés, akár kézben tartott telefonnal, akár kihangosítva, nem járt együtt nagyobb balesetkockázattal, a telefon kézben tartása viszont nagyjából kétszeres kockázattal járt együtt."
   },
   "tiles": [
    {
@@ -52,7 +52,7 @@
   "riskTitle": "A kézben tartott telefon megsokszorozza a kockázatot",
   "riskLead": "Egy amerikai tanulmány több mint 3 500 ember hétköznapi vezetését rögzítette, és a balesetek előtti pillanatokat a figyelmes vezetéssel vetette össze. A legnagyobb kockázatot azok a tevékenységek jelentik, amelyek elvonják a szemedet az útról.[[dingus]] Az Európai Közúti Közlekedésbiztonsági Megfigyelőközpont a tárcsázásnál és az üzenetírásnál ugyanerre a tanulmányra hivatkozik.[[erso]]",
   "riskCaption": "Hányszor valószínűbb a baleset, mint figyelmes vezetés közben.[[dingus]]",
-  "riskHandsfree": "Ugyanezen vezetési adatok egy későbbi elemzésében a kihangosított telefonálás nem járt együtt nagyobb balesetkockázattal.[[dingus19]]",
+  "riskHandsfree": "Ugyanezen adatok egy 2019-es újraelemzése elkülönítette a telefon kézben tartását a beszélgetéstől.[[dingus19]] Maga a beszélgetés, akár kézben tartott telefonnal, akár kihangosítva, nem járt együtt nagyobb balesetkockázattal, a telefon kézben tartása viszont nagyjából kétszeres kockázattal járt együtt.[[erso]]",
   "riskFix": {
    "talk": "A Viavo elindítja a hívást, te pedig az autó hangszóróin át beszélsz. A telefon a helyén marad.",
    "reach": "A telefon ott marad, ahol van: minden egyetlen gombbal indul az autó kijelzőjén.",

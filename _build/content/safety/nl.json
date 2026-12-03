@@ -26,7 +26,7 @@
    "title": "Met een telefoon in je hand is de kans op een ongeval tot 12 keer zo groot.",
    "sub": "Hoeveel keer zo groot de kans op een ongeval is als bij aandachtig rijden:",
    "fix": "Je belt op naam, met je stem, dus er wordt niets met de hand ingetoetst. Berichten worden voorgelezen en je antwoordt met je stem (iOS 27).",
-   "handsfree": "In een vervolganalyse van dezelfde rijgegevens hing handsfree bellen niet samen met een hogere kans op een ongeval."
+   "handsfree": "Een heranalyse uit 2019 van dezelfde gegevens hield het vasthouden van de telefoon en het praten uit elkaar: het gesprek zelf, met de telefoon in de hand of handsfree, hing niet samen met een hogere kans op een ongeval, terwijl het vasthouden van de telefoon in de hand samenhing met een ongeveer twee keer zo grote kans."
   },
   "tiles": [
    {
@@ -52,7 +52,7 @@
   "riskTitle": "De telefoon in je hand vermenigvuldigt het risico",
   "riskLead": "Een Amerikaanse studie legde het dagelijkse rijgedrag van meer dan 3.500 mensen vast en vergeleek de momenten vóór ongevallen met aandachtig rijden. Het risico is het grootst bij handelingen waarbij je je ogen van de weg haalt.[[dingus]] Voor nummers intoetsen en berichten typen haalt het Europees Waarnemingscentrum voor Verkeersveiligheid dezelfde studie aan.[[erso]]",
   "riskCaption": "Hoeveel keer zo groot de kans op een ongeval is als bij aandachtig rijden.[[dingus]]",
-  "riskHandsfree": "In een vervolganalyse van dezelfde rijgegevens hing handsfree bellen niet samen met een hogere kans op een ongeval.[[dingus19]]",
+  "riskHandsfree": "Een heranalyse uit 2019 van dezelfde gegevens hield het vasthouden van de telefoon en het praten uit elkaar.[[dingus19]] Het gesprek zelf, met de telefoon in de hand of handsfree, hing niet samen met een hogere kans op een ongeval, terwijl het vasthouden van de telefoon in de hand samenhing met een ongeveer twee keer zo grote kans.[[erso]]",
   "riskFix": {
    "talk": "Viavo start het gesprek en je praat via de speakers van de auto. De telefoon blijft liggen.",
    "reach": "De telefoon blijft waar hij is: alles begint met één knop op het autoscherm.",

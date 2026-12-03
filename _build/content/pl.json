@@ -1,7 +1,7 @@
 {
  "meta": {
   "title": "Asystent głosowy do CarPlay po polsku | Viavo",
-  "description": "Dotknij Viavo i powiedz „Prowadź mnie do domu przez stację benzynową”. Trasa z przystankiem otworzy się w Twojej nawigacji. Możesz też głosem zadzwonić do kogoś z kontaktów lub włączyć ulubioną stację radiową.",
+  "description": "Dotknij Viavo i powiedz „Prowadź mnie do domu przez stację benzynową”. Trasa z przystankiem otworzy się w Twojej nawigacji. Możesz też głosem zadzwonić do kogoś z kontaktów lub zapytać, co nowego na czatach.",
   "ogTitle": "Asystent głosowy do CarPlay po polsku | Viavo"
  },
  "qo": "„",
@@ -13,7 +13,7 @@
  "eyebrow": "Asystent AI do CarPlay",
  "h1a": "Asystent głosowy do CarPlay",
  "h1b": "po polsku",
- "sub": "Dotknij Viavo i powiedz „Prowadź mnie do domu przez stację benzynową”. Trasa z przystankiem otworzy się w Twojej nawigacji. Możesz też głosem zadzwonić do kogoś z kontaktów lub włączyć ulubioną stację radiową.",
+ "sub": "Dotknij Viavo i powiedz „Prowadź mnie do domu przez stację benzynową”. Trasa z przystankiem otworzy się w Twojej nawigacji. Możesz też głosem zadzwonić do kogoś z kontaktów lub zapytać, co nowego na czatach.",
  "demoLabel": "Zobacz przykładowe polecenia",
  "heroAlt": "Viavo na ekranie CarPlay",
  "bandPre": "Siri nie mówi ",
@@ -67,7 +67,6 @@
    "Muzyka i dźwięk",
    [
     "Apple Music, Spotify, YouTube Music, Amazon Music, Deezer",
-    "Radio na żywo po nazwie stacji lub częstotliwości",
     "Tytuł utworu, który leci w radiu",
     "Podcasty w Apple Podcasts"
    ],
@@ -181,7 +180,7 @@
  "faqItems": [
   [
    "Czym Viavo różni się od ChatGPT czy Gemini w CarPlay?",
-   "ChatGPT i Gemini w CarPlay są stworzone do rozmowy. Viavo także robi to, o co prosisz: dzwoni do kontaktu, również przez WhatsApp, czyta na głos nowe wiadomości z WhatsAppa i SMS-y oraz odpowiada na nie głosem (na iOS 27), włącza muzykę albo stację radiową, a jedno zdanie wystarczy, by otworzył w Twojej nawigacji trasę z przystankiem lub miejsce po drodze."
+   "ChatGPT i Gemini w CarPlay są stworzone do rozmowy. Viavo także robi to, o co prosisz: dzwoni do kontaktu, również przez WhatsApp, czyta na głos nowe wiadomości z WhatsAppa i SMS-y oraz odpowiada na nie głosem (na iOS 27), włącza muzykę, a jedno zdanie wystarczy, by otworzył w Twojej nawigacji trasę z przystankiem lub miejsce po drodze."
   ],
   [
    "W jakich językach mówi Viavo?",
@@ -205,7 +204,7 @@
   ],
   [
    "Z jakimi aplikacjami współpracuje Viavo?",
-   "Apple Maps, Google Maps i Waze; Apple Music, Spotify, YouTube Music, Amazon Music, Deezer i Apple Podcasts; Simple Radio, TuneIn i iHeartRadio; WhatsApp, Viber, SMS, Telegram i Slack; poczta Gmail, iCloud i Yahoo; HomeKit, Kalendarz i Przypomnienia. Otwiera też inne aplikacje po nazwie."
+   "Apple Maps, Google Maps i Waze; Apple Music, Spotify, YouTube Music, Amazon Music, Deezer i Apple Podcasts; WhatsApp, Viber, SMS, Telegram i Slack; poczta Gmail, iCloud i Yahoo; HomeKit, Kalendarz i Przypomnienia. Otwiera też inne aplikacje po nazwie."
   ],
   [
    "Ile kosztuje Viavo?",
