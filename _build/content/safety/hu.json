@@ -1,0 +1,98 @@
+{
+ "nav": "Biztonság",
+ "source": "Forrás",
+ "with": "A Viavóval",
+ "sec": "{n} mp",
+ "m": "{n} m",
+ "risk": {
+  "base": "Figyelmes vezetés",
+  "talk": "Telefonálás kézben tartott telefonnal",
+  "reach": "Nyúlás a telefonért",
+  "text": "Üzenetírás kézben tartott telefonnal",
+  "dial": "Tárcsázás kézben tartott telefonnal"
+ },
+ "x": {
+  "base": "1×",
+  "talk": "2,2×",
+  "reach": "4,8×",
+  "text": "6,1×",
+  "dial": "12,2×"
+ },
+ "home": {
+  "eyebrow": "Küldetésünk",
+  "title": "Biztonságosabb vezetés, kapcsolatban maradva.",
+  "lead": "Azt szeretnénk, hogy biztonságosabb legyen a vezetés, te pedig közben kapcsolatban maradj azokkal, akik fontosak neked. A kutatások egyértelműen megmutatják, mi áll ennek útjában: a telefon a kezedben.",
+  "chart": {
+   "title": "Telefonnal a kézben akár 12-szer valószínűbb a baleset.",
+   "sub": "Hányszor valószínűbb a baleset, mint figyelmes vezetés közben:",
+   "fix": "Hanggal, név szerint telefonálsz, így semmit sem tárcsázol kézzel. Az üzeneteket a Viavo felolvassa, te pedig hanggal válaszolsz rájuk (iOS 27).",
+   "handsfree": "Ugyanezen vezetési adatok egy későbbi elemzésében a kihangosított telefonálás nem járt együtt nagyobb balesetkockázattal."
+  },
+  "tiles": [
+   {
+    "n": "−7%",
+    "label": "Azokban az amerikai államokban, ahol betiltották a telefon kézben tartását vezetés közben, nagyjából 7%-kal alacsonyabb volt a járművezetők halálozási aránya, mint ahol semmilyen telefontilalom nem volt.",
+    "src": "zhu",
+    "fix": "A telefon a helyén marad: üzenetek, hívások és útvonalak hanggal, egyetlen gombbal az autó kijelzőjén."
+   }
+  ],
+  "how": "A Viavo egy nagy gomb az autó kijelzőjén. Felolvassa az üzeneteidet, elküldi a válaszaidat, telefonál és beállítja az útvonalat, mindezt hanggal, így a telefon a helyén marad, a szemed pedig az úton.",
+  "more": "Mit mondanak a kutatások"
+ },
+ "page": {
+  "title": "Biztonság: a telefon a helyén, a kapcsolat megmarad | Viavo",
+  "description": "Ha kézben tartott telefonon írsz üzenetet, nagyjából hatszor valószínűbb a baleset, mint figyelmes vezetés közben. A Viavo felolvassa az üzeneteket, elküldi a válaszaidat és telefonál, mindezt hanggal. A kutatások, forrásokkal.",
+  "eyebrow": "Biztonság",
+  "h1a": "Biztonságosabb vezetés,",
+  "h1b": "kapcsolatban maradva.",
+  "lead": "Küldetésünk, hogy biztonságosabbá tegyük a vezetést úgy, hogy közben ne szakadj el azoktól, akik fontosak neked. Itt összegyűjtöttük, mit mondanak a kutatások a telefonról a volán mögött, és mit vesz ki a kezedből a Viavo.",
+  "scaleTitle": "A probléma számokban",
+  "scaleText": "2025-ben 19 350 ember halt meg az Európai Unió útjain, naponta nagyjából 53.[[ec]]",
+  "scaleCaption": "Minden pont egy embert jelöl, aki 2025 egy átlagos napján halt meg az EU útjain, bármilyen okból.",
+  "riskTitle": "A kézben tartott telefon megsokszorozza a kockázatot",
+  "riskLead": "Egy amerikai tanulmány több mint 3 500 ember hétköznapi vezetését rögzítette, és a balesetek előtti pillanatokat a figyelmes vezetéssel vetette össze. A legnagyobb kockázatot azok a tevékenységek jelentik, amelyek elvonják a szemedet az útról.[[dingus]] Az Európai Közúti Közlekedésbiztonsági Megfigyelőközpont a tárcsázásnál és az üzenetírásnál ugyanerre a tanulmányra hivatkozik.[[erso]]",
+  "riskCaption": "Hányszor valószínűbb a baleset, mint figyelmes vezetés közben.[[dingus]]",
+  "riskHandsfree": "Ugyanezen vezetési adatok egy későbbi elemzésében a kihangosított telefonálás nem járt együtt nagyobb balesetkockázattal.[[dingus19]]",
+  "riskFix": {
+   "talk": "A Viavo elindítja a hívást, te pedig az autó hangszóróin át beszélsz. A telefon a helyén marad.",
+   "reach": "A telefon ott marad, ahol van: minden egyetlen gombbal indul az autó kijelzőjén.",
+   "text": "A Viavo felolvassa az üzenetet, te pedig hanggal válaszolsz.",
+   "dial": "Mondd: „Hívd fel Annát”, és a Viavo már hívja is. Semmit sem kell kézzel tárcsázni."
+  },
+  "eyesTitle": "Öt másodperc, amíg nem az utat nézed",
+  "eyesText": "Egy üzenet elolvasása vagy elküldése nagyjából öt másodpercre veszi le a szemed az útról.[[nhtsa]] 90 km/h-s sebességnél ez 125 méter, amelyet vakon teszel meg.",
+  "eyesMore": "Ha összesen több mint két másodpercig nem az utat nézed, legalább kétszeresére nő a baleset vagy a kis híján elkerült baleset kockázata.[[klauer]]",
+  "eyesCaption": "90 km/h-s sebességnél egy autó másodpercenként 25 métert tesz meg.",
+  "eyesFix": "A Viavo felolvassa az üzenetet: a szemed az úton marad.",
+  "lawsTitle": "Amikor a telefon kikerül a kézből",
+  "lawsText": "1999 és 2016 között azokban az amerikai államokban, ahol betiltották a telefon kézben tartását vezetés közben (a kihangosított telefonálás megengedett maradt), nagyjából 7%-kal alacsonyabb volt a járművezetők halálozási aránya, mint ahol semmilyen telefontilalom nem volt. Ahol csak a telefonálást vagy csak az üzenetírást tiltották, ott nem mutatkozott ilyen különbség.[[zhu]]",
+  "lawsCaption": "A járművezetők halálozási aránya: 100 a telefontilalom nélküli államokban, nagyjából 93 ott, ahol tilos kézben tartani a telefont.",
+  "lawsFix": "A telefon a helyén marad: üzenetek, hívások és útvonalak hanggal.",
+  "viavoTitle": "Amit a Viavo kivesz a kezedből",
+  "viavoLead": "Egy nagy gomb az autó kijelzőjén. A kijelző sosem mutatja sem azt, amit mondtál, sem a Viavo válaszát, csak azt, hogy a Viavo éppen figyel, gondolkodik vagy beszél. Minden más hanggal történik.",
+  "phoneTitle": "Üzenet telefonnal a kézben",
+  "phoneSteps": [
+   "Kézbe venni a telefont",
+   "Feloldani a zárolást",
+   "Elolvasni az üzenetet",
+   "Begépelni a választ",
+   "Elküldeni"
+  ],
+  "phoneEyes": "A szemed a kijelzőn, az egyik kezed nem a kormányon",
+  "viavoName": "Üzenet a Viavóval",
+  "viavoSteps": [
+   "A Viavo felolvassa",
+   "Koppintasz a gombra, és lediktálod a választ",
+   "A Viavo megismétli, kinek és mit küld",
+   "Megerősíted, és már el is ment"
+  ],
+  "viavoEyes": "A szemed az úton, a telefon a helyén marad",
+  "points": [
+   "Az új WhatsApp-üzeneteket és SMS-eket a Viavo felolvassa, amint megérkeznek, a válasz pedig csak akkor megy el, ha megerősítetted a címzettet és a szöveget. iOS 27-en működik, a Viavo-automatizálással, amelyet egyszer kell beállítanod, parkolás közben.",
+   "Hívás név szerint, iOS 27-en WhatsAppon is. A megállót tartalmazó útvonal a navigációs alkalmazásodban nyílik meg.",
+   "Az autó kijelzőjén semmi sem kéri, hogy a telefonodra nézz."
+  ],
+  "sourcesTitle": "Források",
+  "ctaTitle": "A telefon a helyén. A kapcsolat megmarad."
+ }
+}

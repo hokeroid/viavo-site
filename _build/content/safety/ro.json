@@ -1,0 +1,98 @@
+{
+ "nav": "Siguranță",
+ "source": "Sursă",
+ "with": "Cu Viavo",
+ "sec": "{n} s",
+ "m": "{n} m",
+ "risk": {
+  "base": "Condus atent",
+  "talk": "Convorbire cu telefonul în mână",
+  "reach": "Întinderea mâinii după telefon",
+  "text": "Scrierea de mesaje cu telefonul în mână",
+  "dial": "Formarea numărului cu telefonul în mână"
+ },
+ "x": {
+  "base": "1×",
+  "talk": "2,2×",
+  "reach": "4,8×",
+  "text": "6,1×",
+  "dial": "12,2×"
+ },
+ "home": {
+  "eyebrow": "Misiunea noastră",
+  "title": "Condus mai sigur, fără să pierdeți legătura.",
+  "lead": "Vrem ca șofatul să fie mai sigur, iar dvs. să rămâneți în legătură cu oamenii la care țineți. Cercetările arată clar ce stă în cale: telefonul din mână.",
+  "chart": {
+   "title": "Cu telefonul în mână, un accident e de până la 12 ori mai probabil.",
+   "sub": "De câte ori e mai probabil un accident, față de condusul atent:",
+   "fix": "Sunați pe cineva spunându-i numele, deci nu formați nimic cu mâna. Mesajele sunt citite cu voce tare, iar dvs. răspundeți la ele prin voce (iOS 27).",
+   "handsfree": "Într-o analiză ulterioară a acelorași date de condus, vorbitul la telefon în sistem mâini libere nu a fost asociat cu un risc mai mare de accident."
+  },
+  "tiles": [
+   {
+    "n": "−7%",
+    "label": "Statele americane care au interzis ținerea telefonului în mână la volan au avut o rată a mortalității șoferilor cu aproximativ 7% mai mică decât statele fără nicio interdicție privind telefonul.",
+    "src": "zhu",
+    "fix": "Telefonul rămâne deoparte: mesaje, apeluri și trasee prin voce, de la un singur buton pe ecranul mașinii."
+   }
+  ],
+  "how": "Viavo este un buton mare pe ecranul mașinii. Vă citește mesajele cu voce tare, vă trimite răspunsurile, sună și stabilește traseul prin voce, așa că telefonul rămâne deoparte, iar ochii dvs. rămân pe drum.",
+  "more": "Ce spun cercetările"
+ },
+ "page": {
+  "title": "Siguranță: telefonul deoparte, legătura păstrată | Viavo",
+  "description": "Scrisul mesajelor cu telefonul în mână face un accident de aproximativ șase ori mai probabil decât la condusul atent. Viavo citește mesajele cu voce tare, vă trimite răspunsurile și sună, totul prin voce. Cercetările, cu surse.",
+  "eyebrow": "Siguranță",
+  "h1a": "Condus mai sigur,",
+  "h1b": "fără să pierdeți legătura.",
+  "lead": "Misiunea noastră este ca șofatul să devină mai sigur, fără să vă rupă de oamenii la care țineți. Iată ce spun cercetările despre telefon la volan și ce vă ia Viavo din mâini.",
+  "scaleTitle": "Problema în cifre",
+  "scaleText": "În 2025, pe drumurile Uniunii Europene au murit 19.350 de oameni, aproximativ 53 în fiecare zi.[[ec]]",
+  "scaleCaption": "Fiecare punct reprezintă o persoană care a murit pe drumurile UE într-o zi obișnuită din 2025, din orice cauză.",
+  "riskTitle": "Telefonul în mână multiplică riscul",
+  "riskLead": "Un studiu american a înregistrat cum conduc zi de zi peste 3.500 de oameni și a comparat momentele dinaintea accidentelor cu condusul atent. Cel mai mare risc îl prezintă activitățile care vă fac să luați ochii de pe drum.[[dingus]] Observatorul European pentru Siguranță Rutieră citează același studiu pentru formarea numărului și scrierea de mesaje.[[erso]]",
+  "riskCaption": "De câte ori e mai probabil un accident, față de condusul atent.[[dingus]]",
+  "riskHandsfree": "Într-o analiză ulterioară a acelorași date de condus, vorbitul la telefon în sistem mâini libere nu a fost asociat cu un risc mai mare de accident.[[dingus19]]",
+  "riskFix": {
+   "talk": "Viavo inițiază apelul, iar dvs. vorbiți prin difuzoarele mașinii. Telefonul rămâne deoparte.",
+   "reach": "Telefonul rămâne unde este: totul pornește de la un singur buton pe ecranul mașinii.",
+   "text": "Viavo citește mesajul cu voce tare, iar dvs. răspundeți prin voce.",
+   "dial": "Spuneți „Sună-o pe Ana” și Viavo sună. Nu formați nimic cu mâna."
+  },
+  "eyesTitle": "Cinci secunde fără ochii pe drum",
+  "eyesText": "Citirea sau trimiterea unui mesaj vă ia ochii de pe drum pentru aproximativ cinci secunde.[[nhtsa]] La 90 km/h, asta înseamnă 125 de metri parcurși fără să vă uitați la drum.",
+  "eyesMore": "Dacă vă luați privirea de la drum mai mult de două secunde în total, riscul unui accident sau al unei situații în care accidentul e evitat la limită cel puțin se dublează.[[klauer]]",
+  "eyesCaption": "La 90 km/h, o mașină parcurge 25 de metri în fiecare secundă.",
+  "eyesFix": "Viavo citește mesajul cu voce tare: ochii rămân pe drum.",
+  "lawsTitle": "Când telefonul nu mai e în mână",
+  "lawsText": "În perioada 1999–2016, statele americane care au interzis ținerea telefonului în mână la volan (folosirea sistemului mâini libere a rămas permisă) au avut o rată a mortalității șoferilor cu aproximativ 7% mai mică decât statele fără nicio interdicție privind telefonul. Interdicțiile care vizau doar apelurile sau doar scrierea de mesaje nu au arătat o asemenea diferență.[[zhu]]",
+  "lawsCaption": "Rata mortalității șoferilor: 100 în statele fără interdicție privind telefonul, aproximativ 93 în statele care interzic telefonul ținut în mână.",
+  "lawsFix": "Telefonul rămâne deoparte: mesaje, apeluri și trasee prin voce.",
+  "viavoTitle": "Ce vă ia Viavo din mâini",
+  "viavoLead": "Un buton mare pe ecranul mașinii. Ecranul nu arată niciodată ce ați spus sau ce v-a răspuns Viavo, ci doar dacă Viavo ascultă, se gândește sau vorbește. Restul se face prin voce.",
+  "phoneTitle": "Un mesaj, cu telefonul în mână",
+  "phoneSteps": [
+   "Luați telefonul",
+   "Îl deblocați",
+   "Citiți mesajul",
+   "Tastați un răspuns",
+   "Îl trimiteți"
+  ],
+  "phoneEyes": "Ochii pe ecran, doar o mână pe volan",
+  "viavoName": "Un mesaj cu Viavo",
+  "viavoSteps": [
+   "Viavo îl citește cu voce tare",
+   "Atingeți butonul și dictați răspunsul",
+   "Viavo repetă cui îi trimite și ce",
+   "Confirmați, iar mesajul pleacă"
+  ],
+  "viavoEyes": "Ochii pe drum, telefonul rămâne deoparte",
+  "points": [
+   "Mesajele noi din WhatsApp și SMS sunt citite cu voce tare imediat ce sosesc, iar răspunsul pleacă doar după ce confirmați persoana și textul. Funcționează pe iOS 27 prin automatizarea Viavo, pe care o configurați o singură dată, când sunteți parcat.",
+   "Apeluri după nume, iar pe iOS 27 inclusiv pe WhatsApp. Un traseu cu o oprire se deschide în aplicația dvs. de navigație.",
+   "Nimic de pe ecranul mașinii nu vă cere să vă uitați în telefon."
+  ],
+  "sourcesTitle": "Surse",
+  "ctaTitle": "Telefonul stă deoparte. Legătura rămâne."
+ }
+}

@@ -1,0 +1,98 @@
+{
+ "nav": "Sicurezza",
+ "source": "Fonte",
+ "with": "Con Viavo",
+ "sec": "{n} s",
+ "m": "{n} m",
+ "risk": {
+  "base": "Guida attenta",
+  "talk": "Parlare con il telefono in mano",
+  "reach": "Allungare la mano verso il telefono",
+  "text": "Scrivere messaggi con il telefono in mano",
+  "dial": "Comporre un numero con il telefono in mano"
+ },
+ "x": {
+  "base": "1×",
+  "talk": "2,2×",
+  "reach": "4,8×",
+  "text": "6,1×",
+  "dial": "12,2×"
+ },
+ "home": {
+  "eyebrow": "La nostra missione",
+  "title": "Guidare più sicuri, senza perdere il contatto.",
+  "lead": "Vogliamo rendere la guida più sicura, mentre resti in contatto con le persone che contano. La ricerca è chiara su cosa si mette di mezzo: il telefono in mano.",
+  "chart": {
+   "title": "Con il telefono in mano, un incidente è fino a 12 volte più probabile.",
+   "sub": "Quante volte è più probabile un incidente rispetto alla guida attenta:",
+   "fix": "Chiami per nome, con la voce: nessun numero da comporre a mano. I messaggi vengono letti ad alta voce e rispondi a voce (iOS 27).",
+   "handsfree": "In un’analisi successiva degli stessi dati di guida, parlare al telefono a mani libere non è risultato associato a un rischio di incidente più alto."
+  },
+  "tiles": [
+   {
+    "n": "−7%",
+    "label": "Gli Stati USA che hanno vietato il telefono in mano alla guida avevano un tasso di mortalità dei conducenti più basso di circa il 7% rispetto agli Stati senza alcun divieto sul telefono.",
+    "src": "zhu",
+    "fix": "Il telefono resta al suo posto: messaggi, chiamate e percorsi a voce, da un solo pulsante sullo schermo dell’auto."
+   }
+  ],
+  "how": "Viavo è un grande pulsante sullo schermo dell’auto. Legge ad alta voce i tuoi messaggi, invia le tue risposte, chiama e imposta il percorso, tutto a voce. Così il telefono resta al suo posto e gli occhi restano sulla strada.",
+  "more": "Cosa dice la ricerca"
+ },
+ "page": {
+  "title": "Sicurezza: il telefono resta al suo posto, tu resti in contatto | Viavo",
+  "description": "Scrivere messaggi con il telefono in mano: un incidente circa sei volte più probabile rispetto alla guida attenta. Viavo legge i messaggi ad alta voce, invia le tue risposte e chiama a voce. La ricerca, con le fonti.",
+  "eyebrow": "Sicurezza",
+  "h1a": "Guidare più sicuri,",
+  "h1b": "senza perdere il contatto.",
+  "lead": "La nostra missione è rendere la guida più sicura senza tagliarti fuori dalle persone che contano. Ecco cosa dice la ricerca sul telefono al volante e cosa Viavo ti toglie dalle mani.",
+  "scaleTitle": "Il problema in numeri",
+  "scaleText": "Nel 2025 sulle strade dell’Unione europea sono morte 19.350 persone, circa 53 al giorno.[[ec]]",
+  "scaleCaption": "Ogni punto rappresenta una persona morta sulle strade dell’UE in un giorno medio del 2025, per qualsiasi causa.",
+  "riskTitle": "Il telefono in mano moltiplica il rischio",
+  "riskLead": "Uno studio statunitense ha registrato la guida di tutti i giorni di oltre 3.500 persone e ha confrontato i momenti prima degli incidenti con la guida attenta. Le attività che distolgono lo sguardo dalla strada sono le più rischiose.[[dingus]] Per la composizione di un numero e la scrittura di messaggi, l’Osservatorio europeo per la sicurezza stradale cita lo stesso studio.[[erso]]",
+  "riskCaption": "Quante volte è più probabile un incidente rispetto alla guida attenta.[[dingus]]",
+  "riskHandsfree": "In un’analisi successiva degli stessi dati di guida, parlare al telefono a mani libere non è risultato associato a un rischio di incidente più alto.[[dingus19]]",
+  "riskFix": {
+   "talk": "Viavo avvia la chiamata e tu parli attraverso gli altoparlanti dell’auto. Il telefono resta al suo posto.",
+   "reach": "Il telefono resta dov’è: tutto parte da un solo pulsante sullo schermo dell’auto.",
+   "text": "Viavo legge il messaggio ad alta voce e tu rispondi a voce.",
+   "dial": "Di’ «Chiama Anna» e Viavo chiama. Nessun numero da comporre a mano."
+  },
+  "eyesTitle": "Cinque secondi senza guardare la strada",
+  "eyesText": "Leggere o inviare un messaggio tiene gli occhi lontani dalla strada per circa cinque secondi.[[nhtsa]] A 90 km/h sono 125 metri percorsi senza guardare.",
+  "eyesMore": "Distogliere lo sguardo dalla strada per più di due secondi in totale fa almeno raddoppiare il rischio di incidente o di quasi incidente.[[klauer]]",
+  "eyesCaption": "A 90 km/h un’auto percorre 25 metri ogni secondo.",
+  "eyesFix": "Viavo legge il messaggio ad alta voce: gli occhi restano sulla strada.",
+  "lawsTitle": "Quando il telefono lascia la mano",
+  "lawsText": "Negli Stati Uniti, nel periodo 1999–2016, gli Stati che vietavano di tenere il telefono in mano alla guida (l’uso a mani libere restava consentito) avevano un tasso di mortalità dei conducenti più basso di circa il 7% rispetto agli Stati senza alcun divieto sul telefono. I divieti limitati alle sole chiamate o ai soli messaggi non hanno mostrato una differenza di questo tipo.[[zhu]]",
+  "lawsCaption": "Tasso di mortalità dei conducenti: 100 negli Stati senza divieti sul telefono, circa 93 in quelli che vietano il telefono in mano.",
+  "lawsFix": "Il telefono resta al suo posto: messaggi, chiamate e percorsi a voce.",
+  "viavoTitle": "Cosa Viavo ti toglie dalle mani",
+  "viavoLead": "Un grande pulsante sullo schermo dell’auto. Lo schermo non mostra mai cosa hai detto né la risposta di Viavo, solo se Viavo sta ascoltando, pensando o parlando. Tutto il resto si fa a voce.",
+  "phoneTitle": "Un messaggio, telefono in mano",
+  "phoneSteps": [
+   "Prendere il telefono",
+   "Sbloccarlo",
+   "Leggere il messaggio",
+   "Scrivere una risposta",
+   "Inviare"
+  ],
+  "phoneEyes": "Occhi sullo schermo, una mano lontana dal volante",
+  "viavoName": "Un messaggio con Viavo",
+  "viavoSteps": [
+   "Viavo lo legge ad alta voce",
+   "Tu premi il pulsante e dici la risposta",
+   "Viavo ripete a chi va e cosa dice",
+   "Tu confermi e viene inviato"
+  ],
+  "viavoEyes": "Occhi sulla strada, il telefono resta al suo posto",
+  "points": [
+   "I nuovi messaggi WhatsApp e SMS vengono letti ad alta voce appena arrivano, e una risposta parte solo dopo che hai confermato destinatario e testo. Funziona su iOS 27 con l’automazione Viavo, che configuri una volta sola da fermo.",
+   "Chiamate per nome, su iOS 27 anche su WhatsApp. Un percorso con una tappa si apre nel tuo navigatore.",
+   "Niente sullo schermo dell’auto ti chiede di guardare il telefono."
+  ],
+  "sourcesTitle": "Fonti",
+  "ctaTitle": "Il telefono resta al suo posto. Tu resti in contatto."
+ }
+}

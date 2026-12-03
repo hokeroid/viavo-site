@@ -1,0 +1,98 @@
+{
+ "nav": "Veiligheid",
+ "source": "Bron",
+ "with": "Met Viavo",
+ "sec": "{n} s",
+ "m": "{n} m",
+ "risk": {
+  "base": "Aandachtig rijden",
+  "talk": "Bellen met de telefoon in de hand",
+  "reach": "Naar de telefoon grijpen",
+  "text": "Berichten typen met de telefoon in de hand",
+  "dial": "Nummer intoetsen met de telefoon in de hand"
+ },
+ "x": {
+  "base": "1×",
+  "talk": "2,2×",
+  "reach": "4,8×",
+  "text": "6,1×",
+  "dial": "12,2×"
+ },
+ "home": {
+  "eyebrow": "Onze missie",
+  "title": "Veiliger rijden, zonder het contact te verliezen.",
+  "lead": "We willen dat autorijden veiliger wordt, terwijl je in contact blijft met de mensen die belangrijk voor je zijn. Onderzoek laat duidelijk zien wat daarbij in de weg zit: de telefoon in je hand.",
+  "chart": {
+   "title": "Met een telefoon in je hand is de kans op een ongeval tot 12 keer zo groot.",
+   "sub": "Hoeveel keer zo groot de kans op een ongeval is als bij aandachtig rijden:",
+   "fix": "Je belt op naam, met je stem, dus er wordt niets met de hand ingetoetst. Berichten worden voorgelezen en je antwoordt met je stem (iOS 27).",
+   "handsfree": "In een vervolganalyse van dezelfde rijgegevens hing handsfree bellen niet samen met een hogere kans op een ongeval."
+  },
+  "tiles": [
+   {
+    "n": "−7%",
+    "label": "Amerikaanse staten die de telefoon in de hand achter het stuur verboden, hadden een ongeveer 7% lager sterftecijfer onder bestuurders dan staten zonder enig telefoonverbod.",
+    "src": "zhu",
+    "fix": "De telefoon blijft liggen: berichten, gesprekken en routes met je stem, via één knop op het autoscherm."
+   }
+  ],
+  "how": "Viavo is één grote knop op het autoscherm. Het leest je berichten voor, verstuurt je antwoorden, belt en zet je route klaar, allemaal met je stem. Zo blijft je telefoon liggen en houd je je ogen op de weg.",
+  "more": "Wat onderzoek zegt"
+ },
+ "page": {
+  "title": "Veiligheid: de telefoon blijft liggen, jij blijft in contact | Viavo",
+  "description": "Berichten typen met de telefoon in de hand: de kans op een ongeval ongeveer zes keer zo groot als bij aandachtig rijden. Viavo leest berichten voor, verstuurt je antwoorden en belt, met je stem. Het onderzoek, met bronnen.",
+  "eyebrow": "Veiligheid",
+  "h1a": "Veiliger rijden,",
+  "h1b": "zonder het contact te verliezen.",
+  "lead": "Onze missie is autorijden veiliger te maken, zonder je af te sluiten van de mensen die belangrijk voor je zijn. Hier lees je wat onderzoek zegt over de telefoon achter het stuur, en wat Viavo je uit handen neemt.",
+  "scaleTitle": "Het probleem in cijfers",
+  "scaleText": "In 2025 kwamen op de wegen van de Europese Unie 19.350 mensen om het leven, ongeveer 53 per dag.[[ec]]",
+  "scaleCaption": "Elke stip is één persoon die in 2025 op een gemiddelde dag op de wegen van de EU om het leven kwam, door welke oorzaak ook.",
+  "riskTitle": "De telefoon in je hand vermenigvuldigt het risico",
+  "riskLead": "Een Amerikaanse studie legde het dagelijkse rijgedrag van meer dan 3.500 mensen vast en vergeleek de momenten vóór ongevallen met aandachtig rijden. Het risico is het grootst bij handelingen waarbij je je ogen van de weg haalt.[[dingus]] Voor nummers intoetsen en berichten typen haalt het Europees Waarnemingscentrum voor Verkeersveiligheid dezelfde studie aan.[[erso]]",
+  "riskCaption": "Hoeveel keer zo groot de kans op een ongeval is als bij aandachtig rijden.[[dingus]]",
+  "riskHandsfree": "In een vervolganalyse van dezelfde rijgegevens hing handsfree bellen niet samen met een hogere kans op een ongeval.[[dingus19]]",
+  "riskFix": {
+   "talk": "Viavo start het gesprek en je praat via de speakers van de auto. De telefoon blijft liggen.",
+   "reach": "De telefoon blijft waar hij is: alles begint met één knop op het autoscherm.",
+   "text": "Viavo leest het bericht voor en je antwoordt met je stem.",
+   "dial": "Zeg „Bel Anna” en Viavo belt. Er wordt niets met de hand ingetoetst."
+  },
+  "eyesTitle": "Vijf seconden zonder blik op de weg",
+  "eyesText": "Een bericht lezen of versturen haalt je ogen ongeveer vijf seconden van de weg.[[nhtsa]] Bij 90 km/u is dat 125 meter rijden zonder te kijken.",
+  "eyesMore": "Wie in totaal langer dan twee seconden van de weg wegkijkt, heeft minstens twee keer zoveel kans op een ongeval of bijna-ongeval.[[klauer]]",
+  "eyesCaption": "Bij 90 km/u legt een auto elke seconde 25 meter af.",
+  "eyesFix": "Viavo leest het bericht voor: je ogen blijven op de weg.",
+  "lawsTitle": "Als de telefoon uit je hand gaat",
+  "lawsText": "In de Verenigde Staten hadden staten die verboden om tijdens het rijden een telefoon vast te houden (handsfree gebruik bleef toegestaan), in de periode 1999–2016 een ongeveer 7% lager sterftecijfer onder bestuurders dan staten zonder enig telefoonverbod. Verboden op alleen bellen of alleen berichten typen lieten zo’n verschil niet zien.[[zhu]]",
+  "lawsCaption": "Sterftecijfer onder bestuurders: 100 in staten zonder telefoonverbod, ongeveer 93 in staten met een verbod op de telefoon in de hand.",
+  "lawsFix": "De telefoon blijft liggen: berichten, gesprekken en routes met je stem.",
+  "viavoTitle": "Wat Viavo je uit handen neemt",
+  "viavoLead": "Eén grote knop op het autoscherm. Het scherm laat nooit zien wat je hebt gezegd of wat Viavo antwoordt, alleen of Viavo luistert, nadenkt of spreekt. Al het andere gaat met je stem.",
+  "phoneTitle": "Een bericht, telefoon in de hand",
+  "phoneSteps": [
+   "Telefoon pakken",
+   "Ontgrendelen",
+   "Bericht lezen",
+   "Antwoord typen",
+   "Versturen"
+  ],
+  "phoneEyes": "Ogen op het scherm, een hand van het stuur",
+  "viavoName": "Een bericht met Viavo",
+  "viavoSteps": [
+   "Viavo leest het voor",
+   "Je drukt op de knop en spreekt je antwoord in",
+   "Viavo herhaalt naar wie het gaat en wat erin staat",
+   "Je bevestigt en het is verstuurd"
+  ],
+  "viavoEyes": "Ogen op de weg, de telefoon blijft liggen",
+  "points": [
+   "Nieuwe WhatsApp-berichten en sms’jes worden voorgelezen zodra ze binnenkomen, en een antwoord gaat pas weg als je ontvanger en tekst hebt bevestigd. Dit werkt op iOS 27 via de Viavo-automatisering, die je één keer instelt terwijl je geparkeerd staat.",
+   "Bellen op naam, op iOS 27 ook via WhatsApp. Een route met een tussenstop opent in je navigatie-app.",
+   "Niets op het autoscherm vraagt je om naar je telefoon te kijken."
+  ],
+  "sourcesTitle": "Bronnen",
+  "ctaTitle": "De telefoon blijft liggen. Jij blijft in contact."
+ }
+}

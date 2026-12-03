@@ -1,0 +1,98 @@
+{
+ "nav": "An toàn",
+ "source": "Nguồn",
+ "with": "Với Viavo",
+ "sec": "{n} giây",
+ "m": "{n} m",
+ "risk": {
+  "base": "Lái xe tập trung",
+  "talk": "Cầm điện thoại nói chuyện",
+  "reach": "Với tay lấy điện thoại",
+  "text": "Cầm điện thoại nhắn tin",
+  "dial": "Cầm điện thoại bấm số"
+ },
+ "x": {
+  "base": "1×",
+  "talk": "2,2×",
+  "reach": "4,8×",
+  "text": "6,1×",
+  "dial": "12,2×"
+ },
+ "home": {
+  "eyebrow": "Sứ mệnh của chúng tôi",
+  "title": "Lái xe an toàn hơn, vẫn giữ liên lạc.",
+  "lead": "Chúng tôi muốn việc lái xe trở nên an toàn hơn, mà bạn vẫn giữ được liên lạc với những người quan trọng. Nghiên cứu đã chỉ rõ điều gì cản trở: chiếc điện thoại trên tay bạn.",
+  "chart": {
+   "title": "Cầm điện thoại trên tay, nguy cơ tai nạn cao gấp tới 12 lần.",
+   "sub": "Nguy cơ tai nạn cao gấp bao nhiêu lần so với khi lái xe tập trung:",
+   "fix": "Bạn gọi theo tên bằng giọng nói, không phải bấm số bằng tay. Tin nhắn được đọc to và trả lời bằng giọng nói (iOS 27).",
+   "handsfree": "Trong một phân tích tiếp theo trên cùng dữ liệu lái xe, việc nghe gọi rảnh tay không cho thấy mối liên quan với nguy cơ tai nạn cao hơn."
+  },
+  "tiles": [
+   {
+    "n": "−7%",
+    "label": "Các bang của Mỹ cấm cầm điện thoại khi lái xe có tỷ lệ tài xế tử vong thấp hơn khoảng 7% so với các bang không có lệnh cấm điện thoại nào.",
+    "src": "zhu",
+    "fix": "Điện thoại cứ để yên: tin nhắn, cuộc gọi và lộ trình bằng giọng nói, từ một nút trên màn hình xe."
+   }
+  ],
+  "how": "Viavo là một nút lớn trên màn hình xe. Viavo đọc to tin nhắn của bạn, gửi tin trả lời, gọi điện và đặt lộ trình bằng giọng nói, nên điện thoại cứ để yên và mắt bạn luôn nhìn đường.",
+  "more": "Nghiên cứu nói gì"
+ },
+ "page": {
+  "title": "An toàn: điện thoại để yên, bạn vẫn giữ liên lạc | Viavo",
+  "description": "Khi cầm điện thoại nhắn tin, nguy cơ tai nạn cao gấp khoảng sáu lần so với khi lái xe tập trung. Viavo đọc to tin nhắn, gửi tin trả lời và gọi điện bằng giọng nói. Nghiên cứu kèm nguồn.",
+  "eyebrow": "An toàn",
+  "h1a": "Lái xe an toàn hơn,",
+  "h1b": "vẫn giữ liên lạc.",
+  "lead": "Sứ mệnh của chúng tôi là giúp việc lái xe an toàn hơn mà không cắt đứt bạn với những người quan trọng. Dưới đây là những gì nghiên cứu cho biết về điện thoại khi cầm lái, và những việc Viavo làm thay đôi tay bạn.",
+  "scaleTitle": "Vấn đề qua những con số",
+  "scaleText": "Năm 2025, 19.350 người đã tử vong trên đường bộ Liên minh châu Âu, khoảng 53 người mỗi ngày.[[ec]]",
+  "scaleCaption": "Mỗi chấm là một người đã tử vong trên đường bộ EU trong một ngày trung bình của năm 2025, do mọi nguyên nhân.",
+  "riskTitle": "Điện thoại trên tay làm nguy cơ tăng gấp nhiều lần",
+  "riskLead": "Một nghiên cứu ở Mỹ đã ghi lại việc lái xe hằng ngày của hơn 3.500 người và so sánh những khoảnh khắc trước khi xảy ra tai nạn với lúc lái xe tập trung. Những việc khiến mắt rời đường có nguy cơ cao nhất.[[dingus]] Đài quan sát An toàn Đường bộ châu Âu cũng dẫn cùng nghiên cứu này về việc bấm số và nhắn tin.[[erso]]",
+  "riskCaption": "Nguy cơ tai nạn cao gấp bao nhiêu lần so với khi lái xe tập trung.[[dingus]]",
+  "riskHandsfree": "Trong một phân tích tiếp theo trên cùng dữ liệu lái xe, việc nghe gọi rảnh tay không cho thấy mối liên quan với nguy cơ tai nạn cao hơn.[[dingus19]]",
+  "riskFix": {
+   "talk": "Viavo bắt đầu cuộc gọi, bạn nói chuyện qua loa xe. Điện thoại cứ để yên.",
+   "reach": "Điện thoại cứ ở nguyên chỗ: mọi thứ bắt đầu từ một nút trên màn hình xe.",
+   "text": "Viavo đọc to tin nhắn, bạn trả lời bằng giọng nói.",
+   "dial": "Nói “Gọi cho Lan”, Viavo sẽ gọi. Không phải bấm số bằng tay."
+  },
+  "eyesTitle": "Năm giây không nhìn đường",
+  "eyesText": "Đọc hoặc gửi một tin nhắn khiến mắt bạn rời đường khoảng năm giây.[[nhtsa]] Ở tốc độ 90 km/h, nghĩa là xe chạy 125 mét mà bạn không nhìn đường.",
+  "eyesMore": "Rời mắt khỏi đường tổng cộng hơn hai giây khiến nguy cơ tai nạn hoặc suýt tai nạn tăng ít nhất gấp đôi.[[klauer]]",
+  "eyesCaption": "Ở tốc độ 90 km/h, xe đi được 25 mét mỗi giây.",
+  "eyesFix": "Viavo đọc to tin nhắn: mắt bạn vẫn nhìn đường.",
+  "lawsTitle": "Khi điện thoại rời khỏi tay",
+  "lawsText": "Ở Mỹ, trong giai đoạn 1999–2016, các bang cấm cầm điện thoại khi lái xe (nghe gọi rảnh tay vẫn hợp pháp) có tỷ lệ tài xế tử vong thấp hơn khoảng 7% so với các bang không có lệnh cấm điện thoại nào. Lệnh cấm chỉ riêng việc gọi điện hoặc chỉ riêng việc nhắn tin không cho thấy khác biệt như vậy.[[zhu]]",
+  "lawsCaption": "Tỷ lệ tài xế tử vong: 100 ở các bang không cấm điện thoại, khoảng 93 ở các bang cấm cầm điện thoại.",
+  "lawsFix": "Điện thoại cứ để yên: tin nhắn, cuộc gọi và lộ trình bằng giọng nói.",
+  "viavoTitle": "Những việc Viavo làm thay đôi tay bạn",
+  "viavoLead": "Một nút lớn trên màn hình xe. Màn hình không bao giờ hiện lời bạn nói hay câu trả lời của Viavo, chỉ cho biết Viavo đang nghe, đang nghĩ hay đang nói. Mọi thứ khác đều bằng giọng nói.",
+  "phoneTitle": "Một tin nhắn, điện thoại trên tay",
+  "phoneSteps": [
+   "Cầm điện thoại lên",
+   "Mở khóa",
+   "Đọc tin nhắn",
+   "Gõ tin trả lời",
+   "Gửi"
+  ],
+  "phoneEyes": "Mắt nhìn màn hình, một tay rời vô lăng",
+  "viavoName": "Một tin nhắn với Viavo",
+  "viavoSteps": [
+   "Viavo đọc to tin nhắn",
+   "Bạn nhấn nút và nói tin trả lời",
+   "Viavo nhắc lại gửi cho ai và nội dung gì",
+   "Bạn xác nhận, tin được gửi đi"
+  ],
+  "viavoEyes": "Mắt nhìn đường, điện thoại cứ để yên",
+  "points": [
+   "Tin nhắn WhatsApp và SMS mới được đọc to ngay khi đến, và tin trả lời chỉ được gửi sau khi bạn xác nhận người nhận và nội dung. Tính năng này hoạt động trên iOS 27 qua tự động hóa Viavo, bạn chỉ cần thiết lập một lần khi đã đỗ xe.",
+   "Gọi theo tên, trên iOS 27 cả qua WhatsApp. Lộ trình có điểm dừng mở trong ứng dụng dẫn đường của bạn.",
+   "Không có gì trên màn hình xe bắt bạn phải nhìn vào điện thoại."
+  ],
+  "sourcesTitle": "Nguồn tham khảo",
+  "ctaTitle": "Điện thoại để yên. Bạn vẫn giữ liên lạc."
+ }
+}

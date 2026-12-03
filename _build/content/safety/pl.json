@@ -1,0 +1,98 @@
+{
+ "nav": "Bezpieczeństwo",
+ "source": "Źródło",
+ "with": "Z Viavo",
+ "sec": "{n} s",
+ "m": "{n} m",
+ "risk": {
+  "base": "Uważna jazda",
+  "talk": "Rozmowa z telefonem w ręce",
+  "reach": "Sięganie po telefon",
+  "text": "Pisanie wiadomości z telefonem w ręce",
+  "dial": "Wybieranie numeru z telefonem w ręce"
+ },
+ "x": {
+  "base": "1×",
+  "talk": "2,2×",
+  "reach": "4,8×",
+  "text": "6,1×",
+  "dial": "12,2×"
+ },
+ "home": {
+  "eyebrow": "Nasza misja",
+  "title": "Bezpieczniejsza jazda, a Ty wciąż w kontakcie.",
+  "lead": "Chcemy, żeby jazda była bezpieczniejsza, a kontakt z ludźmi, którzy są dla Ciebie ważni, nie urywał się po drodze. Badania jasno pokazują, co w tym przeszkadza: telefon w ręce.",
+  "chart": {
+   "title": "Z telefonem w ręce ryzyko wypadku jest do 12 razy większe.",
+   "sub": "Ile razy większe jest ryzyko wypadku w porównaniu z uważną jazdą:",
+   "fix": "Dzwonisz głosem, po imieniu, więc nie wybierasz numeru ręcznie. Wiadomości są czytane na głos, a Ty odpowiadasz na nie głosem (iOS 27).",
+   "handsfree": "W kolejnej analizie tych samych danych o jeździe rozmowa przez zestaw głośnomówiący nie wiązała się z wyższym ryzykiem wypadku."
+  },
+  "tiles": [
+   {
+    "n": "−7%",
+    "label": "W stanach USA, które zakazały trzymania telefonu w ręce podczas jazdy, wskaźnik zgonów kierowców był o około 7% niższy niż w stanach bez żadnych zakazów dotyczących telefonu.",
+    "src": "zhu",
+    "fix": "Telefon zostaje na miejscu: wiadomości, połączenia i trasy głosem, jednym przyciskiem na ekranie samochodu."
+   }
+  ],
+  "how": "Viavo to jeden duży przycisk na ekranie samochodu. Czyta Ci wiadomości na głos, a głosem wysyłasz odpowiedzi, dzwonisz i wyznaczasz trasę, więc telefon zostaje na miejscu, a wzrok na drodze.",
+  "more": "Co mówią badania"
+ },
+ "page": {
+  "title": "Bezpieczeństwo: telefon na miejscu, Ty w kontakcie | Viavo",
+  "description": "Pisanie wiadomości z telefonem w ręce: ryzyko wypadku mniej więcej sześć razy większe niż przy uważnej jeździe. Viavo czyta wiadomości na głos, a głosem wysyłasz odpowiedzi i dzwonisz. Badania wraz ze źródłami.",
+  "eyebrow": "Bezpieczeństwo",
+  "h1a": "Bezpieczniejsza jazda,",
+  "h1b": "a Ty wciąż w kontakcie.",
+  "lead": "Naszą misją jest bezpieczniejsza jazda bez odcinania Cię od ludzi, którzy są dla Ciebie ważni. Sprawdź, co badania mówią o telefonie za kierownicą i co Viavo wyjmuje Ci z rąk.",
+  "scaleTitle": "Problem w liczbach",
+  "scaleText": "W 2025 roku na drogach Unii Europejskiej zginęło 19 350 osób, około 53 każdego dnia.[[ec]]",
+  "scaleCaption": "Każda kropka to jedna osoba, która zginęła na drogach UE w przeciętnym dniu 2025 roku, bez względu na przyczynę.",
+  "riskTitle": "Telefon w ręce mnoży ryzyko",
+  "riskLead": "W amerykańskim badaniu zarejestrowano codzienną jazdę ponad 3500 osób i porównano chwile przed wypadkami z uważną jazdą. Najwyższe ryzyko niosą czynności, które odrywają wzrok od drogi.[[dingus]] Europejskie Obserwatorium Bezpieczeństwa Ruchu Drogowego przytacza dane z tego badania dotyczące wybierania numeru i pisania wiadomości.[[erso]]",
+  "riskCaption": "Ile razy większe jest ryzyko wypadku w porównaniu z uważną jazdą.[[dingus]]",
+  "riskHandsfree": "W kolejnej analizie tych samych danych o jeździe rozmowa przez zestaw głośnomówiący nie wiązała się z wyższym ryzykiem wypadku.[[dingus19]]",
+  "riskFix": {
+   "talk": "Viavo nawiązuje połączenie, a Ty rozmawiasz przez głośniki samochodu. Telefon zostaje na miejscu.",
+   "reach": "Telefon zostaje tam, gdzie jest: wszystko zaczyna się od jednego przycisku na ekranie samochodu.",
+   "text": "Viavo czyta wiadomość na głos, a Ty odpowiadasz głosem.",
+   "dial": "Powiedz „Zadzwoń do Ani”, a Viavo zadzwoni. Nie wybierasz numeru ręcznie."
+  },
+  "eyesTitle": "Pięć sekund na ślepo",
+  "eyesText": "Przeczytanie lub wysłanie wiadomości odrywa wzrok od drogi na mniej więcej pięć sekund.[[nhtsa]] Przy 90 km/h to 125 metrów przejechanych bez patrzenia na drogę.",
+  "eyesMore": "Odwracanie wzroku od drogi łącznie na dłużej niż dwie sekundy co najmniej podwaja ryzyko wypadku lub sytuacji bliskiej wypadkowi.[[klauer]]",
+  "eyesCaption": "Przy 90 km/h samochód pokonuje 25 metrów w każdej sekundzie.",
+  "eyesFix": "Viavo czyta wiadomość na głos: wzrok zostaje na drodze.",
+  "lawsTitle": "Gdy telefon znika z ręki",
+  "lawsText": "W amerykańskich stanach, które zakazały trzymania telefonu w ręce podczas jazdy (zestaw głośnomówiący pozostał dozwolony), wskaźnik zgonów kierowców był w latach 1999–2016 o około 7% niższy niż w stanach bez żadnych zakazów dotyczących telefonu. Przy zakazach obejmujących tylko rozmowy albo tylko pisanie wiadomości takiej różnicy nie stwierdzono.[[zhu]]",
+  "lawsCaption": "Wskaźnik zgonów kierowców: 100 w stanach bez zakazów dotyczących telefonu, około 93 w stanach z zakazem trzymania telefonu w ręce.",
+  "lawsFix": "Telefon zostaje na miejscu: wiadomości, połączenia i trasy głosem.",
+  "viavoTitle": "Co Viavo wyjmuje Ci z rąk",
+  "viavoLead": "Jeden duży przycisk na ekranie samochodu. Ekran nigdy nie pokazuje Twoich słów ani odpowiedzi Viavo, tylko to, czy Viavo słucha, myśli czy mówi. Wszystko inne dzieje się głosem.",
+  "phoneTitle": "Wiadomość z telefonem w ręce",
+  "phoneSteps": [
+   "Bierzesz telefon",
+   "Odblokowujesz go",
+   "Czytasz wiadomość",
+   "Wpisujesz odpowiedź",
+   "Wysyłasz"
+  ],
+  "phoneEyes": "Wzrok na ekranie, ręka poza kierownicą",
+  "viavoName": "Wiadomość z Viavo",
+  "viavoSteps": [
+   "Viavo czyta ją na głos",
+   "Naciskasz przycisk i mówisz, co odpisać",
+   "Viavo powtarza, do kogo i co wyśle",
+   "Potwierdzasz i wiadomość wychodzi"
+  ],
+  "viavoEyes": "Wzrok na drodze, telefon zostaje na miejscu",
+  "points": [
+   "Nowe wiadomości z WhatsAppa i SMS-y są czytane na głos, gdy tylko przyjdą, a odpowiedź wychodzi dopiero wtedy, gdy potwierdzisz odbiorcę i treść. Działa to na iOS 27 dzięki automatyzacji Viavo, którą konfigurujesz raz, na postoju.",
+   "Połączenia po imieniu, na iOS 27 także przez WhatsApp. Trasa z przystankiem otwiera się w Twojej nawigacji.",
+   "Nic na ekranie samochodu nie każe Ci patrzeć w telefon."
+  ],
+  "sourcesTitle": "Źródła",
+  "ctaTitle": "Telefon zostaje na miejscu. Ty zostajesz w kontakcie."
+ }
+}

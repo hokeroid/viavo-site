@@ -1,0 +1,98 @@
+{
+ "nav": "Säkerhet",
+ "source": "Källa",
+ "with": "Med Viavo",
+ "sec": "{n} s",
+ "m": "{n} m",
+ "risk": {
+  "base": "Uppmärksam körning",
+  "talk": "Prata med telefonen i handen",
+  "reach": "Sträcka sig efter telefonen",
+  "text": "Skriva meddelanden med telefonen i handen",
+  "dial": "Slå ett nummer med telefonen i handen"
+ },
+ "x": {
+  "base": "1×",
+  "talk": "2,2×",
+  "reach": "4,8×",
+  "text": "6,1×",
+  "dial": "12,2×"
+ },
+ "home": {
+  "eyebrow": "Vårt uppdrag",
+  "title": "Säkrare körning, utan att tappa kontakten.",
+  "lead": "Vi vill att det ska bli säkrare att köra bil, samtidigt som du håller kontakten med människorna som betyder något för dig. Forskningen är tydlig med vad som står i vägen: telefonen i handen.",
+  "chart": {
+   "title": "Med telefonen i handen är risken för en olycka upp till 12 gånger högre.",
+   "sub": "Hur många gånger högre risken för en olycka är jämfört med uppmärksam körning:",
+   "fix": "Du ringer med namn och med rösten, så inget nummer slås för hand. Meddelanden läses upp och besvaras med rösten (iOS 27).",
+   "handsfree": "I en uppföljande analys av samma kördata var samtal med handsfree inte förknippade med en högre olycksrisk."
+  },
+  "tiles": [
+   {
+    "n": "−7 %",
+    "label": "Amerikanska delstater som förbjöd att hålla telefonen i handen under körning hade omkring 7 % lägre dödlighet bland förare än delstater helt utan telefonförbud.",
+    "src": "zhu",
+    "fix": "Telefonen ligger kvar: meddelanden, samtal och rutter med rösten, från en knapp på bilens skärm."
+   }
+  ],
+  "how": "Viavo är en stor knapp på bilens skärm. Den läser upp dina meddelanden, skickar dina svar, ringer och lägger upp rutten, allt med rösten. Så ligger telefonen kvar och blicken stannar på vägen.",
+  "more": "Vad forskningen säger"
+ },
+ "page": {
+  "title": "Säkerhet: telefonen ligger kvar, du håller kontakten | Viavo",
+  "description": "Skriva meddelanden med telefonen i handen: risken för en olycka ungefär sex gånger så hög som vid uppmärksam körning. Viavo läser upp meddelanden, skickar dina svar och ringer med rösten. Forskningen, med källor.",
+  "eyebrow": "Säkerhet",
+  "h1a": "Säkrare körning,",
+  "h1b": "utan att tappa kontakten.",
+  "lead": "Vårt uppdrag är att göra bilkörning säkrare utan att du blir avskuren från människorna som betyder något. Här är vad forskningen säger om telefonen bakom ratten, och vad Viavo tar ur händerna på dig.",
+  "scaleTitle": "Problemet i siffror",
+  "scaleText": "År 2025 dog 19 350 människor på vägarna i Europeiska unionen, omkring 53 varje dag.[[ec]]",
+  "scaleCaption": "Varje prick är en människa som dog på EU:s vägar en genomsnittlig dag 2025, oavsett orsak.",
+  "riskTitle": "Telefonen i handen mångdubblar risken",
+  "riskLead": "En amerikansk studie spelade in vardagskörningen hos fler än 3 500 personer och jämförde ögonblicken före olyckor med uppmärksam körning. Uppgifter som tar blicken från vägen innebär högst risk.[[dingus]] Europeiska observatoriet för trafiksäkerhet hänvisar till samma studie när det gäller att slå nummer och skriva meddelanden.[[erso]]",
+  "riskCaption": "Hur många gånger högre risken för en olycka är jämfört med uppmärksam körning.[[dingus]]",
+  "riskHandsfree": "I en uppföljande analys av samma kördata var samtal med handsfree inte förknippade med en högre olycksrisk.[[dingus19]]",
+  "riskFix": {
+   "talk": "Viavo startar samtalet, och du pratar genom bilens högtalare. Telefonen ligger kvar.",
+   "reach": "Telefonen ligger där den ligger: allt börjar med en knapp på bilens skärm.",
+   "text": "Viavo läser upp meddelandet, och du svarar med rösten.",
+   "dial": "Säg ”Ring Anna”, så ringer Viavo. Inget nummer slås för hand."
+  },
+  "eyesTitle": "Fem sekunder utan blicken på vägen",
+  "eyesText": "Att läsa eller skicka ett meddelande tar blicken från vägen i ungefär fem sekunder.[[nhtsa]] I 90 km/h blir det 125 meter utan att du tittar.",
+  "eyesMore": "Den som tittar bort från vägen i mer än två sekunder sammanlagt löper minst dubbelt så stor risk för en olycka eller ett tillbud.[[klauer]]",
+  "eyesCaption": "I 90 km/h kör en bil 25 meter varje sekund.",
+  "eyesFix": "Viavo läser upp meddelandet: blicken stannar på vägen.",
+  "lawsTitle": "När telefonen lämnar handen",
+  "lawsText": "I USA hade delstater som förbjöd att hålla telefonen i handen under körning (handsfree var fortfarande tillåtet) under åren 1999–2016 omkring 7 % lägre dödlighet bland förare än delstater helt utan telefonförbud. Förbud mot att bara ringa eller bara skriva meddelanden visade ingen sådan skillnad.[[zhu]]",
+  "lawsCaption": "Dödlighet bland förare: 100 i delstater utan telefonförbud, omkring 93 i delstater med förbud mot att hålla telefonen i handen.",
+  "lawsFix": "Telefonen ligger kvar: meddelanden, samtal och rutter med rösten.",
+  "viavoTitle": "Vad Viavo tar ur händerna på dig",
+  "viavoLead": "En stor knapp på bilens skärm. Skärmen visar aldrig vad du sa eller vad Viavo svarar, bara om Viavo lyssnar, tänker eller pratar. Allt annat sker med rösten.",
+  "phoneTitle": "Ett meddelande med telefonen i handen",
+  "phoneSteps": [
+   "Ta upp telefonen",
+   "Lås upp den",
+   "Läs meddelandet",
+   "Skriv ett svar",
+   "Skicka"
+  ],
+  "phoneEyes": "Blicken på skärmen, en hand borta från ratten",
+  "viavoName": "Ett meddelande med Viavo",
+  "viavoSteps": [
+   "Viavo läser upp det",
+   "Du trycker på knappen och säger ditt svar",
+   "Viavo upprepar vem det går till och vad som står i det",
+   "Du bekräftar, och det skickas"
+  ],
+  "viavoEyes": "Blicken på vägen, telefonen ligger kvar",
+  "points": [
+   "Nya meddelanden i WhatsApp och sms läses upp när de kommer, och ett svar skickas först när du har bekräftat mottagare och text. Det fungerar på iOS 27 via Viavo-automatiseringen, som du ställer in en gång när du står parkerad.",
+   "Samtal med namn, på iOS 27 även via WhatsApp. En rutt med ett stopp öppnas i din navigeringsapp.",
+   "Inget på bilens skärm kräver att du tittar på telefonen."
+  ],
+  "sourcesTitle": "Källor",
+  "ctaTitle": "Telefonen ligger kvar. Du håller kontakten."
+ }
+}

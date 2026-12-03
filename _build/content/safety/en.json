@@ -1,0 +1,98 @@
+{
+ "nav": "Safety",
+ "source": "Source",
+ "with": "With Viavo",
+ "sec": "{n} s",
+ "m": "{n} m",
+ "risk": {
+  "base": "Attentive driving",
+  "talk": "Talking on a hand-held phone",
+  "reach": "Reaching for the phone",
+  "text": "Texting on a hand-held phone",
+  "dial": "Dialling on a hand-held phone"
+ },
+ "x": {
+  "base": "1×",
+  "talk": "2.2×",
+  "reach": "4.8×",
+  "text": "6.1×",
+  "dial": "12.2×"
+ },
+ "home": {
+  "eyebrow": "Our mission",
+  "title": "Safer driving, without losing touch.",
+  "lead": "We want driving to be safer while you stay in touch with the people who matter. Research is clear about what gets in the way: the phone in your hand.",
+  "chart": {
+   "title": "With a phone in your hand, a crash is up to 12 times more likely.",
+   "sub": "How many times more likely a crash is, compared with attentive driving:",
+   "fix": "You call by name with your voice, so nothing is dialled by hand. Messages are read aloud and answered by voice (iOS 27).",
+   "handsfree": "In a follow-up analysis of the same driving data, talking on a hands-free phone was not associated with a higher crash risk."
+  },
+  "tiles": [
+   {
+    "n": "−7%",
+    "label": "US states that banned holding a phone while driving had a driver death rate about 7% lower than states with no phone ban at all.",
+    "src": "zhu",
+    "fix": "The phone stays down: messages, calls and routes by voice, from one button on the car screen."
+   }
+  ],
+  "how": "Viavo is one big button on the car screen. It reads your messages aloud, sends your replies, calls and sets your route by voice, so the phone stays down and your eyes stay on the road.",
+  "more": "What the research says"
+ },
+ "page": {
+  "title": "Safety: the phone stays down, you stay in touch | Viavo",
+  "description": "Texting on a hand-held phone: a crash about six times as likely as in attentive driving. Viavo reads messages aloud, sends your replies and calls by voice. The research, with sources.",
+  "eyebrow": "Safety",
+  "h1a": "Safer driving,",
+  "h1b": "without losing touch.",
+  "lead": "Our mission is to make driving safer without cutting you off from the people who matter. Here is what research says about the phone at the wheel, and what Viavo takes out of your hands.",
+  "scaleTitle": "The problem in numbers",
+  "scaleText": "In 2025, 19,350 people died on the roads of the European Union, about 53 every day.[[ec]]",
+  "scaleCaption": "Each dot is one person who died on EU roads on an average day in 2025, from all causes.",
+  "riskTitle": "The phone in your hand multiplies the risk",
+  "riskLead": "A US study recorded the everyday driving of more than 3,500 people and compared the moments before crashes with attentive driving. Tasks that take your eyes off the road carry the highest risk.[[dingus]] The European Road Safety Observatory cites the same study for dialling and texting.[[erso]]",
+  "riskCaption": "How many times more likely a crash is, compared with attentive driving.[[dingus]]",
+  "riskHandsfree": "In a follow-up analysis of the same driving data, talking on a hands-free phone was not associated with a higher crash risk.[[dingus19]]",
+  "riskFix": {
+   "talk": "Viavo starts the call, and you talk through the car’s speakers. The phone stays down.",
+   "reach": "The phone stays where it is: everything starts from one button on the car screen.",
+   "text": "Viavo reads the message aloud, and you answer by voice.",
+   "dial": "Say “Call Anna”, and Viavo calls. Nothing is dialled by hand."
+  },
+  "eyesTitle": "Five seconds without the road",
+  "eyesText": "Reading or sending a text takes your eyes off the road for about five seconds.[[nhtsa]] At 90 km/h, that is 125 metres driven without looking.",
+  "eyesMore": "Looking away from the road for more than two seconds in total at least doubles the risk of a crash or near-crash.[[klauer]]",
+  "eyesCaption": "At 90 km/h a car covers 25 metres every second.",
+  "eyesFix": "Viavo reads the message aloud: your eyes stay on the road.",
+  "lawsTitle": "When the phone leaves the hand",
+  "lawsText": "In the United States, states that banned holding a phone while driving (hands-free use stayed legal) had a driver death rate about 7% lower than states with no phone ban at all, over 1999–2016. Bans on calling alone or on texting alone showed no such difference.[[zhu]]",
+  "lawsCaption": "Driver death rate: 100 in states with no phone ban, about 93 in states with a hand-held ban.",
+  "lawsFix": "The phone stays down: messages, calls and routes by voice.",
+  "viavoTitle": "What Viavo takes out of your hands",
+  "viavoLead": "One big button on the car screen. The screen never shows what you said or Viavo’s reply, only whether Viavo is listening, thinking or speaking. The rest happens by voice.",
+  "phoneTitle": "A message, phone in hand",
+  "phoneSteps": [
+   "Pick up the phone",
+   "Unlock it",
+   "Read the message",
+   "Type a reply",
+   "Send"
+  ],
+  "phoneEyes": "Eyes on the screen, a hand off the wheel",
+  "viavoName": "A message with Viavo",
+  "viavoSteps": [
+   "Viavo reads it aloud",
+   "You tap the button and say your reply",
+   "Viavo repeats who it goes to and what it says",
+   "You confirm, and it’s sent"
+  ],
+  "viavoEyes": "Eyes on the road, the phone stays down",
+  "points": [
+   "New WhatsApp and SMS messages are read aloud as they arrive, and a reply goes out only after you confirm the person and the text. This works on iOS 27 through the Viavo automation, which you set up once while parked.",
+   "Calls by name, on iOS 27 also in WhatsApp. A route with a stop opens in your navigation app.",
+   "Nothing on the car screen asks you to look at your phone."
+  ],
+  "sourcesTitle": "Sources",
+  "ctaTitle": "The phone stays down. You stay in touch."
+ }
+}

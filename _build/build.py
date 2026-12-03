@@ -95,6 +95,8 @@ SYMBOLS = '''<svg width="0" height="0" style="position:absolute" aria-hidden="tr
 <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-6.5-6-6.5-11a6.5 6.5 0 0 1 13 0c0 5-6.5 11-6.5 11Z"/><circle cx="12" cy="10" r="2.3"/></symbol>
 <symbol id="i-carplay" viewBox="0 0 24 24"><rect x="3" y="4.5" width="18" height="12.5" rx="2.5"/><circle cx="12" cy="10.75" r="2.75"/><path d="M9 20h6"/></symbol>
 <symbol id="i-down" viewBox="0 0 24 24"><path d="M12 4v11M7 10.5l5 5 5-5M5 19.5h14"/></symbol>
+<symbol id="i-phone" viewBox="0 0 24 24"><rect x="6.5" y="2.5" width="11" height="19" rx="2.5"/><path d="M10.5 18.5h3"/></symbol>
+<symbol id="i-voice" viewBox="0 0 24 24"><path d="M4 10v4M8 7v10M12 4v16M16 7v10M20 10v4"/></symbol>
 </defs></svg>'''
 MARK = ('<svg class="mark" viewBox="6 3 92 92" aria-hidden="true"><g><path d="M34 27 L62 85 L90 27" opacity=".2"/>'
         '<path d="M24 19 L52 77 L80 19" opacity=".45"/><path d="M14 11 L42 69 L70 11"/></g></svg>')
@@ -223,10 +225,11 @@ def header(T, lang, r, available, here=None, page_paths=None, campaign=None):
         items.append(f'<li><a href="{href}" lang="{L[code]["hreflang"]}" hreflang="{L[code]["hreflang"]}"{cur}>{L[code]["native"]}</a></li>')
     home = r + (L[lang]['folder'] + '/' if L[lang]['folder'] and lang in available else '')
     press_cur = ' aria-current="page"' if here == 'press' else ''
+    safety_cur = ' aria-current="page"' if here == 'safety' else ''
     return f'''<a class="skip" href="#main">{e(T["skip"])}</a>
 <header class="hdr"><div class="wrap">
 <a class="logo" href="{home}" aria-label="Viavo">{MARK}<span>viavo</span></a>
-<nav class="nav" aria-label="Viavo"><a href="{home}#features">{e(T["nFeatures"])}</a><a href="{home}#languages">{e(T["nLanguages"])}</a><a href="{r}press/"{press_cur}>{e(T["nPress"])}</a></nav>
+<nav class="nav" aria-label="Viavo"><a href="{home}#features">{e(T["nFeatures"])}</a><a href="{safety_href(lang, r)}"{safety_cur}>{e(safety_copy(lang)["nav"])}</a><a href="{home}#languages">{e(T["nLanguages"])}</a><a href="{r}press/"{press_cur}>{e(T["nPress"])}</a></nav>
 <div class="hdr-r">
 <details class="lang"><summary aria-label="{e(T["nLangMenu"])}"><span>{L[lang]["native"]}</span><span class="chev"></span></summary><ul>{"".join(items)}</ul></details>
 <a class="btn-store" href="{e(store_url(lang, campaign))}">App Store</a>
@@ -260,7 +263,7 @@ def footer(T, lang, r, available, campaign=None):
                     for c, *_ in LANGS if c in available)
     return f'''<footer class="wrap grid ftr">
 <div class="brand"><a class="logo" href="{home}" aria-label="Viavo">{MARK}<span>viavo</span></a><small>{brandsafe(T["eyebrow"])}</small>{badge(lang, r, campaign or "site-" + lang + "-footer").replace("{alt}", e(T["badgeAlt"]))}</div>
-<nav aria-label="{e(T["fPrivacy"])}"><a href="{legal("privacy")}">{e(T["fPrivacy"])}</a><a href="{legal("terms")}">{e(T["fTerms"])}</a><a href="{legal("messengers")}">{e(T["fMessengers"])}</a><a href="{legal("support")}">{e(T["fSupport"])}</a><a href="{r}press/">{e(T["fPress"])}</a>{answers}</nav>
+<nav aria-label="{e(T["fPrivacy"])}"><a href="{legal("privacy")}">{e(T["fPrivacy"])}</a><a href="{legal("terms")}">{e(T["fTerms"])}</a><a href="{legal("messengers")}">{e(T["fMessengers"])}</a><a href="{legal("support")}">{e(T["fSupport"])}</a><a href="{r}press/">{e(T["fPress"])}</a><a href="{safety_href(lang, r)}">{e(safety_copy(lang)["nav"])}</a>{answers}</nav>
 <ul class="fl">{langs}</ul>
 <div class="bot"><span>© 2026 Viavo</span><span>{brandsafe(T["tm"])}</span></div>
 </footer>
@@ -374,6 +377,7 @@ def home(lang, T, available):
 <div class="ph"><div class="phone"><div class="scr">{phones}<div class="island"></div></div></div></div>
 </div></section>
 ''')
+    out.append(safety_block(lang, r))
 
     # features
     cards = ''
@@ -461,6 +465,141 @@ def home(lang, T, available):
     out.append(mbar(T, lang, r))
     out.append('</body>\n</html>\n')
     return ''.join(out)
+
+
+SAFETY = {}
+SOURCES = []
+RISK = (('dial', 12.2), ('text', 6.1), ('reach', 4.8), ('talk', 2.2))
+RISK_ORDER = ('dial', 'text', 'reach', 'talk', 'base')
+RISK_TOP = max(v for _, v in RISK)
+
+
+def safety_copy(lang):
+    return SAFETY.get(lang) or SAFETY['en']
+
+
+def safety_href(lang, r):
+    f = L[lang]['folder'] if lang in SAFETY else ''
+    return f'{r}{f + "/" if f else ""}safety/'
+
+
+def source(key):
+    return next((i + 1, s) for i, s in enumerate(SOURCES) if s['id'] == key)
+
+
+def cited(text, S):
+    def ref(m):
+        n, _ = source(m.group(1))
+        return f'<sup class="ref"><a href="#src-{n}" aria-label="{e(S["source"])} {n}">{n}</a></sup>'
+    return re.sub(r'\[\[(\w+)\]\]', ref, brandsafe(text))
+
+
+def uncited(text):
+    return brandsafe(re.sub(r'\s*\[\[\w+\]\]', '', text))
+
+
+def risk_bars(S, keys, fixes=None):
+    value = dict(RISK, base=1)
+    rows = ''
+    for k in keys:
+        fix = f'<span class="bfix"><span class="who">{e(S["with"])}</span>{brandsafe(fixes[k])}</span>' if fixes and k in fixes else ''
+        rows += (f'<li{" class=base" if k == "base" else ""}><span class="bl">{brandsafe(S["risk"][k])}</span>'
+                 f'<span class="bt"><span class="bf" style="--p:{value[k] / RISK_TOP:.3f}"></span><span class="bv">{e(S["x"][k])}</span></span>{fix}</li>')
+    return f'<ol class="bars">{rows}</ol>'
+
+
+def dots(total, marked, cls):
+    return f'<div class="dots {cls}" aria-hidden="true">' + ''.join('<i class="m"></i>' if i >= total - marked else '<i></i>' for i in range(total)) + '</div>'
+
+
+def road(S):
+    segs = ''.join(f'<span class="sg"><i>{e(S["sec"].format(n=k))}</i><b></b><i>{e(S["m"].format(n=25 * k))}</i></span>' for k in range(1, 6))
+    return f'<div class="road" aria-hidden="true">{segs}</div>'
+
+
+def safety_block(lang, r):
+    S = safety_copy(lang)
+    H = S['home']
+    C = H['chart']
+    links = ' · '.join(f'<a href="{e(src["url"])}" rel="noopener">{e(src["short"])}</a>' for src in (source(k)[1] for k in ('dingus', 'dingus19')))
+    cards = (f'<div class="sf wide"><figure><h3>{brandsafe(C["title"])}</h3><figcaption class="l">{brandsafe(C["sub"])}</figcaption>{risk_bars(S, RISK_ORDER)}'
+             f'<p class="note">{uncited(C["handsfree"])}</p><p class="src">{e(S["page"]["sourcesTitle"])}: {links}</p></figure>'
+             f'<p class="fix"><span class="who">{e(S["with"])}</span>{brandsafe(C["fix"])}</p></div>')
+    for tile in H['tiles']:
+        _, src = source(tile['src'])
+        cards += (f'<div class="sf"><figure><p class="n">{e(tile["n"])}</p><figcaption class="l">{uncited(tile["label"])}</figcaption>{dots(100, 7, "d100")}'
+                  f'<p class="src">{e(S["source"])}: <a href="{e(src["url"])}" rel="noopener">{e(src["short"])}</a></p></figure>'
+                  f'<p class="fix"><span class="who">{e(S["with"])}</span>{brandsafe(tile["fix"])}</p></div>')
+    return f'''<section class="safety" id="safety"><div class="wrap">
+<p class="eyebrow">{brandsafe(H["eyebrow"])}</p><h2 class="h2">{brandsafe(H["title"])}</h2><p class="lead">{brandsafe(H["lead"])}</p>
+<div class="sfacts">{cards}</div>
+<div class="s-how"><p>{brandsafe(H["how"])}</p><a class="ul" href="{safety_href(lang, r)}">{brandsafe(H["more"])} →</a></div>
+</div></section>
+'''
+
+
+def safety_page(lang, T, available):
+    S = safety_copy(lang)
+    P = S['page']
+    folder = L[lang]['folder']
+    rel_path = (folder + '/' if folder else '') + 'safety/'
+    r = rel(rel_path.count('/'))
+    langs = [c for c, *_ in LANGS if c in available and c in SAFETY]
+    url = lambda c: f'{BASE_URL}/{(L[c]["folder"] + "/" if L[c]["folder"] else "")}safety/'
+    alts = ''.join(f'<link rel="alternate" hreflang="{L[c]["hreflang"]}" href="{url(c)}">\n' for c in langs)
+    alts += f'<link rel="alternate" hreflang="x-default" href="{url("en")}">\n'
+    campaign = f'site-{lang}-safety'
+    page_paths = {c: (L[c]['folder'] + '/' if L[c]['folder'] else '') + 'safety/' for c in langs}
+    out = [head(lang, P['title'], P['description'], url(lang), r, alts), '<body>', SYMBOLS,
+           header(T, lang, r, available, here='safety', page_paths=page_paths, campaign=campaign)]
+    c = lambda key: cited(P[key], S)
+    fix = lambda key: f'<p class="fix"><span class="who">{e(S["with"])}</span>{brandsafe(P[key])}</p>'
+    steps = lambda items: ''.join(f'<li><span>{brandsafe(x)}</span></li>' for x in items)
+    points = ''.join(f'<li>{cited(x, S)}</li>' for x in P['points'])
+    srcs = ''.join(f'<li id="src-{i + 1}"><span>{e(s["cite"])}</span> <a href="{e(s["url"])}" rel="noopener">{e(re.sub(r"^https?://(www\.)?", "", s["url"]).split("/")[0])}</a></li>'
+                   for i, s in enumerate(SOURCES))
+    out.append(f'''<main id="main" class="sp">
+<section class="hero"><div class="wrap">
+<p class="eyebrow">{brandsafe(P["eyebrow"])}</p>
+<h1 class="h1"><span>{brandsafe(P["h1a"])}</span> <span class="b">{brandsafe(P["h1b"])}</span></h1>
+<p class="lead">{c("lead")}</p>
+</div></section>
+<section class="sec"><div class="wrap grid sp-row">
+<div class="txt"><h2 class="h2">{brandsafe(P["scaleTitle"])}</h2><p class="lead">{c("scaleText")}</p></div>
+<figure class="fig">{dots(53, 0, "d53")}<figcaption>{c("scaleCaption")}</figcaption></figure>
+</div></section>
+<section class="sec"><div class="wrap grid sp-row">
+<div class="txt"><h2 class="h2">{brandsafe(P["riskTitle"])}</h2><p class="lead">{c("riskLead")}</p></div>
+<figure class="fig"><figcaption>{c("riskCaption")}</figcaption>{risk_bars(S, RISK_ORDER, P["riskFix"])}<p class="note">{c("riskHandsfree")}</p></figure>
+</div></section>
+<section class="sec"><div class="wrap grid sp-row">
+<div class="txt"><h2 class="h2">{brandsafe(P["eyesTitle"])}</h2><p class="lead">{c("eyesText")}</p><p class="lead">{c("eyesMore")}</p></div>
+<figure class="fig">{road(S)}<figcaption>{c("eyesCaption")}</figcaption>{fix("eyesFix")}</figure>
+</div></section>
+<section class="sec"><div class="wrap grid sp-row">
+<div class="txt"><h2 class="h2">{brandsafe(P["lawsTitle"])}</h2><p class="lead">{c("lawsText")}</p></div>
+<figure class="fig">{dots(100, 7, "d100")}<figcaption>{c("lawsCaption")}</figcaption>{fix("lawsFix")}</figure>
+</div></section>
+<section class="sec"><div class="wrap grid sp-viavo">
+<div class="txt"><h2 class="h2">{brandsafe(P["viavoTitle"])}</h2><p class="lead">{c("viavoLead")}</p></div>
+<div class="flows"><div class="flow off"><h3><svg aria-hidden="true"><use href="#i-phone"/></svg><span>{brandsafe(P["phoneTitle"])}</span></h3><ol>{steps(P["phoneSteps"])}</ol><p class="eyes">{brandsafe(P["phoneEyes"])}</p></div>
+<div class="flow on"><h3><svg aria-hidden="true"><use href="#i-voice"/></svg><span>{brandsafe(P["viavoName"])}</span></h3><ol>{steps(P["viavoSteps"])}</ol><p class="eyes">{brandsafe(P["viavoEyes"])}</p></div></div>
+<ul class="pts">{points}</ul>
+</div></section>
+<section class="sec srcs-sec" id="sources"><div class="wrap grid">
+<h2 class="h2">{brandsafe(P["sourcesTitle"])}</h2><ol class="srcs">{srcs}</ol>
+</div></section>
+<section class="dl"><div class="wrap">
+<img class="appicon" src="{r}assets/icon-208.png" alt="" width="104" height="104" loading="lazy">
+<h2 class="h2">{brandsafe(P["ctaTitle"])}</h2><p class="lead">{brandsafe(T["ctaSub"])}</p>
+<div class="cta-row">{badge(lang, r, campaign).replace("{alt}", e(T["badgeAlt"]))}{qr(lang, T, r)}</div>
+</div></section>
+</main>
+''')
+    out.append(footer(T, lang, r, available, campaign))
+    out.append(mbar(T, lang, r))
+    out.append('</body>\n</html>\n')
+    return rel_path, typeset(lang, ''.join(out))
 
 
 def press(T, available):
@@ -740,9 +879,18 @@ def main():
             content[c] = json.loads(f.read_text())
     en = content['en']
     available = set(content)
+    for c in available:
+        f = SRC / 'content/safety' / f'{c}.json'
+        if f.exists():
+            SAFETY[c] = json.loads(f.read_text())
+    SOURCES.extend(json.loads((SRC / 'content/safety/sources.json').read_text()))
     pages, answers = answer_index() if ANSWERS_LIVE else ({}, {})
     for (lang_, slug), (meta, _) in answers.items():
         ANSWER_LINKS.setdefault(lang_, []).append((slug, answer_label(meta)))
+    for c in SAFETY:
+        rel_path, page = safety_page(c, {**en, **content[c]}, available)
+        (ROOT / rel_path).mkdir(parents=True, exist_ok=True)
+        (ROOT / rel_path / 'index.html').write_text(page)
     qr_dir = ROOT / 'assets/qr'
     qr_dir.mkdir(exist_ok=True)
     for token in ('seo-google-answers', 'seo-google-whatsapp', 'seo-google-site', 'google-paid-qr', 'ads-paid-qr'):

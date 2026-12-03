@@ -1,0 +1,98 @@
+{
+ "nav": "Bezpečnost",
+ "source": "Zdroj",
+ "with": "S Viavo",
+ "sec": "{n} s",
+ "m": "{n} m",
+ "risk": {
+  "base": "Pozorná jízda",
+  "talk": "Hovor s telefonem v ruce",
+  "reach": "Sahání po telefonu",
+  "text": "Psaní zpráv s telefonem v ruce",
+  "dial": "Vytáčení čísla s telefonem v ruce"
+ },
+ "x": {
+  "base": "1×",
+  "talk": "2,2×",
+  "reach": "4,8×",
+  "text": "6,1×",
+  "dial": "12,2×"
+ },
+ "home": {
+  "eyebrow": "Naše poslání",
+  "title": "Bezpečnější jízda, a přitom stále ve spojení.",
+  "lead": "Chceme, aby byla jízda bezpečnější a abyste přitom zůstali ve spojení s lidmi, na kterých vám záleží. Výzkumy jasně ukazují, co tomu stojí v cestě: telefon v ruce.",
+  "chart": {
+   "title": "S telefonem v ruce je nehoda až 12krát pravděpodobnější.",
+   "sub": "Kolikrát je nehoda pravděpodobnější než při pozorné jízdě:",
+   "fix": "Voláte hlasem podle jména, takže nic nevytáčíte ručně. Zprávy vám Viavo přečte nahlas a vy na ně odpovíte hlasem (iOS 27).",
+   "handsfree": "V navazující analýze stejných dat z jízd nebylo telefonování přes hands-free spojeno s vyšším rizikem nehody."
+  },
+  "tiles": [
+   {
+    "n": "−7 %",
+    "label": "Americké státy, které zakázaly držet za jízdy telefon v ruce, měly asi o 7 % nižší úmrtnost řidičů než státy bez jakéhokoli zákazu používání telefonu.",
+    "src": "zhu",
+    "fix": "Telefon zůstává odložený: zprávy, hovory i trasy hlasem, jedním tlačítkem na obrazovce auta."
+   }
+  ],
+  "how": "Viavo je jedno velké tlačítko na obrazovce auta. Nahlas vám přečte zprávy, odešle vaše odpovědi, zavolá a nastaví trasu, to vše hlasem. Telefon tak zůstává odložený a vy nespouštíte oči ze silnice.",
+  "more": "Co říkají výzkumy"
+ },
+ "page": {
+  "title": "Bezpečnost: telefon odložený, vy ve spojení | Viavo",
+  "description": "Psaní zpráv s telefonem v ruce: nehoda je zhruba šestkrát pravděpodobnější než při pozorné jízdě. Viavo čte zprávy nahlas a na hlasový pokyn odesílá vaše odpovědi i volá. Přehled výzkumů se zdroji.",
+  "eyebrow": "Bezpečnost",
+  "h1a": "Bezpečnější jízda,",
+  "h1b": "a přitom stále ve spojení.",
+  "lead": "Naším posláním je, aby byla jízda bezpečnější a abyste přitom nepřišli o kontakt s lidmi, na kterých vám záleží. Tady je, co výzkumy říkají o telefonu za volantem a co vám Viavo vezme z rukou.",
+  "scaleTitle": "Problém v číslech",
+  "scaleText": "V roce 2025 zemřelo na silnicích Evropské unie 19 350 lidí, zhruba 53 každý den.[[ec]]",
+  "scaleCaption": "Každá tečka představuje jednoho člověka, který zemřel na silnicích EU v průměrný den roku 2025, bez ohledu na příčinu.",
+  "riskTitle": "Telefon v ruce násobí riziko",
+  "riskLead": "Americká studie zaznamenávala běžné jízdy více než 3 500 lidí a porovnávala okamžiky před nehodami s pozornou jízdou. Nejvyšší riziko představují činnosti, při kterých spouštíte oči ze silnice.[[dingus]] Na stejnou studii se u vytáčení čísla a psaní zpráv odvolává i Evropská observatoř bezpečnosti silničního provozu.[[erso]]",
+  "riskCaption": "Kolikrát je nehoda pravděpodobnější než při pozorné jízdě.[[dingus]]",
+  "riskHandsfree": "V navazující analýze stejných dat z jízd nebylo telefonování přes hands-free spojeno s vyšším rizikem nehody.[[dingus19]]",
+  "riskFix": {
+   "talk": "Viavo hovor zahájí a vy mluvíte přes reproduktory auta. Telefon zůstává odložený.",
+   "reach": "Telefon zůstává, kde je: všechno začíná jedním tlačítkem na obrazovce auta.",
+   "text": "Viavo zprávu přečte nahlas a vy odpovíte hlasem.",
+   "dial": "Řekněte „Zavolej Anně“ a Viavo zavolá. Nic se nevytáčí ručně."
+  },
+  "eyesTitle": "Pět sekund bez pohledu na silnici",
+  "eyesText": "Přečíst nebo odeslat zprávu znamená spustit oči ze silnice zhruba na pět sekund.[[nhtsa]] Při rychlosti 90 km/h tak ujedete 125 metrů naslepo.",
+  "eyesMore": "Když se celkem déle než dvě sekundy nedíváte na silnici, riziko nehody nebo situace, kdy k nehodě téměř dojde, se nejméně zdvojnásobí.[[klauer]]",
+  "eyesCaption": "Při rychlosti 90 km/h ujede auto každou sekundu 25 metrů.",
+  "eyesFix": "Viavo zprávu přečte nahlas a vy nespouštíte oči ze silnice.",
+  "lawsTitle": "Když telefon zmizí z ruky",
+  "lawsText": "V letech 1999–2016 měly americké státy, které zakázaly držet za jízdy telefon v ruce (telefonování přes hands-free zůstalo povolené), asi o 7 % nižší úmrtnost řidičů než státy bez jakéhokoli zákazu používání telefonu. Zákazy, které se týkaly jen hovorů nebo jen psaní zpráv, takový rozdíl neukázaly.[[zhu]]",
+  "lawsCaption": "Úmrtnost řidičů: 100 ve státech bez zákazu používání telefonu, asi 93 ve státech se zákazem držet telefon v ruce.",
+  "lawsFix": "Telefon zůstává odložený: zprávy, hovory i trasy hlasem.",
+  "viavoTitle": "Co vám Viavo vezme z rukou",
+  "viavoLead": "Jedno velké tlačítko na obrazovce auta. Obrazovka nikdy neukazuje, co jste řekli, ani odpověď Viavo, jen to, jestli Viavo poslouchá, přemýšlí, nebo mluví. Všechno ostatní probíhá hlasem.",
+  "phoneTitle": "Zpráva s telefonem v ruce",
+  "phoneSteps": [
+   "Vzít telefon",
+   "Odemknout ho",
+   "Přečíst zprávu",
+   "Napsat odpověď",
+   "Odeslat"
+  ],
+  "phoneEyes": "Oči na displeji, ruka mimo volant",
+  "viavoName": "Zpráva s Viavo",
+  "viavoSteps": [
+   "Viavo ji přečte nahlas",
+   "Klepnete na tlačítko a nadiktujete odpověď",
+   "Viavo zopakuje příjemce a text",
+   "Potvrdíte a zpráva odejde"
+  ],
+  "viavoEyes": "Oči na silnici, telefon zůstává odložený",
+  "points": [
+   "Nové zprávy z WhatsAppu a SMS Viavo přečte nahlas hned, jak přijdou, a odpověď odejde teprve poté, co potvrdíte příjemce a text. Funguje to v iOS 27 přes automatizaci Viavo, kterou jednou nastavíte při stání.",
+   "Hovory podle jména, v iOS 27 i přes WhatsApp. Trasa se zastávkou se otevře ve vaší navigaci.",
+   "Nic na obrazovce auta po vás nechce, abyste se dívali do telefonu."
+  ],
+  "sourcesTitle": "Zdroje",
+  "ctaTitle": "Telefon odložený. Vy ve spojení."
+ }
+}

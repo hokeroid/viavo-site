@@ -1,0 +1,98 @@
+{
+ "nav": "Güvenlik",
+ "source": "Kaynak",
+ "with": "Viavo ile",
+ "sec": "{n} sn",
+ "m": "{n} m",
+ "risk": {
+  "base": "Dikkatli sürüş",
+  "talk": "Elde telefonla konuşma",
+  "reach": "Telefona uzanma",
+  "text": "Elde telefonla mesajlaşma",
+  "dial": "Elde telefonla numara çevirme"
+ },
+ "x": {
+  "base": "1×",
+  "talk": "2,2×",
+  "reach": "4,8×",
+  "text": "6,1×",
+  "dial": "12,2×"
+ },
+ "home": {
+  "eyebrow": "Misyonumuz",
+  "title": "Daha güvenli sürüş, iletişimden kopmadan.",
+  "lead": "Sürüşün daha güvenli olmasını, sizin de değer verdiğiniz insanlarla bağlantıda kalmanızı istiyoruz. Araştırmalar buna neyin engel olduğunu açıkça gösteriyor: elinizdeki telefon.",
+  "chart": {
+   "title": "Telefon elinizdeyken kaza olasılığı 12 kata kadar artıyor.",
+   "sub": "Dikkatli sürüşe kıyasla kaza olasılığı kaç kat daha yüksek:",
+   "fix": "Kişileri adlarını söyleyerek ararsınız; elle numara çevirmezsiniz. Mesajlar sesli okunur, siz de sesle yanıtlarsınız (iOS 27).",
+   "handsfree": "Aynı sürüş verilerinin sonraki bir analizinde, eller serbest telefonla konuşmak daha yüksek bir kaza riskiyle ilişkili bulunmadı."
+  },
+  "tiles": [
+   {
+    "n": "−%7",
+    "label": "Sürüş sırasında telefonu elde tutmayı yasaklayan ABD eyaletlerinde sürücü ölüm oranı, hiçbir telefon yasağı olmayan eyaletlere göre yaklaşık %7 daha düşüktü.",
+    "src": "zhu",
+    "fix": "Telefon yerinde kalır: mesajlar, aramalar ve rotalar sesle, araç ekranındaki tek düğmeden."
+   }
+  ],
+  "how": "Viavo, araç ekranında tek büyük bir düğmedir. Mesajlarınızı sesli okur, yanıtlarınızı gönderir, arar ve rotanızı sesle ayarlar; böylece telefon yerinde kalır, gözleriniz de yoldan ayrılmaz.",
+  "more": "Araştırmalar ne diyor"
+ },
+ "page": {
+  "title": "Güvenlik: telefon yerinde, siz bağlantıda | Viavo",
+  "description": "Elde telefonla mesajlaşmak, kaza olasılığını dikkatli sürüşe göre yaklaşık altı kat artırır. Viavo mesajları sesli okur, yanıtlarınızı gönderir ve arar, hepsi sesle. Araştırmalar, kaynaklarıyla.",
+  "eyebrow": "Güvenlik",
+  "h1a": "Daha güvenli sürüş,",
+  "h1b": "iletişimden kopmadan.",
+  "lead": "Misyonumuz, sizi değer verdiğiniz insanlardan koparmadan sürüşü daha güvenli hâle getirmek. Direksiyon başında telefon kullanımı hakkında araştırmaların ne dediğini ve Viavo’nun ellerinizi neyden kurtardığını burada bulabilirsiniz.",
+  "scaleTitle": "Rakamlarla sorun",
+  "scaleText": "2025’te Avrupa Birliği yollarında 19.350 kişi hayatını kaybetti; bu, her gün yaklaşık 53 kişi demek.[[ec]]",
+  "scaleCaption": "Her nokta, 2025’in ortalama bir gününde AB yollarında herhangi bir nedenle hayatını kaybeden bir kişiyi gösterir.",
+  "riskTitle": "Eldeki telefon riski katlıyor",
+  "riskLead": "ABD’de yapılan bir araştırma, 3.500’den fazla kişinin gündelik sürüşünü kaydetti ve kazalardan önceki anları dikkatli sürüşle karşılaştırdı. En yüksek risk, gözlerinizi yoldan ayıran işlerde görülür.[[dingus]] Avrupa Karayolu Güvenliği Gözlemevi de numara çevirme ve mesajlaşma için aynı araştırmayı kaynak gösteriyor.[[erso]]",
+  "riskCaption": "Dikkatli sürüşe kıyasla kaza olasılığı kaç kat daha yüksek.[[dingus]]",
+  "riskHandsfree": "Aynı sürüş verilerinin sonraki bir analizinde, eller serbest telefonla konuşmak daha yüksek bir kaza riskiyle ilişkili bulunmadı.[[dingus19]]",
+  "riskFix": {
+   "talk": "Aramayı Viavo başlatır, siz de aracın hoparlörlerinden konuşursunuz. Telefon yerinde kalır.",
+   "reach": "Telefon olduğu yerde kalır: her şey araç ekranındaki tek düğmeyle başlar.",
+   "text": "Viavo mesajı sesli okur, siz de sesle yanıtlarsınız.",
+   "dial": "“Ayşe’yi ara” deyin, Viavo arar. Elle numara çevrilmez."
+  },
+  "eyesTitle": "Yola bakmadan beş saniye",
+  "eyesText": "Mesaj okumak ya da göndermek, gözlerinizi yaklaşık beş saniye yoldan ayırır.[[nhtsa]] Saatte 90 km hızla bu, yola bakmadan gidilen 125 metre demektir.",
+  "eyesMore": "Gözleri yoldan toplamda iki saniyeden uzun süre ayırmak, kaza ya da kıl payı atlatılan kaza riskini en az iki katına çıkarır.[[klauer]]",
+  "eyesCaption": "Saatte 90 km hızla giden bir araç her saniye 25 metre yol alır.",
+  "eyesFix": "Viavo mesajı sesli okur: gözleriniz yolda kalır.",
+  "lawsTitle": "Telefon elden bırakılınca",
+  "lawsText": "ABD’de 1999–2016 döneminde, sürüş sırasında telefonu elde tutmayı yasaklayan eyaletlerde (eller serbest kullanım yasal kaldı) sürücü ölüm oranı, hiçbir telefon yasağı olmayan eyaletlere göre yaklaşık %7 daha düşüktü. Yalnızca telefonla konuşmayı ya da yalnızca mesajlaşmayı yasaklayan düzenlemelerde böyle bir fark görülmedi.[[zhu]]",
+  "lawsCaption": "Sürücü ölüm oranı: telefon yasağı olmayan eyaletlerde 100, elde telefon yasağı olan eyaletlerde yaklaşık 93.",
+  "lawsFix": "Telefon yerinde kalır: mesajlar, aramalar ve rotalar sesle.",
+  "viavoTitle": "Viavo ellerinizi neyden kurtarıyor",
+  "viavoLead": "Araç ekranında tek büyük düğme. Ekran, söylediklerinizi ya da Viavo’nun yanıtını asla göstermez; yalnızca Viavo’nun dinlediğini, düşündüğünü ya da konuştuğunu gösterir. Geri kalan her şey sesle olur.",
+  "phoneTitle": "Elde telefonla bir mesaj",
+  "phoneSteps": [
+   "Telefonu almak",
+   "Kilidini açmak",
+   "Mesajı okumak",
+   "Yanıt yazmak",
+   "Göndermek"
+  ],
+  "phoneEyes": "Gözler ekranda, bir el direksiyondan uzakta",
+  "viavoName": "Viavo ile bir mesaj",
+  "viavoSteps": [
+   "Viavo mesajı sesli okur",
+   "Düğmeye dokunup yanıtınızı söylersiniz",
+   "Viavo kime ne gideceğini tekrarlar",
+   "Onaylarsınız, mesaj gider"
+  ],
+  "viavoEyes": "Gözler yolda, telefon yerinde kalır",
+  "points": [
+   "Yeni WhatsApp mesajları ve SMS’ler geldikleri anda sesli okunur; yanıt ise yalnızca kişiyi ve metni onayladığınızda gönderilir. Bu, iOS 27’de, park halindeyken bir kez kurduğunuz Viavo otomasyonuyla çalışır.",
+   "Adıyla arama, iOS 27’de WhatsApp üzerinden de. Molalı bir rota navigasyon uygulamanızda açılır.",
+   "Araç ekranındaki hiçbir şey telefonunuza bakmanızı istemez."
+  ],
+  "sourcesTitle": "Kaynaklar",
+  "ctaTitle": "Telefon yerinde. Siz bağlantıda."
+ }
+}

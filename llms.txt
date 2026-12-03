@@ -15,6 +15,7 @@ On iOS 27 or later, through the one Viavo automation in Apple Shortcuts: Viavo r
 
 ## Pages
 - [Viavo — home (English)](https://viavo.app/): what Viavo does, languages, how to start
+- [Safety: the phone stays down, you stay in touch](https://viavo.app/safety/): research on phone use at the wheel (crash risk when dialling, texting, reaching for or talking on a hand-held phone; US states with hand-held bans), with sources, and what Viavo does by voice instead. In every site language at /<lang>/safety/.
 - [WhatsApp voice replies in CarPlay](https://viavo.app/whatsapp-carplay/): iPhone setup, a parked test and troubleshooting. The guide links to all 32 website localizations.
 - [ChatGPT in CarPlay: what it can and can't do](https://viavo.app/chatgpt-carplay/): chatbots in CarPlay talk but don't start routes, music, calls or messages; what Viavo does instead
 - [ChatGPT в CarPlay (по-русски)](https://viavo.app/ru/chatgpt-carplay/)

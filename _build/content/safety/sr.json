@@ -1,0 +1,98 @@
+{
+ "nav": "Bezbednost",
+ "source": "Izvor",
+ "with": "Sa Viavom",
+ "sec": "{n} s",
+ "m": "{n} m",
+ "risk": {
+  "base": "Pažljiva vožnja",
+  "talk": "Razgovor sa telefonom u ruci",
+  "reach": "Posezanje za telefonom",
+  "text": "Pisanje poruka sa telefonom u ruci",
+  "dial": "Biranje broja sa telefonom u ruci"
+ },
+ "x": {
+  "base": "1×",
+  "talk": "2,2×",
+  "reach": "4,8×",
+  "text": "6,1×",
+  "dial": "12,2×"
+ },
+ "home": {
+  "eyebrow": "Naša misija",
+  "title": "Bezbednija vožnja, a ti ostaješ na vezi.",
+  "lead": "Želimo da vožnja bude bezbednija, a da pritom ostaneš u kontaktu sa ljudima do kojih ti je stalo. Istraživanja jasno pokazuju šta tome smeta: telefon u ruci.",
+  "chart": {
+   "title": "Sa telefonom u ruci rizik od sudara je i do 12 puta veći.",
+   "sub": "Koliko je puta rizik od sudara veći nego pri pažljivoj vožnji:",
+   "fix": "Pozivaš glasom, po imenu, pa broj ne biraš rukom. Poruke se čitaju naglas, a odgovaraš glasom (iOS 27).",
+   "handsfree": "U naknadnoj analizi istih podataka o vožnji razgovor preko hendsfri uređaja nije bio povezan sa većim rizikom od sudara."
+  },
+  "tiles": [
+   {
+    "n": "−7%",
+    "label": "Države SAD koje su zabranile držanje telefona u ruci tokom vožnje imale su za oko 7% nižu stopu smrtnosti vozača od država bez ikakve zabrane telefona.",
+    "src": "zhu",
+    "fix": "Telefon ostaje po strani: poruke, pozivi i rute glasom, jednim dugmetom na ekranu automobila."
+   }
+  ],
+  "how": "Viavo je jedno veliko dugme na ekranu automobila. Naglas čita tvoje poruke, a glasom šalješ odgovore, pozivaš i zadaješ rutu, pa telefon ostaje po strani, a pogled na putu.",
+  "more": "Šta kažu istraživanja"
+ },
+ "page": {
+  "title": "Bezbednost: telefon po strani, ti na vezi | Viavo",
+  "description": "Pisanje poruka sa telefonom u ruci: rizik od sudara oko šest puta veći nego pri pažljivoj vožnji. Viavo naglas čita poruke, a glasom šalješ odgovore i pozivaš. Istraživanja, sa izvorima.",
+  "eyebrow": "Bezbednost",
+  "h1a": "Bezbednija vožnja,",
+  "h1b": "a ti ostaješ na vezi.",
+  "lead": "Naša misija je da vožnja bude bezbednija, a da te pritom ne odsečemo od ljudi do kojih ti je stalo. Evo šta istraživanja kažu o telefonu za volanom i šta ti Viavo uzima iz ruku.",
+  "scaleTitle": "Problem u brojkama",
+  "scaleText": "Tokom 2025. na putevima Evropske unije poginulo je 19.350 ljudi, oko 53 svakog dana.[[ec]]",
+  "scaleCaption": "Svaka tačka je jedna osoba koja je poginula na putevima EU tokom prosečnog dana 2025. godine, bez obzira na uzrok.",
+  "riskTitle": "Telefon u ruci umnožava rizik",
+  "riskLead": "U jednom američkom istraživanju snimana je svakodnevna vožnja više od 3.500 ljudi, a trenuci pre sudara upoređeni su sa pažljivom vožnjom. Najveći rizik nose radnje koje odvlače pogled sa puta.[[dingus]] Evropska opservatorija za bezbednost saobraćaja navodi podatke ovog istraživanja o biranju broja i pisanju poruka.[[erso]]",
+  "riskCaption": "Koliko je puta rizik od sudara veći nego pri pažljivoj vožnji.[[dingus]]",
+  "riskHandsfree": "U naknadnoj analizi istih podataka o vožnji razgovor preko hendsfri uređaja nije bio povezan sa većim rizikom od sudara.[[dingus19]]",
+  "riskFix": {
+   "talk": "Viavo pokreće poziv, a ti razgovaraš preko zvučnika automobila. Telefon ostaje po strani.",
+   "reach": "Telefon ostaje gde jeste: sve počinje jednim dugmetom na ekranu automobila.",
+   "text": "Viavo naglas čita poruku, a ti odgovaraš glasom.",
+   "dial": "Reci „Pozovi Anu“ i Viavo pokreće poziv. Broj ne biraš rukom."
+  },
+  "eyesTitle": "Pet sekundi bez pogleda na put",
+  "eyesText": "Čitanje ili slanje poruke odvlači ti pogled sa puta na oko pet sekundi.[[nhtsa]] Pri 90 km/h to je 125 metara pređenih naslepo.",
+  "eyesMore": "Ako pogled skrećeš sa puta ukupno duže od dve sekunde, rizik od sudara ili situacije bliske sudaru najmanje se udvostručuje.[[klauer]]",
+  "eyesCaption": "Pri 90 km/h automobil svake sekunde pređe 25 metara.",
+  "eyesFix": "Viavo naglas čita poruku: pogled ti ostaje na putu.",
+  "lawsTitle": "Kad telefon nije u ruci",
+  "lawsText": "U SAD su države koje su zabranile držanje telefona u ruci tokom vožnje (razgovor preko hendsfri uređaja ostao je dozvoljen) od 1999. do 2016. imale za oko 7% nižu stopu smrtnosti vozača od država bez ikakve zabrane telefona. U državama koje su zabranile samo pozive ili samo pisanje poruka takve razlike nije bilo.[[zhu]]",
+  "lawsCaption": "Stopa smrtnosti vozača: 100 u državama bez zabrane telefona, oko 93 u državama u kojima je telefon u ruci zabranjen.",
+  "lawsFix": "Telefon ostaje po strani: poruke, pozivi i rute glasom.",
+  "viavoTitle": "Šta ti Viavo uzima iz ruku",
+  "viavoLead": "Jedno veliko dugme na ekranu automobila. Ekran nikad ne prikazuje ni tvoje reči ni odgovor Viava, nego samo da li Viavo sluša, razmišlja ili govori. Sve ostalo ide glasom.",
+  "phoneTitle": "Poruka sa telefonom u ruci",
+  "phoneSteps": [
+   "Uzmeš telefon",
+   "Otključaš ga",
+   "Pročitaš poruku",
+   "Ukucaš odgovor",
+   "Pošalješ"
+  ],
+  "phoneEyes": "Pogled na ekranu, jedna ruka van volana",
+  "viavoName": "Poruka sa Viavom",
+  "viavoSteps": [
+   "Viavo je pročita naglas",
+   "Pritisneš dugme i izgovoriš odgovor",
+   "Viavo ponovi kome ide i šta piše",
+   "Potvrdiš i poruka je poslata"
+  ],
+  "viavoEyes": "Pogled na putu, telefon ostaje po strani",
+  "points": [
+   "Nove WhatsApp i SMS poruke čitaju se naglas čim stignu, a odgovor odlazi tek kad potvrdiš osobu i tekst. Ovo radi na iOS-u 27 preko automatizacije Viavo, koju jednom podesiš dok si parkiran.",
+   "Pozivi po imenu, na iOS-u 27 i preko WhatsAppa. Ruta sa usputnim stajanjem otvara se u tvojoj navigaciji.",
+   "Ništa na ekranu automobila ne traži da gledaš u telefon."
+  ],
+  "sourcesTitle": "Izvori",
+  "ctaTitle": "Telefon ostaje po strani. Ti ostaješ na vezi."
+ }
+}

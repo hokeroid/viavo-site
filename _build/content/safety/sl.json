@@ -1,0 +1,98 @@
+{
+ "nav": "Varnost",
+ "source": "Vir",
+ "with": "Z Viavom",
+ "sec": "{n} s",
+ "m": "{n} m",
+ "risk": {
+  "base": "Pozorna vožnja",
+  "talk": "Pogovor s telefonom v roki",
+  "reach": "Seganje po telefonu",
+  "text": "Tipkanje sporočil s telefonom v roki",
+  "dial": "Izbiranje številke s telefonom v roki"
+ },
+ "x": {
+  "base": "1×",
+  "talk": "2,2×",
+  "reach": "4,8×",
+  "text": "6,1×",
+  "dial": "12,2×"
+ },
+ "home": {
+  "eyebrow": "Naše poslanstvo",
+  "title": "Varnejša vožnja, ne da bi izgubili stik.",
+  "lead": "Želimo, da je vožnja varnejša in da ob tem ostanete v stiku z ljudmi, ki so vam pomembni. Raziskave jasno kažejo, kaj temu stoji na poti: telefon v roki.",
+  "chart": {
+   "title": "S telefonom v roki je verjetnost nesreče do 12-krat večja.",
+   "sub": "Kolikokrat večja je verjetnost nesreče kot pri pozorni vožnji:",
+   "fix": "Kličete po imenu, z glasom, zato številke ne izbirate ročno. Sporočila slišite na glas, odgovor pa narekujete (iOS 27).",
+   "handsfree": "V nadaljnji analizi istih podatkov o vožnji prostoročno telefoniranje ni bilo povezano z večjim tveganjem za nesrečo."
+  },
+  "tiles": [
+   {
+    "n": "−7 %",
+    "label": "Ameriške zvezne države, ki so prepovedale držanje telefona v roki med vožnjo, so imele za približno 7 % nižjo umrljivost voznikov kot države brez kakršne koli prepovedi uporabe telefona.",
+    "src": "zhu",
+    "fix": "Telefon ostane odložen: sporočila, klici in poti z glasom, z enim gumbom na zaslonu avtomobila."
+   }
+  ],
+  "how": "Viavo je en velik gumb na zaslonu avtomobila. Sporočila vam prebere na glas, z glasom pa pošljete odgovor, pokličete ali nastavite pot, zato telefon ostane odložen, pogled pa na cesti.",
+  "more": "Kaj pravijo raziskave"
+ },
+ "page": {
+  "title": "Varnost: telefon odložen, vi v stiku | Viavo",
+  "description": "Tipkanje sporočil s telefonom v roki: približno šestkrat večja verjetnost nesreče kot pri pozorni vožnji. Viavo na glas prebere sporočila, z glasom pa pošljete odgovor in pokličete. Raziskave z viri.",
+  "eyebrow": "Varnost",
+  "h1a": "Varnejša vožnja,",
+  "h1b": "ne da bi izgubili stik.",
+  "lead": "Naše poslanstvo je narediti vožnjo varnejšo, ne da bi vas odrezali od ljudi, ki so vam pomembni. Preberite, kaj raziskave pravijo o telefonu za volanom in kaj vam Viavo vzame iz rok.",
+  "scaleTitle": "Problem v številkah",
+  "scaleText": "Leta 2025 je na cestah Evropske unije umrlo 19.350 ljudi, približno 53 vsak dan.[[ec]]",
+  "scaleCaption": "Vsaka pika je ena oseba, ki je na povprečen dan leta 2025 umrla na cestah EU, ne glede na vzrok.",
+  "riskTitle": "Telefon v roki pomnoži tveganje",
+  "riskLead": "V ameriški raziskavi so posneli vsakdanjo vožnjo več kot 3500 ljudi in trenutke pred nesrečami primerjali s pozorno vožnjo. Največje tveganje prinašajo opravila, ki odvrnejo pogled s ceste.[[dingus]] Evropski observatorij za varnost v cestnem prometu navaja podatke iste raziskave o izbiranju številke in tipkanju sporočil.[[erso]]",
+  "riskCaption": "Kolikokrat večja je verjetnost nesreče kot pri pozorni vožnji.[[dingus]]",
+  "riskHandsfree": "V nadaljnji analizi istih podatkov o vožnji prostoročno telefoniranje ni bilo povezano z večjim tveganjem za nesrečo.[[dingus19]]",
+  "riskFix": {
+   "talk": "Viavo vzpostavi klic, vi pa govorite prek zvočnikov avtomobila. Telefon ostane odložen.",
+   "reach": "Telefon ostane, kjer je: vse se začne z enim gumbom na zaslonu avtomobila.",
+   "text": "Viavo na glas prebere sporočilo, vi pa odgovorite z glasom.",
+   "dial": "Recite »Pokliči Ano« in Viavo pokliče. Številke ne izbirate ročno."
+  },
+  "eyesTitle": "Pet sekund brez pogleda na cesto",
+  "eyesText": "Branje ali pošiljanje sporočila vam odvrne pogled s ceste za približno pet sekund.[[nhtsa]] Pri 90 km/h to pomeni 125 metrov vožnje na slepo.",
+  "eyesMore": "Če skupno gledate stran od ceste dlje kot dve sekundi, se tveganje za nesrečo ali skoraj nesrečo vsaj podvoji.[[klauer]]",
+  "eyesCaption": "Pri 90 km/h avtomobil vsako sekundo prevozi 25 metrov.",
+  "eyesFix": "Viavo na glas prebere sporočilo: pogled ostane na cesti.",
+  "lawsTitle": "Ko telefon ni v roki",
+  "lawsText": "V ZDA so imele zvezne države, ki so prepovedale držanje telefona v roki med vožnjo (prostoročno telefoniranje je ostalo dovoljeno), v obdobju 1999–2016 za približno 7 % nižjo umrljivost voznikov kot države brez kakršne koli prepovedi uporabe telefona. V državah, ki so prepovedale samo klicanje ali samo tipkanje sporočil, take razlike ni bilo.[[zhu]]",
+  "lawsCaption": "Umrljivost voznikov: 100 v državah brez prepovedi uporabe telefona, približno 93 v državah s prepovedjo telefona v roki.",
+  "lawsFix": "Telefon ostane odložen: sporočila, klici in poti z glasom.",
+  "viavoTitle": "Kaj vam Viavo vzame iz rok",
+  "viavoLead": "En velik gumb na zaslonu avtomobila. Zaslon nikoli ne pokaže, kaj ste rekli ali kaj odgovori Viavo, temveč le, ali Viavo posluša, razmišlja ali govori. Vse drugo poteka z glasom.",
+  "phoneTitle": "Sporočilo s telefonom v roki",
+  "phoneSteps": [
+   "Vzamete telefon",
+   "Odklenete ga",
+   "Preberete sporočilo",
+   "Natipkate odgovor",
+   "Pošljete"
+  ],
+  "phoneEyes": "Oči na zaslonu, ena roka stran od volana",
+  "viavoName": "Sporočilo z Viavom",
+  "viavoSteps": [
+   "Viavo ga prebere na glas",
+   "Tapnete gumb in izgovorite odgovor",
+   "Viavo ponovi, komu gre in kaj piše",
+   "Potrdite in sporočilo je poslano"
+  ],
+  "viavoEyes": "Oči na cesti, telefon ostane odložen",
+  "points": [
+   "Nova sporočila WhatsApp in SMS slišite na glas takoj, ko prispejo, odgovor pa se pošlje šele, ko potrdite prejemnika in besedilo. To deluje na iOS 27 prek avtomatizacije Viavo, ki jo enkrat nastavite v parkiranem avtu.",
+   "Klici po imenu, na iOS 27 tudi v WhatsAppu. Pot s postankom se odpre v vaši navigaciji.",
+   "Nič na zaslonu avtomobila vas ne prosi, da pogledate telefon."
+  ],
+  "sourcesTitle": "Viri",
+  "ctaTitle": "Telefon ostane odložen. Vi ostanete v stiku."
+ }
+}

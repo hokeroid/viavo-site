@@ -1,0 +1,98 @@
+{
+ "nav": "Sicherheit",
+ "source": "Quelle",
+ "with": "Mit Viavo",
+ "sec": "{n} s",
+ "m": "{n} m",
+ "risk": {
+  "base": "Aufmerksames Fahren",
+  "talk": "Telefonieren mit dem Handy in der Hand",
+  "reach": "Nach dem Handy greifen",
+  "text": "Nachrichten tippen mit dem Handy in der Hand",
+  "dial": "Nummer wählen mit dem Handy in der Hand"
+ },
+ "x": {
+  "base": "1×",
+  "talk": "2,2×",
+  "reach": "4,8×",
+  "text": "6,1×",
+  "dial": "12,2×"
+ },
+ "home": {
+  "eyebrow": "Unsere Mission",
+  "title": "Sicherer fahren, ohne den Kontakt zu verlieren.",
+  "lead": "Wir wollen, dass Autofahren sicherer wird und du dabei mit den Menschen in Kontakt bleibst, die dir wichtig sind. Die Forschung zeigt klar, was dem im Weg steht: das Handy in der Hand.",
+  "chart": {
+   "title": "Mit dem Handy in der Hand ist ein Unfall bis zu 12-mal wahrscheinlicher.",
+   "sub": "Wie viel Mal wahrscheinlicher ein Unfall ist als bei aufmerksamem Fahren:",
+   "fix": "Du nennst einen Namen und rufst per Sprache an, also wird nichts von Hand gewählt. Nachrichten werden vorgelesen und per Sprache beantwortet (iOS 27).",
+   "handsfree": "In einer Folgeanalyse derselben Fahrdaten ging Telefonieren über die Freisprecheinrichtung nicht mit einem höheren Unfallrisiko einher."
+  },
+  "tiles": [
+   {
+    "n": "−7 %",
+    "label": "US-Bundesstaaten, die das Handy in der Hand am Steuer verboten haben, hatten eine um rund 7 % niedrigere Todesrate bei Autofahrern als Staaten ganz ohne Handyverbot.",
+    "src": "zhu",
+    "fix": "Das Handy bleibt liegen: Nachrichten, Anrufe und Routen per Sprache, mit einer Taste auf dem Autodisplay."
+   }
+  ],
+  "how": "Viavo ist eine große Taste auf dem Autodisplay. Es liest deine Nachrichten vor, schickt deine Antworten, ruft an und plant deine Route, alles per Sprache. So bleibt das Handy liegen und dein Blick auf der Straße.",
+  "more": "Was die Forschung sagt"
+ },
+ "page": {
+  "title": "Sicherheit: Das Handy bleibt liegen, du bleibst in Kontakt | Viavo",
+  "description": "Nachrichten tippen mit dem Handy in der Hand: ein Unfall etwa sechsmal so wahrscheinlich wie bei aufmerksamem Fahren. Viavo liest Nachrichten vor, schickt deine Antworten und ruft per Sprache an. Die Forschung, mit Quellen.",
+  "eyebrow": "Sicherheit",
+  "h1a": "Sicherer fahren,",
+  "h1b": "ohne den Kontakt zu verlieren.",
+  "lead": "Unsere Mission ist es, Autofahren sicherer zu machen, ohne dich von den Menschen abzuschneiden, die dir wichtig sind. Hier steht, was die Forschung über das Handy am Steuer sagt und was Viavo dir aus der Hand nimmt.",
+  "scaleTitle": "Das Problem in Zahlen",
+  "scaleText": "2025 starben auf den Straßen der Europäischen Union 19.350 Menschen, etwa 53 an jedem Tag.[[ec]]",
+  "scaleCaption": "Jeder Punkt steht für einen Menschen, der an einem durchschnittlichen Tag 2025 auf den Straßen der EU starb, gleich aus welcher Ursache.",
+  "riskTitle": "Das Handy in der Hand vervielfacht das Risiko",
+  "riskLead": "Eine US-Studie zeichnete das alltägliche Fahren von mehr als 3.500 Menschen auf und verglich die Momente vor Unfällen mit aufmerksamem Fahren. Am riskantesten sind Tätigkeiten, bei denen der Blick die Straße verlässt.[[dingus]] Für das Wählen und das Tippen von Nachrichten führt die Europäische Beobachtungsstelle für Straßenverkehrssicherheit dieselbe Studie an.[[erso]]",
+  "riskCaption": "Wie viel Mal wahrscheinlicher ein Unfall ist als bei aufmerksamem Fahren.[[dingus]]",
+  "riskHandsfree": "In einer Folgeanalyse derselben Fahrdaten ging Telefonieren über die Freisprecheinrichtung nicht mit einem höheren Unfallrisiko einher.[[dingus19]]",
+  "riskFix": {
+   "talk": "Viavo startet den Anruf, und du sprichst über die Lautsprecher im Auto. Das Handy bleibt liegen.",
+   "reach": "Das Handy bleibt, wo es ist: Alles beginnt mit einer Taste auf dem Autodisplay.",
+   "text": "Viavo liest die Nachricht vor, und du antwortest per Sprache.",
+   "dial": "Sag „Ruf Anna an“, und Viavo ruft an. Nichts wird von Hand gewählt."
+  },
+  "eyesTitle": "Fünf Sekunden ohne Blick auf die Straße",
+  "eyesText": "Wer eine Nachricht liest oder sendet, hat den Blick etwa fünf Sekunden lang nicht auf der Straße.[[nhtsa]] Bei 90 km/h sind das 125 Meter Fahrt ohne Blick auf die Straße.",
+  "eyesMore": "Wer insgesamt länger als zwei Sekunden von der Straße wegschaut, hat ein mindestens doppelt so hohes Risiko für einen Unfall oder Beinaheunfall.[[klauer]]",
+  "eyesCaption": "Bei 90 km/h legt ein Auto jede Sekunde 25 Meter zurück.",
+  "eyesFix": "Viavo liest die Nachricht vor: Dein Blick bleibt auf der Straße.",
+  "lawsTitle": "Wenn das Handy aus der Hand kommt",
+  "lawsText": "In den USA hatten Bundesstaaten mit einem Verbot, beim Fahren ein Handy in der Hand zu halten (Freisprechen blieb erlaubt), im Zeitraum 1999–2016 eine um etwa 7 % niedrigere Todesrate bei Autofahrern als Staaten ganz ohne Handyverbot. Verbote, die nur das Telefonieren oder nur das Tippen von Nachrichten betrafen, zeigten keinen solchen Unterschied.[[zhu]]",
+  "lawsCaption": "Todesrate bei Autofahrern: 100 in Staaten ohne Handyverbot, etwa 93 in Staaten, in denen das Handy in der Hand verboten ist.",
+  "lawsFix": "Das Handy bleibt liegen: Nachrichten, Anrufe und Routen per Sprache.",
+  "viavoTitle": "Was Viavo dir aus der Hand nimmt",
+  "viavoLead": "Eine große Taste auf dem Autodisplay. Das Display zeigt nie, was du gesagt hast oder was Viavo antwortet, sondern nur, ob Viavo zuhört, nachdenkt oder spricht. Alles andere geht per Sprache.",
+  "phoneTitle": "Eine Nachricht, Handy in der Hand",
+  "phoneSteps": [
+   "Handy nehmen",
+   "Entsperren",
+   "Nachricht lesen",
+   "Antwort tippen",
+   "Senden"
+  ],
+  "phoneEyes": "Blick auf dem Display, eine Hand weg vom Lenkrad",
+  "viavoName": "Eine Nachricht mit Viavo",
+  "viavoSteps": [
+   "Viavo liest sie vor",
+   "Du drückst die Taste und sprichst deine Antwort",
+   "Viavo wiederholt, an wen sie geht und was drinsteht",
+   "Du bestätigst, und sie ist verschickt"
+  ],
+  "viavoEyes": "Blick auf der Straße, das Handy bleibt liegen",
+  "points": [
+   "Neue WhatsApp-Nachrichten und SMS werden vorgelesen, sobald sie eingehen, und eine Antwort geht erst raus, wenn du Empfänger und Text bestätigt hast. Das funktioniert ab iOS 27 über die Viavo-Automation, die du einmal im geparkten Auto einrichtest.",
+   "Anrufe per Namen, ab iOS 27 auch über WhatsApp. Eine Route mit Zwischenstopp öffnet sich in deiner Navi-App.",
+   "Nichts auf dem Autodisplay verlangt, dass du aufs Handy schaust."
+  ],
+  "sourcesTitle": "Quellen",
+  "ctaTitle": "Das Handy bleibt liegen. Du bleibst in Kontakt."
+ }
+}

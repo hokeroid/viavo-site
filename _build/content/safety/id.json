@@ -1,0 +1,98 @@
+{
+ "nav": "Keselamatan",
+ "source": "Sumber",
+ "with": "Dengan Viavo",
+ "sec": "{n} dtk",
+ "m": "{n} m",
+ "risk": {
+  "base": "Mengemudi dengan fokus",
+  "talk": "Menelepon sambil memegang ponsel",
+  "reach": "Meraih ponsel",
+  "text": "Berkirim pesan sambil memegang ponsel",
+  "dial": "Menekan nomor sambil memegang ponsel"
+ },
+ "x": {
+  "base": "1×",
+  "talk": "2,2×",
+  "reach": "4,8×",
+  "text": "6,1×",
+  "dial": "12,2×"
+ },
+ "home": {
+  "eyebrow": "Misi kami",
+  "title": "Berkendara lebih aman, tetap terhubung.",
+  "lead": "Kami ingin berkendara jadi lebih aman, sementara Anda tetap terhubung dengan orang-orang terdekat. Penelitian jelas menunjukkan apa yang menghalanginya: ponsel di tangan Anda.",
+  "chart": {
+   "title": "Dengan ponsel di tangan, kemungkinan kecelakaan hingga 12 kali lebih besar.",
+   "sub": "Berapa kali lebih besar kemungkinan kecelakaan, dibandingkan mengemudi dengan fokus:",
+   "fix": "Anda menelepon cukup dengan menyebut nama, jadi tidak ada nomor yang ditekan dengan tangan. Pesan dibacakan dan dibalas dengan suara (iOS 27).",
+   "handsfree": "Dalam analisis lanjutan atas data mengemudi yang sama, menelepon secara hands-free tidak terkait dengan risiko kecelakaan yang lebih tinggi."
+  },
+  "tiles": [
+   {
+    "n": "−7%",
+    "label": "Negara bagian AS yang melarang memegang ponsel saat mengemudi mencatat tingkat kematian pengemudi sekitar 7% lebih rendah daripada negara bagian tanpa larangan ponsel sama sekali.",
+    "src": "zhu",
+    "fix": "Ponsel tetap di tempatnya: pesan, telepon, dan rute dengan suara, dari satu tombol di layar mobil."
+   }
+  ],
+  "how": "Viavo adalah satu tombol besar di layar mobil. Viavo membacakan pesan Anda, mengirim balasan, menelepon, dan mengatur rute dengan suara, jadi ponsel tetap di tempatnya dan mata Anda tetap ke jalan.",
+  "more": "Apa kata penelitian"
+ },
+ "page": {
+  "title": "Keselamatan: ponsel tetap di tempatnya, Anda tetap terhubung | Viavo",
+  "description": "Saat berkirim pesan sambil memegang ponsel, kemungkinan kecelakaan sekitar enam kali lebih besar dibandingkan mengemudi dengan fokus. Viavo membacakan pesan, mengirim balasan, dan menelepon dengan suara. Penelitiannya, lengkap dengan sumber.",
+  "eyebrow": "Keselamatan",
+  "h1a": "Berkendara lebih aman,",
+  "h1b": "tetap terhubung.",
+  "lead": "Misi kami adalah membuat berkendara lebih aman tanpa memutus Anda dari orang-orang terdekat. Inilah yang dikatakan penelitian tentang ponsel di balik kemudi, dan apa yang diambil alih Viavo dari tangan Anda.",
+  "scaleTitle": "Masalahnya dalam angka",
+  "scaleText": "Pada 2025, 19.350 orang meninggal di jalan-jalan Uni Eropa, sekitar 53 orang setiap hari.[[ec]]",
+  "scaleCaption": "Setiap titik adalah satu orang yang meninggal di jalan Uni Eropa pada hari rata-rata di tahun 2025, karena sebab apa pun.",
+  "riskTitle": "Ponsel di tangan melipatgandakan risiko",
+  "riskLead": "Sebuah studi di AS merekam kegiatan mengemudi sehari-hari lebih dari 3.500 orang dan membandingkan saat-saat sebelum kecelakaan dengan mengemudi yang fokus. Risiko tertinggi ada pada kegiatan yang membuat mata lepas dari jalan.[[dingus]] Observatorium Keselamatan Jalan Eropa mengutip studi yang sama untuk menekan nomor dan berkirim pesan.[[erso]]",
+  "riskCaption": "Berapa kali lebih besar kemungkinan kecelakaan, dibandingkan mengemudi dengan fokus.[[dingus]]",
+  "riskHandsfree": "Dalam analisis lanjutan atas data mengemudi yang sama, menelepon secara hands-free tidak terkait dengan risiko kecelakaan yang lebih tinggi.[[dingus19]]",
+  "riskFix": {
+   "talk": "Viavo memulai panggilan, dan Anda berbicara lewat speaker mobil. Ponsel tetap di tempatnya.",
+   "reach": "Ponsel tetap di tempatnya: semuanya dimulai dari satu tombol di layar mobil.",
+   "text": "Viavo membacakan pesannya, dan Anda membalas dengan suara.",
+   "dial": "Ucapkan “Telepon Ani”, dan Viavo menelepon. Tidak ada nomor yang ditekan dengan tangan."
+  },
+  "eyesTitle": "Lima detik tanpa melihat jalan",
+  "eyesText": "Membaca atau mengirim pesan membuat mata Anda lepas dari jalan sekitar lima detik.[[nhtsa]] Pada 90 km/jam, itu berarti 125 meter ditempuh tanpa melihat jalan.",
+  "eyesMore": "Mengalihkan pandangan dari jalan total lebih dari dua detik meningkatkan risiko kecelakaan atau nyaris kecelakaan setidaknya dua kali lipat.[[klauer]]",
+  "eyesCaption": "Pada 90 km/jam, mobil menempuh 25 meter setiap detik.",
+  "eyesFix": "Viavo membacakan pesannya: mata Anda tetap ke jalan.",
+  "lawsTitle": "Saat ponsel lepas dari tangan",
+  "lawsText": "Di AS, sepanjang 1999–2016, negara bagian yang melarang memegang ponsel saat mengemudi (hands-free tetap legal) mencatat tingkat kematian pengemudi sekitar 7% lebih rendah dibandingkan negara bagian tanpa larangan ponsel sama sekali. Larangan yang hanya untuk menelepon atau hanya untuk berkirim pesan tidak menunjukkan perbedaan seperti itu.[[zhu]]",
+  "lawsCaption": "Tingkat kematian pengemudi: 100 di negara bagian tanpa larangan ponsel, sekitar 93 di negara bagian yang melarang memegang ponsel.",
+  "lawsFix": "Ponsel tetap di tempatnya: pesan, telepon, dan rute dengan suara.",
+  "viavoTitle": "Yang diambil alih Viavo dari tangan Anda",
+  "viavoLead": "Satu tombol besar di layar mobil. Layar tidak pernah menampilkan ucapan Anda atau jawaban Viavo, hanya apakah Viavo sedang mendengarkan, berpikir, atau berbicara. Semua yang lain dilakukan dengan suara.",
+  "phoneTitle": "Pesan dengan ponsel di tangan",
+  "phoneSteps": [
+   "Ambil ponsel",
+   "Buka kuncinya",
+   "Baca pesannya",
+   "Ketik balasan",
+   "Kirim"
+  ],
+  "phoneEyes": "Mata ke layar, satu tangan lepas dari setir",
+  "viavoName": "Pesan dengan Viavo",
+  "viavoSteps": [
+   "Viavo membacakannya",
+   "Anda menekan tombol dan mengucapkan balasan",
+   "Viavo mengulang untuk siapa dan apa isinya",
+   "Anda mengonfirmasi, dan pesan terkirim"
+  ],
+  "viavoEyes": "Mata ke jalan, ponsel tetap di tempatnya",
+  "points": [
+   "Pesan WhatsApp dan SMS baru dibacakan begitu masuk, dan balasan hanya dikirim setelah Anda mengonfirmasi penerima dan teksnya. Ini berfungsi di iOS 27 lewat otomatisasi Viavo, yang cukup disiapkan sekali saat parkir.",
+   "Telepon dengan menyebut nama, di iOS 27 juga lewat WhatsApp. Rute dengan tempat singgah terbuka di aplikasi navigasi Anda.",
+   "Tidak ada apa pun di layar mobil yang meminta Anda melihat ponsel."
+  ],
+  "sourcesTitle": "Sumber",
+  "ctaTitle": "Ponsel tetap di tempatnya. Anda tetap terhubung."
+ }
+}

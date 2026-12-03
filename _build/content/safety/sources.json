@@ -1,0 +1,44 @@
+[
+ {
+  "id": "ec",
+  "short": "European Commission, 2026",
+  "cite": "European Commission, DG MOVE. Road safety statistics for 2025 confirm drop in EU road deaths. 27 October 2026.",
+  "url": "https://transport.ec.europa.eu/news-events/news/road-safety-statistics-2025-confirm-drop-eu-road-deaths-2026-10-27_en"
+ },
+ {
+  "id": "dingus",
+  "short": "PNAS, 2016",
+  "cite": "Dingus T. A. et al. Driver crash risk factors and prevalence evaluation using naturalistic driving data. Proceedings of the National Academy of Sciences 113 (10): 2636–2641, 2016.",
+  "url": "https://www.pnas.org/doi/10.1073/pnas.1513271113"
+ },
+ {
+  "id": "erso",
+  "short": "ERSO, 2025",
+  "cite": "European Commission (2025). Road safety thematic report: Distraction. European Road Safety Observatory. Brussels, Directorate-General for Mobility and Transport.",
+  "url": "https://road-safety.transport.ec.europa.eu/document/download/5244113d-5209-4dd2-998c-1094f0876cd1_en?filename=ERSO-TR_distraction_2026.pdf"
+ },
+ {
+  "id": "nhtsa",
+  "short": "NHTSA",
+  "cite": "National Highway Traffic Safety Administration (US). Distracted driving.",
+  "url": "https://www.nhtsa.gov/risky-driving/distracted-driving"
+ },
+ {
+  "id": "klauer",
+  "short": "NHTSA, 2006",
+  "cite": "Klauer S. G. et al. The impact of driver inattention on near-crash/crash risk: an analysis using the 100-Car Naturalistic Driving Study data. NHTSA, DOT HS 810 594, 2006.",
+  "url": "https://rosap.ntl.bts.gov/view/dot/62931"
+ },
+ {
+  "id": "zhu",
+  "short": "Epidemiology, 2021",
+  "cite": "Zhu M., Shen S., Redelmeier D. A., Li L., Wei L., Foss R. Bans on cellphone use while driving and traffic fatalities in the United States. Epidemiology 32 (5): 731–739, 2021.",
+  "url": "https://doi.org/10.1097/EDE.0000000000001391"
+ },
+ {
+  "id": "dingus19",
+  "short": "Safety Science, 2019",
+  "cite": "Dingus T. A. et al. The prevalence of and crash risk associated with primarily cognitive secondary tasks. Safety Science 119: 98–105, 2019.",
+  "url": "https://doi.org/10.1016/j.ssci.2019.01.005"
+ }
+]

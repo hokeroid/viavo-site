@@ -1,0 +1,98 @@
+{
+ "nav": "Segurança",
+ "source": "Fonte",
+ "with": "Com o Viavo",
+ "sec": "{n} s",
+ "m": "{n} m",
+ "risk": {
+  "base": "Direção atenta",
+  "talk": "Falar com o celular na mão",
+  "reach": "Estender a mão até o celular",
+  "text": "Digitar mensagens com o celular na mão",
+  "dial": "Discar com o celular na mão"
+ },
+ "x": {
+  "base": "1×",
+  "talk": "2,2×",
+  "reach": "4,8×",
+  "text": "6,1×",
+  "dial": "12,2×"
+ },
+ "home": {
+  "eyebrow": "Nossa missão",
+  "title": "Direção mais segura, sem perder o contato.",
+  "lead": "Queremos que dirigir seja mais seguro enquanto você continua em contato com as pessoas que importam. As pesquisas são claras sobre o que atrapalha: o celular na mão.",
+  "chart": {
+   "title": "Com o celular na mão, um acidente é até 12 vezes mais provável.",
+   "sub": "Quantas vezes um acidente é mais provável, em comparação com a direção atenta:",
+   "fix": "Você liga pelo nome, com a voz, então nada é discado à mão. As mensagens são lidas em voz alta e respondidas por voz (iOS 27).",
+   "handsfree": "Em uma análise posterior dos mesmos dados de direção, falar ao celular sem segurar o aparelho não foi associado a um risco maior de acidente."
+  },
+  "tiles": [
+   {
+    "n": "−7%",
+    "label": "Os estados dos EUA que proibiram segurar o celular ao dirigir tiveram uma taxa de mortalidade de motoristas cerca de 7% menor do que os estados sem nenhuma proibição do celular.",
+    "src": "zhu",
+    "fix": "O celular fica de lado: mensagens, ligações e rotas por voz, com um botão na tela do carro."
+   }
+  ],
+  "how": "O Viavo é um botão grande na tela do carro. Ele lê suas mensagens em voz alta, envia suas respostas, faz ligações e traça sua rota, tudo por voz. Assim o celular fica de lado e seus olhos ficam na estrada.",
+  "more": "O que dizem as pesquisas"
+ },
+ "page": {
+  "title": "Segurança: o celular de lado, você em contato | Viavo",
+  "description": "Digitar mensagens com o celular na mão: um acidente cerca de seis vezes mais provável do que na direção atenta. O Viavo lê mensagens em voz alta, envia suas respostas e liga por voz. As pesquisas, com fontes.",
+  "eyebrow": "Segurança",
+  "h1a": "Direção mais segura,",
+  "h1b": "sem perder o contato.",
+  "lead": "Nossa missão é tornar a direção mais segura sem afastar você das pessoas que importam. Veja o que as pesquisas dizem sobre o celular ao volante e o que o Viavo tira das suas mãos.",
+  "scaleTitle": "O problema em números",
+  "scaleText": "Em 2025, 19.350 pessoas morreram nas estradas da União Europeia, cerca de 53 por dia.[[ec]]",
+  "scaleCaption": "Cada ponto é uma pessoa que morreu nas estradas da UE em um dia médio de 2025, por qualquer causa.",
+  "riskTitle": "O celular na mão multiplica o risco",
+  "riskLead": "Um estudo americano registrou a direção do dia a dia de mais de 3.500 pessoas e comparou os momentos que antecederam acidentes com a direção atenta. As tarefas que tiram os olhos da estrada são as de maior risco.[[dingus]] No caso de discar e digitar mensagens, o Observatório Europeu de Segurança Rodoviária cita o mesmo estudo.[[erso]]",
+  "riskCaption": "Quantas vezes um acidente é mais provável, em comparação com a direção atenta.[[dingus]]",
+  "riskHandsfree": "Em uma análise posterior dos mesmos dados de direção, falar ao celular sem segurar o aparelho não foi associado a um risco maior de acidente.[[dingus19]]",
+  "riskFix": {
+   "talk": "O Viavo inicia a ligação e você fala pelos alto-falantes do carro. O celular fica de lado.",
+   "reach": "O celular fica onde está: tudo começa com um botão na tela do carro.",
+   "text": "O Viavo lê a mensagem em voz alta e você responde por voz.",
+   "dial": "Diga “Liga pra Ana” e o Viavo liga. Nada é discado à mão."
+  },
+  "eyesTitle": "Cinco segundos sem olhar a estrada",
+  "eyesText": "Ler ou enviar uma mensagem tira seus olhos da estrada por cerca de cinco segundos.[[nhtsa]] A 90 km/h, são 125 metros percorridos sem olhar.",
+  "eyesMore": "Tirar os olhos da estrada por mais de dois segundos no total pelo menos dobra o risco de acidente ou quase acidente.[[klauer]]",
+  "eyesCaption": "A 90 km/h, um carro percorre 25 metros a cada segundo.",
+  "eyesFix": "O Viavo lê a mensagem em voz alta: seus olhos ficam na estrada.",
+  "lawsTitle": "Quando o celular sai da mão",
+  "lawsText": "Nos EUA, no período 1999–2016, os estados que proibiram segurar o celular ao dirigir (o uso sem segurar o aparelho continuou permitido) tiveram uma taxa de mortalidade de motoristas cerca de 7% menor do que os estados sem nenhuma proibição do celular. Proibições apenas de ligações ou apenas de mensagens de texto não mostraram essa diferença.[[zhu]]",
+  "lawsCaption": "Taxa de mortalidade de motoristas: 100 nos estados sem proibição do celular, cerca de 93 nos que proíbem o celular na mão.",
+  "lawsFix": "O celular fica de lado: mensagens, ligações e rotas por voz.",
+  "viavoTitle": "O que o Viavo tira das suas mãos",
+  "viavoLead": "Um botão grande na tela do carro. A tela nunca mostra o que você disse nem a resposta do Viavo, apenas se o Viavo está ouvindo, pensando ou falando. Todo o resto é por voz.",
+  "phoneTitle": "Uma mensagem com o celular na mão",
+  "phoneSteps": [
+   "Pegar o celular",
+   "Desbloquear",
+   "Ler a mensagem",
+   "Digitar a resposta",
+   "Enviar"
+  ],
+  "phoneEyes": "Olhos na tela, uma mão fora do volante",
+  "viavoName": "Uma mensagem com o Viavo",
+  "viavoSteps": [
+   "O Viavo lê em voz alta",
+   "Você aperta o botão e diz a resposta",
+   "O Viavo repete para quem vai e o que diz",
+   "Você confirma e ela é enviada"
+  ],
+  "viavoEyes": "Olhos na estrada, o celular fica de lado",
+  "points": [
+   "Mensagens novas do WhatsApp e SMS são lidas em voz alta assim que chegam, e uma resposta só é enviada depois que você confirma o destinatário e o texto. Funciona no iOS 27 com a automação do Viavo, que você configura uma vez com o carro estacionado.",
+   "Ligações pelo nome, no iOS 27 também pelo WhatsApp. Uma rota com parada abre no seu app de navegação.",
+   "Nada na tela do carro pede para você olhar o celular."
+  ],
+  "sourcesTitle": "Fontes",
+  "ctaTitle": "O celular de lado. Você em contato."
+ }
+}
