@@ -323,7 +323,7 @@ html:lang(ur) .ans-head h1,html:lang(ur) .h2{line-height:1.5}
 .sform .sbtn:disabled{opacity:.6;cursor:wait}
 .sform .snote{font-size:13px;color:var(--cap)}
 .sform .smsg{margin:0;padding:12px 14px;border-radius:12px;font-size:15px;line-height:1.5;color:var(--text)}
-.sform .smsg:empty{display:none}
+.sform .smsg:empty{padding:0;border:0;margin-top:-18px;height:0;overflow:hidden}
 .sform .smsg.ok{background:color-mix(in srgb,var(--ice) 14%,transparent);border:1px solid color-mix(in srgb,var(--ice) 35%,transparent)}
 .sform .smsg.err{background:color-mix(in srgb,var(--err) 14%,transparent);border:1px solid color-mix(in srgb,var(--err) 38%,transparent)}
 .scontact{margin-top:20px;font-size:16px;color:var(--sec)}

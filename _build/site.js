@@ -152,7 +152,21 @@
     const btn = supportForm.querySelector('button[type="submit"]');
     const status = supportForm.querySelector('[data-support-status]');
     const idleLabel = btn ? btn.textContent : '';
-    const emailRe = /^[^\s@<>(),;:"\\[\]]+@[^\s@<>(),;:"\\[\]]+\.[^\s@<>(),;:"\\[\]]{2,}$/;
+    const invisibleRe = /[\u200B-\u200F\u202A-\u202E\u2060\u2066-\u2069\uFEFF]/g;
+    const localPartRe = /^[A-Za-z0-9!#$%&'*+/=?^_`{|}~-]+(?:\.[A-Za-z0-9!#$%&'*+/=?^_`{|}~-]+)*$/;
+    const domainLabelRe = /^[A-Za-z0-9](?:[A-Za-z0-9-]{0,61}[A-Za-z0-9])?$/;
+    const tldRe = /^(?:[A-Za-z]{2,63}|xn--[A-Za-z0-9-]{2,59})$/;
+    const isValidEmail = v => {
+      if (!v || v.length < 3 || v.length > 254) return false;
+      const at = v.indexOf('@');
+      if (at <= 0 || at !== v.lastIndexOf('@')) return false;
+      const local = v.slice(0, at);
+      const domain = v.slice(at + 1);
+      if (local.length > 64 || !localPartRe.test(local)) return false;
+      const labels = domain.split('.');
+      if (labels.length < 2 || labels.some(l => !domainLabelRe.test(l))) return false;
+      return tldRe.test(labels[labels.length - 1]);
+    };
     let submitting = false;
 
     const showStatus = (kind, text) => {
@@ -172,10 +186,10 @@
       msgInput.removeAttribute('aria-invalid');
       showStatus('', '');
 
-      const email = emailInput.value.trim();
+      const email = emailInput.value.replace(invisibleRe, '').trim();
       const message = msgInput.value.replace(/\r\n?/g, '\n').trim();
       const chars = Array.from(message).length;
-      if (!emailRe.test(email) || email.length > 254) {
+      if (!isValidEmail(email)) {
         emailInput.setAttribute('aria-invalid', 'true');
         showStatus('err', supportForm.dataset.invalidEmail);
         emailInput.focus();
@@ -215,7 +229,7 @@
         });
         const data = await res.json().catch(() => ({}));
         if (res.ok && data && data.ok === true) {
-          showStatus('ok', (supportForm.dataset.sent || '').replace('{email}', email));
+          showStatus('ok', (supportForm.dataset.sent || '').replace('{email}', () => email));
           supportForm.reset();
         } else if (data && data.error === 'invalid_email') {
           emailInput.setAttribute('aria-invalid', 'true');
