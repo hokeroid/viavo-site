@@ -14,10 +14,38 @@
 </header>
 <h1>Support</h1>
 <p>Viavo is made by a small team. If something does not work, tell us and we will fix it.</p>
+<h2>Write to us</h2>
+<p>Describe what happened, what you expected, or ask a question. We will reply by email.</p>
+<form class="sform" data-support-form method="post" action="mailto:team@viavo.app" enctype="text/plain"
+      data-endpoint="https://mjepxubktjnrkliidnzj.supabase.co/functions/v1/site-support"
+      data-sending="Sending…"
+      data-sent="Message sent. We will reply to {email}."
+      data-invalid-email="Enter a valid email address so we can reply."
+      data-too-short="Please write at least 5 characters."
+      data-too-long="Please keep your message under 4,000 characters."
+      data-rate-limited="Too many messages right now. Please write directly to team@viavo.app."
+      data-error="Could not send right now. Please try again or email team@viavo.app.">
+  <div class="field">
+    <label for="support-email">Your email</label>
+    <input id="support-email" name="email" type="email" autocomplete="email" required maxlength="254" placeholder="you@example.com">
+  </div>
+  <div class="field">
+    <label for="support-message">Message</label>
+    <textarea id="support-message" name="message" required minlength="5" maxlength="4000" rows="5" placeholder="Describe what happened or ask your question"></textarea>
+  </div>
+  <div class="hp" aria-hidden="true">
+    <label for="support-hp">Leave this field empty</label>
+    <input id="support-hp" name="hp_field" type="text" tabindex="-1" autocomplete="off">
+  </div>
+  <div class="sact">
+    <button class="sbtn" type="submit">Send message</button>
+    <span class="snote">We reply to the email you enter.</span>
+  </div>
+  <p class="smsg" role="status" aria-live="polite" data-support-status></p>
+</form>
+<p class="scontact">Or email us directly: <a class="smail" href="mailto:team@viavo.app">team@viavo.app</a></p>
 <h2>From inside the app</h2>
 <p>The fastest way is to say it to Viavo: “Report a bug: …” or “I wish Viavo could …”. The request is saved for the team, and Viavo tells you the answer once it is handled.</p>
-<h2>By message</h2>
-<p>Open an issue on <a href="https://github.com/hokeroid/viavo-site/issues">GitHub</a>. Describe what you said, what you expected and what happened. Do not include phone numbers or other personal details in the issue.</p>
 <h2>Permissions</h2>
 <p>Viavo asks for each permission when you first use the matching feature. You can change any of them later in Viavo Settings → Permissions, or in the iPhone Settings app.</p>
 <h2>Subscription and credits</h2>

@@ -142,4 +142,106 @@
     }), { rootMargin: '-20% 0px -70% 0px' });
     document.querySelectorAll('.prose h2[id]').forEach(h => io.observe(h));
   }
+
+  const supportForm = document.querySelector('[data-support-form]');
+  if (supportForm) {
+    supportForm.noValidate = true;
+    const emailInput = supportForm.querySelector('[name="email"]');
+    const msgInput = supportForm.querySelector('[name="message"]');
+    const hpInput = supportForm.querySelector('[name="hp_field"]');
+    const btn = supportForm.querySelector('button[type="submit"]');
+    const status = supportForm.querySelector('[data-support-status]');
+    const idleLabel = btn ? btn.textContent : '';
+    const emailRe = /^[^\s@<>(),;:"\\[\]]+@[^\s@<>(),;:"\\[\]]+\.[^\s@<>(),;:"\\[\]]{2,}$/;
+    let submitting = false;
+
+    const showStatus = (kind, text) => {
+      if (!status) return;
+      status.className = kind ? 'smsg ' + kind : 'smsg';
+      status.textContent = text || '';
+    };
+
+    [emailInput, msgInput].forEach(el => {
+      if (el) el.addEventListener('input', () => el.removeAttribute('aria-invalid'));
+    });
+
+    supportForm.addEventListener('submit', async ev => {
+      ev.preventDefault();
+      if (submitting || !emailInput || !msgInput || !btn) return;
+      emailInput.removeAttribute('aria-invalid');
+      msgInput.removeAttribute('aria-invalid');
+      showStatus('', '');
+
+      const email = emailInput.value.trim();
+      const message = msgInput.value.replace(/\r\n?/g, '\n').trim();
+      const chars = Array.from(message).length;
+      if (!emailRe.test(email) || email.length > 254) {
+        emailInput.setAttribute('aria-invalid', 'true');
+        showStatus('err', supportForm.dataset.invalidEmail);
+        emailInput.focus();
+        return;
+      }
+      if (chars < 5) {
+        msgInput.setAttribute('aria-invalid', 'true');
+        showStatus('err', supportForm.dataset.tooShort);
+        msgInput.focus();
+        return;
+      }
+      if (chars > 4000) {
+        msgInput.setAttribute('aria-invalid', 'true');
+        showStatus('err', supportForm.dataset.tooLong);
+        msgInput.focus();
+        return;
+      }
+
+      submitting = true;
+      btn.disabled = true;
+      btn.textContent = supportForm.dataset.sending || idleLabel;
+      const ctrl = typeof AbortController !== 'undefined' ? new AbortController() : null;
+      const timer = ctrl ? setTimeout(() => ctrl.abort(), 20000) : null;
+      try {
+        const res = await fetch(supportForm.dataset.endpoint, {
+          method: 'POST',
+          mode: 'cors',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            email,
+            message,
+            hp_field: hpInput ? hpInput.value : '',
+            lang: document.documentElement.lang || '',
+            path: location.pathname || '',
+          }),
+          signal: ctrl ? ctrl.signal : undefined,
+        });
+        const data = await res.json().catch(() => ({}));
+        if (res.ok && data && data.ok === true) {
+          showStatus('ok', (supportForm.dataset.sent || '').replace('{email}', email));
+          supportForm.reset();
+        } else if (data && data.error === 'invalid_email') {
+          emailInput.setAttribute('aria-invalid', 'true');
+          showStatus('err', supportForm.dataset.invalidEmail);
+          emailInput.focus();
+        } else if (data && data.error === 'message_too_short') {
+          msgInput.setAttribute('aria-invalid', 'true');
+          showStatus('err', supportForm.dataset.tooShort);
+          msgInput.focus();
+        } else if (data && data.error === 'message_too_long') {
+          msgInput.setAttribute('aria-invalid', 'true');
+          showStatus('err', supportForm.dataset.tooLong);
+          msgInput.focus();
+        } else if (res.status === 429 || (data && data.error === 'rate_limited')) {
+          showStatus('err', supportForm.dataset.rateLimited);
+        } else {
+          showStatus('err', supportForm.dataset.error);
+        }
+      } catch (err) {
+        showStatus('err', supportForm.dataset.error);
+      } finally {
+        if (timer) clearTimeout(timer);
+        submitting = false;
+        btn.disabled = false;
+        btn.textContent = idleLabel;
+      }
+    });
+  }
 })();

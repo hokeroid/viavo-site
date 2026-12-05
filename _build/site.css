@@ -2,7 +2,7 @@
 :root{
   color-scheme:dark light;
   --bg:#0B0C10;--surface:#15171D;--surface-hi:#1E2129;--text:#F4F3EF;--sec:#A3A7B3;--cap:#8A8F9C;
-  --amber:#FFB224;--mark:#FFB224;--ice:#8ED0FF;--line:rgba(255,255,255,.08);--line-soft:rgba(255,255,255,.06);--line-strong:rgba(255,255,255,.14);
+  --amber:#FFB224;--mark:#FFB224;--ice:#8ED0FF;--err:#FF7B7B;--line:rgba(255,255,255,.08);--line-soft:rgba(255,255,255,.06);--line-strong:rgba(255,255,255,.14);
   --header:rgba(11,12,16,.82);--shadow:0 50px 100px rgba(0,0,0,.55);--glow:rgba(255,178,36,.2);--hover:rgba(255,255,255,.07);
   --fh:'Space Grotesk',Manrope,system-ui,sans-serif;--fb:Manrope,system-ui,-apple-system,'Segoe UI',sans-serif;
   --hls:-.035em;--h1:80px;--h1lh:1.02;--h2:56px;--ecase:uppercase;--els:.1em;
@@ -11,7 +11,7 @@
 @media (prefers-color-scheme:light){:root{
   /* text amber and ice are a shade darker than the app's day tokens to keep 4.5:1 on the light ground */
   --bg:#F4F3EF;--surface:#FFFFFF;--surface-hi:#F0EEE9;--text:#15161B;--sec:#5C6170;--cap:#646977;
-  --amber:#9A5D00;--mark:#B8700E;--ice:#1A6DA8;--line:rgba(21,22,27,.1);--line-soft:rgba(21,22,27,.07);--line-strong:rgba(21,22,27,.18);
+  --amber:#9A5D00;--mark:#B8700E;--ice:#1A6DA8;--err:#C43E3E;--line:rgba(21,22,27,.1);--line-soft:rgba(21,22,27,.07);--line-strong:rgba(21,22,27,.18);
   --header:rgba(244,243,239,.84);--shadow:0 40px 80px rgba(21,22,27,.16);--glow:rgba(255,178,36,.34);--hover:rgba(21,22,27,.05);
 }}
 /* Space Grotesk has no Cyrillic, Greek or Hebrew: those pages set headlines in Manrope / Noto Sans Hebrew */
@@ -308,6 +308,27 @@ html:lang(ur) .ans-head h1,html:lang(ur) .h2{line-height:1.5}
 .prose th{font-weight:600;color:var(--sec)}
 .prose code{font-size:.92em;padding:1px 6px;border-radius:6px;background:var(--surface-hi)}
 .prose .meta{color:var(--sec)}
+.sform{margin-top:24px;padding:28px;background:var(--surface);border:1px solid var(--line-soft);border-radius:20px;display:flex;flex-direction:column;gap:18px;position:relative}
+.sform .field{display:flex;flex-direction:column;gap:8px}
+.sform label{font-weight:600;font-size:15px;color:var(--text)}
+.sform input,.sform textarea{width:100%;font:inherit;font-size:16px;line-height:1.5;color:var(--text);background:var(--bg);border:1px solid var(--line-strong);border-radius:12px;padding:12px 14px;transition:border-color .15s ease,box-shadow .15s ease}
+.sform textarea{min-height:140px;resize:vertical}
+.sform input::placeholder,.sform textarea::placeholder{color:var(--cap)}
+.sform input:focus,.sform textarea:focus{outline:none;border-color:var(--ice);box-shadow:0 0 0 3px color-mix(in srgb,var(--ice) 22%,transparent)}
+.sform input[aria-invalid="true"],.sform textarea[aria-invalid="true"]{border-color:var(--err)}
+.sform .hp{position:absolute;inset-inline-start:-9999px;width:1px;height:1px;overflow:hidden;opacity:0;pointer-events:none}
+.sform .sact{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+.sform .sbtn{height:44px;padding:0 22px;border:0;border-radius:22px;background:#FFB224;color:#0B0C10;font:700 15px Manrope,system-ui,sans-serif;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;transition:background .15s ease,opacity .15s ease}
+.sform .sbtn:hover:not(:disabled){background:#FFC04D}
+.sform .sbtn:disabled{opacity:.6;cursor:wait}
+.sform .snote{font-size:13px;color:var(--cap)}
+.sform .smsg{margin:0;padding:12px 14px;border-radius:12px;font-size:15px;line-height:1.5;color:var(--text)}
+.sform .smsg:empty{display:none}
+.sform .smsg.ok{background:color-mix(in srgb,var(--ice) 14%,transparent);border:1px solid color-mix(in srgb,var(--ice) 35%,transparent)}
+.sform .smsg.err{background:color-mix(in srgb,var(--err) 14%,transparent);border:1px solid color-mix(in srgb,var(--err) 38%,transparent)}
+.scontact{margin-top:20px;font-size:16px;color:var(--sec)}
+.prose a.smail{color:var(--amber);font-weight:600;text-decoration-color:color-mix(in srgb,var(--amber) 45%,transparent)}
+.prose a.smail:hover{text-decoration-color:var(--amber)}
 .toc-m{display:none}
 
 /* answer pages */
@@ -506,6 +527,8 @@ html:lang(ur) .ans-head h1,html:lang(ur) .h2{line-height:1.5}
   .toc-m ol{margin:0 0 16px;padding-inline-start:20px;font-size:15px;line-height:1.5}
   .toc-m li+li{margin-top:6px}
   .prose{font-size:16px}
+  .sform{padding:20px}
+  .sform .sbtn{width:100%}
   .ans-head{padding-top:40px}
   .ans-head h1{font-size:34px}
   .prose .short{padding:20px;font-size:17px}

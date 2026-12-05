@@ -8,10 +8,39 @@
 <main>
 <header><a href="../../bg/">Viavo</a></header>
 <h1>Помощ за Viavo</h1>
-<p class="meta">Как да съобщиш за проблем, да промениш разрешение или да управляваш абонамента си.</p>
+<p class="meta">Как да ни пишеш, да промениш разрешение или да управляваш абонамента си.</p>
+<h2>Пиши ни</h2>
+<p>Опиши какво се е случило, какво си очаквал или задай въпрос. Ще ти отговорим по имейл.</p>
+<form class="sform" data-support-form method="post" action="mailto:team@viavo.app" enctype="text/plain"
+      data-endpoint="https://mjepxubktjnrkliidnzj.supabase.co/functions/v1/site-support"
+      data-sending="Изпращане…"
+      data-sent="Съобщението е изпратено. Ще отговорим на {email}."
+      data-invalid-email="Въведи валиден имейл адрес, за да можем да отговорим."
+      data-too-short="Напиши поне 5 символа."
+      data-too-long="Съобщението може да е до 4000 символа."
+      data-rate-limited="Твърде много съобщения за кратко време. Пиши ни директно на team@viavo.app."
+      data-error="Не успяхме да изпратим съобщението. Опитай пак или пиши на team@viavo.app.">
+  <div class="field">
+    <label for="support-email">Твоят имейл</label>
+    <input id="support-email" name="email" type="email" autocomplete="email" required maxlength="254" placeholder="you@example.com">
+  </div>
+  <div class="field">
+    <label for="support-message">Съобщение</label>
+    <textarea id="support-message" name="message" required minlength="5" maxlength="4000" rows="5" placeholder="Опиши проблема или задай въпроса си"></textarea>
+  </div>
+  <div class="hp" aria-hidden="true">
+    <label for="support-hp">Остави това поле празно</label>
+    <input id="support-hp" name="hp_field" type="text" tabindex="-1" autocomplete="off">
+  </div>
+  <div class="sact">
+    <button class="sbtn" type="submit">Изпрати</button>
+    <span class="snote">Ще отговорим на посочения имейл.</span>
+  </div>
+  <p class="smsg" role="status" aria-live="polite" data-support-status></p>
+</form>
+<p class="scontact">Или ни пиши директно: <a class="smail" href="mailto:team@viavo.app">team@viavo.app</a></p>
 <h2>Ако нещо не работи</h2>
 <p>Можеш да съобщиш за проблем направо от приложението на поддържан език. На английски например започни с „Report a bug“ и опиши какво се е случило. За предложение започни с „I wish Viavo could…“. Екипът получава сигнала, а отговора ще чуеш във Viavo.</p>
-<p>Можеш също да опишеш проблема в <a href="https://github.com/hokeroid/viavo-site/issues">GitHub</a>. Напиши какво си казал, какво си очаквал и какво е станало. Сигналът е публичен: не включвай телефонни номера, съдържание на лични съобщения или други лични данни.</p>
 <h2>Език на приложението</h2>
 <p>Тази помощ е на български. За езиците на менюто, командите и отговорите виж <a href="../../bg/glasov-asistent-carplay/">какво поддържа Viavo в CarPlay</a>.</p>
 <h2>Разрешения на iPhone</h2>
