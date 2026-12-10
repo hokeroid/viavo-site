@@ -126,7 +126,7 @@
   "Calendar": "Kalender",
   "Reminders": "Pengingat"
  },
- "langsTitle": "31 bahasa, masing-masing dengan suara penutur asli",
+ "langsTitle": "32 bahasa, masing-masing dengan suara penutur asli",
  "legend": "Siri tidak bisa bahasa ini",
  "langNames": {
   "sl": "Slovenia",
@@ -184,7 +184,7 @@
   ],
   [
    "Viavo bisa berbahasa apa saja?",
-   "31 bahasa: Slovenia, Urdu, Arab, Belanda, Ceko, Hindi, Hungaria, Ibrani, Indonesia, Inggris, Italia, Jepang, Jerman, Korea, Kroasia, Polandia, Portugis, Prancis, Rumania, Rusia, Serbia, Slovakia, Spanyol, Swedia, Thai, Tionghoa (Sederhana dan Tradisional), Turki, Ukraina, Vietnam, dan Yunani. Setiap bahasa punya tampilan aplikasinya sendiri dan suara penutur asli, wanita atau pria."
+   "32 bahasa: Slovenia, Urdu, Bulgaria, Arab, Belanda, Ceko, Hindi, Hungaria, Ibrani, Indonesia, Inggris, Italia, Jepang, Jerman, Korea, Kroasia, Polandia, Portugis, Prancis, Rumania, Rusia, Serbia, Slovakia, Spanyol, Swedia, Thai, Tionghoa (Sederhana dan Tradisional), Turki, Ukraina, Vietnam, dan Yunani. Setiap bahasa punya tampilan aplikasinya sendiri dan suara penutur asli, wanita atau pria."
   ],
   [
    "Apakah Viavo menggantikan Siri?",
@@ -208,7 +208,7 @@
   ],
   [
    "Berapa biayanya?",
-   "Coba Viavo gratis: akun baru mendapat kredit gratis atau uji coba Viavo Plus gratis selama seminggu, berlaku baik untuk paket bulanan maupun tahunan (satu kali per orang). Harganya tercantum di App Store, dalam mata uang Anda."
+   "Viavo bisa dicoba gratis. Harga tercantum di App Store dalam mata uang Anda."
   ],
   [
    "Bagaimana WhatsApp bekerja dengan Viavo?",
@@ -222,7 +222,7 @@
  "lPrivacy": "Kebijakan Privasi",
  "lMessages": "Cara Viavo menangani pesan Anda",
  "cta": "Satu tombol. Bahasa Anda. Beres.",
- "ctaSub": "Coba Viavo gratis: akun baru mendapat kredit gratis atau uji coba Viavo Plus gratis selama seminggu.",
+ "ctaSub": "Coba Viavo gratis.",
  "fPrivacy": "Privasi",
  "fTerms": "Ketentuan",
  "fMessengers": "Messenger",
@@ -240,5 +240,25 @@
   "receive": "Viavo membacakan pesan WhatsApp dan SMS baru yang masuk setelah dihubungkan: pengirim dan teks pratinjau di notifikasi, bukan chat lama atau lampiran. SMS berisi kode OTP dan pesan dari nomor pendek dilewati.",
   "send": "Balasan hanya dikirim setelah Anda mengonfirmasi penerima dan teksnya. Di WhatsApp, Viavo membalas orang yang sudah mengirimi Anda pesan sejak dihubungkan; SMS bisa dikirim ke siapa saja di kontak Anda, dan ponsel mengisi nomornya sendiri. “Telepon Ani lewat WhatsApp” memulai panggilan WhatsApp ke siapa pun yang tersimpan di kontak Anda, juga dari layar mobil.",
   "setup": "Saat parkir, buka Pengaturan Viavo dan ikuti langkah-langkahnya: pasang pintasan “Viavo”, nyalakan otomatisasinya, lalu jalankan pemeriksaan. Otomatisasi yang sama menangani WhatsApp, SMS, panggilan WhatsApp dan Viber, serta membuka Viavo saat CarPlay terhubung."
- }
+ },
+ "tryFree": "Coba gratis",
+ "final": "Ponsel tetap di tempat. Tangan di setir.",
+ "chapters": {
+  "text": "Mengetik pesan sambil menyetir: risiko kecelakaan 6 kali lipat.",
+  "dial": "Menekan nomor sambil menyetir: risiko kecelakaan 12 kali lipat.",
+  "reach": "Meraih ponsel: risiko kecelakaan hampir 5 kali lipat."
+ },
+ "scenes": {
+  "text": [
+   "Rina tulis apa?",
+   "Rina: “Sampai rumah sebelum jam delapan?” Balas?",
+   "Ya, sebelum jam delapan",
+   "Kirim ke Rina: “Ya, sebelum jam delapan”?"
+  ],
+  "dial": [
+   "Telepon Ani",
+   "Menelepon Ani."
+  ]
+ },
+ "langsLead": "Bicara biasa saja, seperti kepada orang."
 }

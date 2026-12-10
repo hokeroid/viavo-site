@@ -66,7 +66,7 @@ Parkolás közben nyisd meg a Viavo beállításait, és kövesd a lépéseket: 
 
 ## Így kezdheted el
 
-1. Töltsd le a Viavót az App Store-ból. Próbáld ki ingyen: az új fiók ingyenes kreditekkel vagy a Viavo Plus ingyenes próbahetével indul; a próbahét a havi és az éves előfizetésnél is jár (személyenként egyszer).
+1. Töltsd le a Viavót az App Store-ból. Próbáld ki ingyen a Viavót.
 2. Csatlakoztasd az iPhone-t az autóhoz, és a CarPlay-kijelzőn koppints a Viavóra.
 3. Beszélj hozzá magyarul, a saját szavaiddal. A Viavo azon a nyelven válaszol, amelyen megszólítod, így semmit sem kell beállítanod; az app felülete az iPhone nyelvét követi.
 
@@ -84,4 +84,4 @@ Parkolás közben nyisd meg a Viavo beállításait, és kövesd a lépéseket: 
 
 **Felolvassa a Viavo a magyar üzeneteimet?** Telegramon és Slacken igen: elmondja, mi újság, összefoglalja egy chat lényegét, felolvas egy üzenetet, és a választ is lediktálhatod. A Telegram-hangüzeneteket a küldő saját hangján játssza le. iOS 27-en az új WhatsApp-üzeneteket és SMS-eket is felolvassa, a válaszodat pedig akkor küldi el, ha megerősítetted a címzettet és a szöveget; SMS-t bárkinek küldhetsz a kontaktjaid közül. Korábbi iOS-verziókon az üzenet készen nyílik meg a telefonon, és csak a Küldés gombra kell koppintanod.
 
-**Ingyenes a Viavo?** Kipróbálni igen: az új fiók ingyenes kreditekkel vagy a Viavo Plus ingyenes próbahetével indul; a próbahét személyenként egyszer jár. Utána a Viavo Plus havi vagy éves előfizetés.
+**Ingyenes a Viavo?** A Viavót ingyen kipróbálhatod. Az árakat az App Store-ban látod, a saját pénznemedben.

@@ -64,7 +64,7 @@ Na postoju otwórz ustawienia Viavo i wykonaj kolejne kroki: zainstaluj skrót 
 
 ## Jak zacząć
 
-1. Pobierz Viavo z App Store. Wypróbuj za darmo: nowe konto dostaje na start darmowe kredyty albo darmowy tydzień Viavo Plus, zarówno w planie miesięcznym, jak i rocznym (jeden tydzień na osobę).
+1. Pobierz Viavo z App Store. Wypróbuj Viavo za darmo.
 2. Podłącz iPhone’a do samochodu, kablem albo przez bezprzewodowy CarPlay, i stuknij Viavo na ekranie auta. Ikona często jest na ostatniej stronie aplikacji.
 3. Mów po polsku swoimi słowami, bez uczenia się komend. Viavo odpowiada w języku, w którym do niego mówisz, więc niczego nie trzeba ustawiać. Ekrany aplikacji są w języku Twojego iPhone’a.
 
@@ -82,4 +82,4 @@ Na postoju otwórz ustawienia Viavo i wykonaj kolejne kroki: zainstaluj skrót 
 
 **Czy Viavo działa bez CarPlay?** Tak, także na samym iPhonie, na przykład w uchwycie na telefon.
 
-**Czy z Viavo można korzystać za darmo?** Na początek tak: nowe konto dostaje darmowe kredyty albo darmowy tydzień Viavo Plus (jeden tydzień na osobę). Potem Viavo Plus to subskrypcja miesięczna lub roczna.
+**Czy z Viavo można korzystać za darmo?** Viavo możesz wypróbować za darmo. Ceny znajdziesz w App Store, w swojej walucie.

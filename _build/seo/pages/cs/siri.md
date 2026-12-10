@@ -68,7 +68,7 @@ Pět příkladů přímo z aplikace:
 
 ## Jak začít
 
-1. Stáhněte si Viavo z App Storu. Vyzkoušejte zdarma: nový účet dostane na začátek buď bezplatné kredity, nebo týden Viavo Plus zdarma, a to u měsíčního i ročního předplatného (jeden bezplatný týden na osobu).
+1. Stáhněte si Viavo z App Storu. Vyzkoušejte Viavo zdarma.
 2. Připojte iPhone ke CarPlay a na obrazovce auta klepněte na Viavo.
 3. Mluvte česky tak, jak jste zvyklí. Viavo odpovídá v jazyce, kterým na něj mluvíte, takže není co nastavovat; obrazovky aplikace se řídí jazykem iPhonu.
 
@@ -86,4 +86,4 @@ Pět příkladů přímo z aplikace:
 
 **Přečte mi Viavo zprávy nahlas česky?** Z Telegramu a Slacku ano: řekne vám, co je nového, shrne chat, přečte zprávu a odpověď mu nadiktujete. Hlasové zprávy z Telegramu přehraje hlasem odesílatele. V iOS 27 nahlas přečte i nové zprávy z WhatsAppu a SMS a vaši odpověď odešle, až potvrdíte příjemce a text; SMS můžete poslat komukoli z kontaktů. Ve starších verzích iOS se zpráva v telefonu otevře připravená a stačí klepnout na Odeslat.
 
-**Je Viavo zdarma?** Vyzkoušet ho můžete zdarma: nový účet dostane na začátek buď bezplatné kredity, nebo týden Viavo Plus zdarma (jeden bezplatný týden na osobu). Potom je Viavo Plus měsíční nebo roční předplatné.
+**Je Viavo zdarma?** Viavo si můžete vyzkoušet zdarma. Ceny najdete v App Storu ve své měně.

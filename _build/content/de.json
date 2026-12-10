@@ -126,7 +126,7 @@
   "Calendar": "Kalender",
   "Reminders": "Erinnerungen"
  },
- "langsTitle": "31 Sprachen, jede mit muttersprachlicher Stimme",
+ "langsTitle": "32 Sprachen, jede mit muttersprachlicher Stimme",
  "legend": "Siri spricht sie nicht",
  "langNames": {
   "sl": "Slowenisch",
@@ -184,7 +184,7 @@
   ],
   [
    "Welche Sprachen spricht Viavo?",
-   "31: Slowenisch, Urdu, Arabisch, Chinesisch (vereinfacht und traditionell), Deutsch, Englisch, Französisch, Griechisch, Hebräisch, Hindi, Indonesisch, Italienisch, Japanisch, Koreanisch, Kroatisch, Niederländisch, Polnisch, Portugiesisch, Rumänisch, Russisch, Schwedisch, Serbisch, Slowakisch, Spanisch, Thailändisch, Tschechisch, Türkisch, Ukrainisch, Ungarisch und Vietnamesisch. In jeder Sprache gibt es die App-Oberfläche und eine muttersprachliche Stimme, weiblich oder männlich."
+   "32: Slowenisch, Urdu, Bulgarisch, Arabisch, Chinesisch (vereinfacht und traditionell), Deutsch, Englisch, Französisch, Griechisch, Hebräisch, Hindi, Indonesisch, Italienisch, Japanisch, Koreanisch, Kroatisch, Niederländisch, Polnisch, Portugiesisch, Rumänisch, Russisch, Schwedisch, Serbisch, Slowakisch, Spanisch, Thailändisch, Tschechisch, Türkisch, Ukrainisch, Ungarisch und Vietnamesisch. In jeder Sprache gibt es die App-Oberfläche und eine muttersprachliche Stimme, weiblich oder männlich."
   ],
   [
    "Ersetzt Viavo Siri?",
@@ -208,7 +208,7 @@
   ],
   [
    "Was kostet Viavo?",
-   "Teste Viavo kostenlos: Jeder neue Account startet mit Gratis-Credits oder einer kostenlosen Testwoche für Viavo Plus, ob im Monats- oder Jahresabo (eine pro Person). Die Preise findest du im App Store, in deiner Währung."
+   "Du kannst Viavo kostenlos testen. Die Preise findest du im App Store, in deiner Währung."
   ],
   [
    "Wie funktioniert WhatsApp mit Viavo?",
@@ -222,7 +222,7 @@
  "lPrivacy": "Datenschutzerklärung",
  "lMessages": "Wie Viavo mit deinen Nachrichten umgeht",
  "cta": "Eine Taste. Deine Worte. Erledigt.",
- "ctaSub": "Teste Viavo kostenlos: Jeder neue Account startet mit Gratis-Credits oder einer kostenlosen Testwoche für Viavo Plus.",
+ "ctaSub": "Teste Viavo kostenlos.",
  "fPrivacy": "Datenschutz",
  "fTerms": "Nutzungsbedingungen",
  "fMessengers": "Messenger",
@@ -240,5 +240,25 @@
   "receive": "Viavo liest neue WhatsApp-Nachrichten und SMS vor, die nach dem Verbinden eingehen: den Absender und den Vorschautext der Mitteilung, keine alten Chats oder Anhänge. SMS mit Einmalcodes und Nachrichten von Kurznummern werden übersprungen.",
   "send": "Eine Antwort geht erst raus, wenn du Empfänger und Text bestätigt hast. Bei WhatsApp kann Viavo allen antworten, die dir seit dem Verbinden geschrieben haben; eine SMS kann an jeden in deinen Kontakten gehen, die Nummer trägt das iPhone selbst ein. „Ruf Anna über WhatsApp an“ funktioniert mit jedem, der in deinen Kontakten gespeichert ist, und startet den WhatsApp-Anruf, auch vom Autodisplay aus.",
   "setup": "Öffne im geparkten Auto in Viavo die Einstellungen und folge den Schritten: den Viavo-Kurzbefehl installieren, seine Automation einschalten und einmal ausprobieren. Dieselbe Automation ist für WhatsApp, SMS sowie Anrufe über WhatsApp und Viber zuständig und öffnet Viavo, sobald sich CarPlay verbindet."
- }
+ },
+ "tryFree": "Kostenlos testen",
+ "final": "Handy bleibt liegen. Hände am Lenkrad.",
+ "chapters": {
+  "text": "Tippen am Steuer: 6-mal höheres Unfallrisiko.",
+  "dial": "Wählen am Steuer: 12-mal höheres Unfallrisiko.",
+  "reach": "Zum Handy greifen: fast 5-mal höheres Unfallrisiko."
+ },
+ "scenes": {
+  "text": [
+   "Was schreibt Lena?",
+   "Lena: „Bist du bis acht zu Hause?“ Antworten?",
+   "Ja, bin bis acht da",
+   "An Lena senden: „Ja, bin bis acht da“?"
+  ],
+  "dial": [
+   "Ruf Anna an",
+   "Ich rufe Anna an."
+  ]
+ },
+ "langsLead": "Sprich ganz normal, wie mit einem Menschen."
 }

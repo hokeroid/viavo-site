@@ -126,7 +126,7 @@
   "Calendar": "Kalendar",
   "Reminders": "Podsjetnici"
  },
- "langsTitle": "31 jezik, u svakom izvorni glas",
+ "langsTitle": "32 jezika, u svakom izvorni glas",
  "legend": "Siri ga ne govori",
  "langNames": {
   "sl": "slovenski",
@@ -184,7 +184,7 @@
   ],
   [
    "Koje jezike Viavo govori?",
-   "Viavo govori 31 jezik: slovenski, urdski, arapski, češki, engleski, francuski, grčki, hebrejski, hindski, hrvatski, indonezijski, japanski, kineski (pojednostavljeni i tradicionalni), korejski, mađarski, nizozemski, njemački, poljski, portugalski, rumunjski, ruski, slovački, srpski, španjolski, švedski, tajlandski, talijanski, turski, ukrajinski i vijetnamski. Za svaki jezik tu su zasloni aplikacije i izvorni glas, ženski ili muški."
+   "Viavo govori 32 jezika: slovenski, urdski, bugarski, arapski, češki, engleski, francuski, grčki, hebrejski, hindski, hrvatski, indonezijski, japanski, kineski (pojednostavljeni i tradicionalni), korejski, mađarski, nizozemski, njemački, poljski, portugalski, rumunjski, ruski, slovački, srpski, španjolski, švedski, tajlandski, talijanski, turski, ukrajinski i vijetnamski. Za svaki jezik tu su zasloni aplikacije i izvorni glas, ženski ili muški."
   ],
   [
    "Zamjenjuje li Viavo Siri?",
@@ -208,7 +208,7 @@
   ],
   [
    "Koliko košta?",
-   "Isprobaj Viavo besplatno: novi račun dobiva besplatne kredite ili besplatan tjedan usluge Viavo Plus, i uz mjesečnu i uz godišnju pretplatu (jedan tjedan po osobi). Cijene su u App Storeu, u tvojoj valuti."
+   "Viavo možeš isprobati besplatno. Cijene su u App Storeu, u tvojoj valuti."
   ],
   [
    "Kako WhatsApp radi s Viavom?",
@@ -222,7 +222,7 @@
  "lPrivacy": "Pravila o privatnosti",
  "lMessages": "Kako Viavo postupa s tvojim porukama",
  "cta": "Jedan gumb. Tvoj jezik. Gotovo.",
- "ctaSub": "Isprobaj Viavo besplatno: novi račun dobiva besplatne kredite ili besplatan tjedan usluge Viavo Plus.",
+ "ctaSub": "Isprobaj Viavo besplatno.",
  "fPrivacy": "Privatnost",
  "fTerms": "Uvjeti korištenja",
  "fMessengers": "Messengeri",
@@ -240,5 +240,25 @@
   "receive": "Viavo naglas čita nove poruke iz WhatsAppa i SMS-ove pristigle nakon povezivanja: pošiljatelja i tekst iz pregleda obavijesti, ne stare razgovore ni privitke. SMS-ove s jednokratnim kodovima i poruke s kratkih brojeva preskače.",
   "send": "Odgovor odlazi tek kad potvrdiš osobu i tekst. Na WhatsAppu Viavo odgovara osobama koje su ti pisale nakon povezivanja; SMS možeš poslati bilo kome iz kontakata, a broj mobitel upiše sam. Preko WhatsAppa možeš nazvati bilo koga iz kontakata, i sa zaslona automobila: dovoljno je reći „Nazovi Anu preko WhatsAppa“.",
   "setup": "Dok si parkiran, otvori postavke Viava i prati korake: instaliraj prečac Viavo, uključi njegovu automatizaciju i pokreni provjeru. Ista automatizacija pokriva WhatsApp, SMS i pozive preko WhatsAppa i Vibera, a kad se poveže CarPlay, otvara Viavo."
- }
+ },
+ "tryFree": "Isprobaj besplatno",
+ "final": "Mobitel odložen. Ruke na volanu.",
+ "chapters": {
+  "text": "Tipkanje poruka za volanom: 6 puta veći rizik od sudara.",
+  "dial": "Biranje broja za volanom: 12 puta veći rizik od sudara.",
+  "reach": "Posezanje za mobitelom: gotovo 5 puta veći rizik od sudara."
+ },
+ "scenes": {
+  "text": [
+   "Što piše Ivana?",
+   "Ivana: „Hoćeš li biti doma do osam?“ Odgovoriti?",
+   "Da, bit ću doma do osam",
+   "Poslati Ivani: „Da, bit ću doma do osam“?"
+  ],
+  "dial": [
+   "Nazovi Anu",
+   "Zovem Anu."
+  ]
+ },
+ "langsLead": "Govori normalno, kao da govoriš čovjeku."
 }

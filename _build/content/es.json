@@ -126,7 +126,7 @@
   "Calendar": "Calendario",
   "Reminders": "Recordatorios"
  },
- "langsTitle": "31 idiomas, con voz nativa en cada uno",
+ "langsTitle": "32 idiomas, con voz nativa en cada uno",
  "legend": "Siri no lo habla",
  "langNames": {
   "sl": "esloveno",
@@ -184,7 +184,7 @@
   ],
   [
    "¿Qué idiomas habla Viavo?",
-   "31: esloveno, urdu, alemán, árabe, checo, chino (simplificado y tradicional), coreano, croata, eslovaco, español, francés, griego, hebreo, hindi, húngaro, indonesio, inglés, italiano, japonés, neerlandés, polaco, portugués, rumano, ruso, serbio, sueco, tailandés, turco, ucraniano y vietnamita. En cada uno, las pantallas de la app y una voz nativa, de mujer o de hombre."
+   "32: esloveno, urdu, búlgaro, alemán, árabe, checo, chino (simplificado y tradicional), coreano, croata, eslovaco, español, francés, griego, hebreo, hindi, húngaro, indonesio, inglés, italiano, japonés, neerlandés, polaco, portugués, rumano, ruso, serbio, sueco, tailandés, turco, ucraniano y vietnamita. En cada uno, las pantallas de la app y una voz nativa, de mujer o de hombre."
   ],
   [
    "¿Reemplaza a Siri?",
@@ -208,7 +208,7 @@
   ],
   [
    "¿Cuánto cuesta?",
-   "Prueba Viavo gratis: cada cuenta nueva empieza con créditos de regalo o con una semana gratis de Viavo Plus, tanto en el plan mensual como en el anual (una semana por persona). Los precios están en el App Store, en tu moneda."
+   "Puedes probar Viavo gratis. Los precios están en el App Store, en tu moneda."
   ],
   [
    "¿Cómo funciona WhatsApp con Viavo?",
@@ -222,7 +222,7 @@
  "lPrivacy": "Política de privacidad",
  "lMessages": "Cómo trata Viavo tus mensajes",
  "cta": "Un botón. Tu idioma. Listo.",
- "ctaSub": "Prueba Viavo gratis: cada cuenta nueva empieza con créditos de regalo o con una semana gratis de Viavo Plus.",
+ "ctaSub": "Prueba Viavo gratis.",
  "fPrivacy": "Privacidad",
  "fTerms": "Términos",
  "fMessengers": "Mensajería",
@@ -240,5 +240,25 @@
   "receive": "Viavo lee en voz alta los mensajes nuevos de WhatsApp y SMS que lleguen después de conectarlos: el remitente y el texto de la vista previa de la notificación, no chats antiguos ni archivos adjuntos. Se omiten los SMS con códigos de un solo uso y los mensajes de números cortos.",
   "send": "La respuesta solo sale cuando confirmas el destinatario y el texto. En WhatsApp, Viavo responde a quien te haya escrito desde que lo conectaste; un SMS puede ir a cualquiera de tus contactos, y el propio teléfono añade el número. «Llama a Ana por WhatsApp» inicia una llamada de WhatsApp a cualquier persona guardada en tus contactos, también desde la pantalla del coche.",
   "setup": "Con el coche aparcado, abre Ajustes en Viavo y sigue los pasos: instala el atajo de Viavo, activa su automatización y comprueba que funciona. La misma automatización se encarga de WhatsApp, los SMS y las llamadas por WhatsApp y Viber, y abre Viavo al conectar CarPlay."
- }
+ },
+ "tryFree": "Pruébalo gratis",
+ "final": "El móvil, quieto. Las manos, en el volante.",
+ "chapters": {
+  "text": "Escribir mensajes al volante: 6 veces más riesgo de accidente.",
+  "dial": "Marcar un número al volante: 12 veces más riesgo de accidente.",
+  "reach": "Alcanzar el móvil: casi 5 veces más riesgo de accidente."
+ },
+ "scenes": {
+  "text": [
+   "¿Qué dice Lucía?",
+   "Lucía: «¿Llegas a casa antes de las ocho?» ¿Respondo?",
+   "Sí, llego antes de las ocho",
+   "¿Envío a Lucía: «Sí, llego antes de las ocho»?"
+  ],
+  "dial": [
+   "Llama a Ana",
+   "Llamando a Ana."
+  ]
+ },
+ "langsLead": "Habla con naturalidad, como le hablarías a una persona."
 }

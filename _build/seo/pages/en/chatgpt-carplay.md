@@ -3,7 +3,7 @@ page: chatgpt-carplay
 lang: en
 path: /chatgpt-carplay/   # en lives at the root; other languages at /<lang>/chatgpt-carplay/
 title: "ChatGPT in CarPlay: what it can't do, and an assistant that can"
-description: "ChatGPT and other chatbots now talk in CarPlay, but in a hands-on test ChatGPT and Perplexity didn't play music, call or text. Viavo does, in 31 languages."
+description: "ChatGPT and other chatbots now talk in CarPlay, but in a hands-on test ChatGPT and Perplexity didn't play music, call or text. Viavo does, in 32 languages."
 h1: "ChatGPT in CarPlay: what it can do, what it can't, and what does the rest"
 updated: 2026-11-15
 sources: pages/facts-2026-11.md (every claim about other products is there with a URL and the date it was read)
@@ -47,7 +47,7 @@ Tap one button on the car screen and say it the way you'd say it to a person, in
 | Telegram and Slack: what's new, read, reply | No | Yes; Telegram voice messages in the sender's own voice |
 | Reminders, calendar, alarms | No | Yes |
 | Remembers what you tell it | Its own memory | Yes, and forgets when you ask |
-| A native voice in Polish, Czech, Slovak, Romanian, Greek, Hungarian, Croatian, Serbian, Ukrainian | — | Yes, 31 languages in all |
+| A native voice in Polish, Czech, Slovak, Romanian, Greek, Hungarian, Croatian, Serbian, Ukrainian | — | Yes, 32 languages in all |
 
 What Viavo doesn't do: the steering-wheel button stays with Siri, so Viavo starts with one tap on the car screen, or when you say "Viavo, listen" to Siri (iOS 26 or later). Before iOS 27, a WhatsApp or SMS draft waits for your tap on the phone. YouTube videos start on the phone, not on the car screen.
 
@@ -65,7 +65,7 @@ While parked, open Viavo’s Settings and follow the steps: install the Viavo sh
 
 ## How to try it
 
-1. Install Viavo from the App Store. Try it for free: a new account starts with free credits or a free week of Viavo Plus, on the monthly or the yearly plan (one free week per person).
+1. Install Viavo from the App Store. You can try it for free.
 2. Connect your iPhone to CarPlay and tap Viavo on the car screen.
 3. Say what you need: "Take me home", "Play something for the road", "What's new in my chats?"
 
@@ -79,7 +79,7 @@ While parked, open Viavo’s Settings and follow the steps: install the Viavo sh
 
 **Does Viavo replace Siri?** Not entirely. The steering-wheel button stays with Siri. Viavo is one tap on the car screen, or "Viavo, listen" said to Siri (iOS 26 or later), and after that you talk normally.
 
-**Is Viavo free?** You can try it for free: a new account starts with free credits or a free week of Viavo Plus (one free week per person). After that, Viavo Plus is a monthly or yearly subscription.
+**Is Viavo free?** You can try it for free. Prices are in the App Store, in your currency.
 
 **Which languages?** 31, each with a native voice, including nine that Siri doesn't speak: Polish, Czech, Slovak, Romanian, Greek, Hungarian, Croatian, Serbian and Ukrainian.
 

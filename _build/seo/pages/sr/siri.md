@@ -66,7 +66,7 @@ Pritisni dugme i reci, na primer:
 
 ## Kako da počneš
 
-1. Instaliraj Viavo sa App Store-a. Isprobaj ga besplatno: novi nalog dobija besplatne kredite ili nedelju dana besplatne pretplate na Viavo Plus, bilo da izabereš mesečnu ili godišnju (jedna besplatna nedelja po osobi).
+1. Instaliraj Viavo sa App Store-a. Isprobaj Viavo besplatno.
 2. Poveži iPhone sa kolima (kablom ili preko bežičnog CarPlay-a) i na ekranu automobila dodirni Viavo.
 3. Govori srpski kao i inače. Viavo odgovara na jeziku na kom mu se obraćaš, pa ne moraš ništa da podešavaš. Ekrani aplikacije prikazuju se na jeziku tvog iPhone-a.
 
@@ -84,4 +84,4 @@ Pritisni dugme i reci, na primer:
 
 **Da li Viavo radi i bez CarPlay-a?** Da, i na samom iPhone-u, na primer kad je telefon u držaču.
 
-**Da li je Viavo besplatan?** Možeš da ga isprobaš besplatno: novi nalog dobija besplatne kredite ili nedelju dana besplatne pretplate na Viavo Plus (jedna besplatna nedelja po osobi). Posle toga se Viavo Plus plaća mesečnom ili godišnjom pretplatom.
+**Da li je Viavo besplatan?** Viavo možeš da isprobaš besplatno. Cene su u App Storeu, u tvojoj valuti.

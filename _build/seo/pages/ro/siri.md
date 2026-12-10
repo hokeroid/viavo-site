@@ -67,7 +67,7 @@ Cinci exemple reale din aplicație:
 
 ## Cum începeți
 
-1. Instalați Viavo din App Store. Încercați-l fără niciun cost: un cont nou începe cu credite gratuite sau cu o săptămână de probă gratuită pentru Viavo Plus (doar una de persoană), atât la abonamentul lunar, cât și la cel anual.
+1. Instalați Viavo din App Store. Încercați Viavo gratuit.
 2. Conectați iPhone-ul la CarPlay și atingeți Viavo pe ecranul mașinii.
 3. Vorbiți românește, ca de obicei. Viavo răspunde în limba în care îi vorbiți, așa că nu e nevoie să configurați nimic; ecranele aplicației sunt în limba iPhone-ului.
 
@@ -85,4 +85,4 @@ Cinci exemple reale din aplicație:
 
 **Viavo funcționează și fără CarPlay?** Da, direct pe iPhone, de exemplu cu telefonul prins într-un suport auto.
 
-**Viavo este gratuit?** Îl puteți încerca fără niciun cost: un cont nou începe cu credite gratuite sau cu o săptămână de probă gratuită pentru Viavo Plus (doar una de persoană). După aceea, Viavo Plus este un abonament lunar sau anual.
+**Viavo este gratuit?** Puteți încerca Viavo gratuit. Prețurile sunt în App Store, în moneda dvs.

@@ -70,7 +70,7 @@ Siri ne govori ni srpski, a Apple srpski ne navodi ni među jezicima za diktiran
 
 ## Kako početi
 
-1. Instaliraj Viavo iz App Storea. Isprobaj ga besplatno: novi račun dobiva besplatne kredite ili besplatan tjedan usluge Viavo Plus, i uz mjesečnu i uz godišnju pretplatu (jedan tjedan po osobi).
+1. Instaliraj Viavo iz App Storea. Isprobaj Viavo besplatno.
 2. Spoji iPhone s autom (kabelom ili bežičnim CarPlayem) i na zaslonu automobila dodirni Viavo.
 3. Govori hrvatski kao i inače. Viavo odgovara na jeziku kojim mu se obraćaš, pa ne trebaš ništa podešavati. Zasloni aplikacije prikazuju se na jeziku tvog iPhonea.
 
@@ -88,4 +88,4 @@ Siri ne govori ni srpski, a Apple srpski ne navodi ni među jezicima za diktiran
 
 **Radi li Viavo i bez CarPlaya?** Da, i na samom iPhoneu, primjerice kad je mobitel u držaču.
 
-**Je li Viavo besplatan?** Možeš ga isprobati besplatno: novi račun dobiva besplatne kredite ili besplatan tjedan usluge Viavo Plus (jedan tjedan po osobi). Zatim se Viavo Plus plaća mjesečnom ili godišnjom pretplatom.
+**Je li Viavo besplatan?** Viavo možeš isprobati besplatno. Cijene su u App Storeu, u tvojoj valuti.

@@ -128,7 +128,7 @@
   "Calendar": "Kalendár",
   "Reminders": "Pripomienky"
  },
- "langsTitle": "31 jazykov, každý s hlasom rodeného hovoriaceho",
+ "langsTitle": "32 jazykov, každý s hlasom rodeného hovoriaceho",
  "legend": "Siri tento jazyk neovláda",
  "langNames": {
   "sl": "slovinčina",
@@ -186,7 +186,7 @@
   ],
   [
    "Ktoré jazyky Viavo ovláda?",
-   "Je ich 31: slovinčina, urdčina, angličtina, arabčina, čeština, čínština (zjednodušená aj tradičná), francúzština, gréčtina, hebrejčina, hindčina, holandčina, chorvátčina, indonézština, japončina, kórejčina, maďarčina, nemčina, poľština, portugalčina, rumunčina, ruština, slovenčina, srbčina, španielčina, švédčina, taliančina, thajčina, turečtina, ukrajinčina a vietnamčina. V každom z nich sú obrazovky aplikácie aj hlas rodeného hovoriaceho, ženský alebo mužský."
+   "Je ich 32: slovinčina, urdčina, bulharčina, angličtina, arabčina, čeština, čínština (zjednodušená aj tradičná), francúzština, gréčtina, hebrejčina, hindčina, holandčina, chorvátčina, indonézština, japončina, kórejčina, maďarčina, nemčina, poľština, portugalčina, rumunčina, ruština, slovenčina, srbčina, španielčina, švédčina, taliančina, thajčina, turečtina, ukrajinčina a vietnamčina. V každom z nich sú obrazovky aplikácie aj hlas rodeného hovoriaceho, ženský alebo mužský."
   ],
   [
    "Nahrádza Viavo Siri?",
@@ -210,7 +210,7 @@
   ],
   [
    "Koľko to stojí?",
-   "Vyskúšajte Viavo zadarmo: nový účet začína s bezplatnými kreditmi alebo s týždňom Viavo Plus zadarmo pri mesačnom aj ročnom predplatnom (jeden bezplatný týždeň na osobu). Ceny nájdete v App Store vo vašej mene."
+   "Viavo si môžete vyskúšať zadarmo. Ceny nájdete v App Store vo svojej mene."
   ],
   [
    "Ako funguje WhatsApp vo Viavo?",
@@ -224,7 +224,7 @@
  "lPrivacy": "Zásady ochrany súkromia",
  "lMessages": "Ako Viavo narába s vašimi správami",
  "cta": "Jedno tlačidlo. Váš jazyk. Hotovo.",
- "ctaSub": "Vyskúšajte Viavo zadarmo: nový účet začína s bezplatnými kreditmi alebo s týždňom Viavo Plus zadarmo.",
+ "ctaSub": "Vyskúšajte Viavo zadarmo.",
  "fPrivacy": "Ochrana súkromia",
  "fTerms": "Podmienky používania",
  "fMessengers": "Komunikátory",
@@ -242,5 +242,25 @@
   "receive": "Viavo nahlas prečíta nové správy z WhatsAppu a SMS, ktoré prídu po pripojení: odosielateľa a text náhľadu hlásenia, nie staršie chaty ani prílohy. SMS s jednorazovými kódmi a správy z krátkych čísel vynecháva.",
   "send": "Odpoveď sa odošle, až keď potvrdíte príjemcu a text. Vo WhatsAppe Viavo odpovedá ľuďom, ktorí vám napísali po pripojení; SMS môžete poslať komukoľvek z vašich kontaktov a číslo doplní telefón sám. „Zavolaj Anne cez WhatsApp“ spustí hovor vo WhatsAppe s kýmkoľvek, kto je uložený vo vašich kontaktoch, aj z obrazovky auta.",
   "setup": "Keď auto stojí, otvorte Nastavenia Viavo a postupujte podľa krokov: nainštalujte skratku Viavo, zapnite jej automatizáciu a spustite kontrolu. Tá istá automatizácia obsluhuje WhatsApp, SMS aj hovory cez WhatsApp a Viber a po pripojení CarPlay otvorí Viavo."
- }
+ },
+ "tryFree": "Vyskúšajte zadarmo",
+ "final": "Telefón odložený. Ruky na volante.",
+ "chapters": {
+  "text": "Písanie správ za volantom: 6-krát vyššie riziko nehody.",
+  "dial": "Vytáčanie čísla za volantom: 12-krát vyššie riziko nehody.",
+  "reach": "Načiahnuť sa po telefón: takmer 5-krát vyššie riziko nehody."
+ },
+ "scenes": {
+  "text": [
+   "Čo píše Zuzana?",
+   "Zuzana: „Budeš doma do ôsmej?“ Odpovedať?",
+   "Áno, budem do ôsmej",
+   "Poslať Zuzane: „Áno, budem do ôsmej“?"
+  ],
+  "dial": [
+   "Zavolaj Anne",
+   "Volám Anne."
+  ]
+ },
+ "langsLead": "Hovorte normálne, ako by ste hovorili s človekom."
 }

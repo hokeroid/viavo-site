@@ -126,7 +126,7 @@
   "Calendar": "Naptár",
   "Reminders": "Emlékeztetők"
  },
- "langsTitle": "31 nyelv, mindegyik anyanyelvi hangon",
+ "langsTitle": "32 nyelv, mindegyik anyanyelvi hangon",
  "legend": "A Siri nem beszéli",
  "langNames": {
   "sl": "szlovén",
@@ -184,7 +184,7 @@
   ],
   [
    "Milyen nyelveken beszél a Viavo?",
-   "31 nyelvet beszél: szlovén, urdu, angol, arab, cseh, francia, görög, héber, hindi, holland, horvát, indonéz, japán, kínai (egyszerűsített és hagyományos), koreai, lengyel, magyar, német, olasz, orosz, portugál, román, spanyol, svéd, szerb, szlovák, thai, török, ukrán és vietnámi. Az app felülete mindegyiken elérhető, és mindegyikhez anyanyelvi hang tartozik, női vagy férfi."
+   "32 nyelvet beszél: szlovén, urdu, bolgár, angol, arab, cseh, francia, görög, héber, hindi, holland, horvát, indonéz, japán, kínai (egyszerűsített és hagyományos), koreai, lengyel, magyar, német, olasz, orosz, portugál, román, spanyol, svéd, szerb, szlovák, thai, török, ukrán és vietnámi. Az app felülete mindegyiken elérhető, és mindegyikhez anyanyelvi hang tartozik, női vagy férfi."
   ],
   [
    "Helyettesíti a Sirit?",
@@ -208,7 +208,7 @@
   ],
   [
    "Mennyibe kerül?",
-   "Próbáld ki ingyen a Viavót: az új fiók ingyenes kreditekkel vagy a Viavo Plus ingyenes próbahetével indul; a próbahét a havi és az éves előfizetésnél is jár (személyenként egyszer). Az árakat az App Store-ban találod, a saját pénznemedben."
+   "A Viavót ingyen kipróbálhatod. Az árakat az App Store-ban látod, a saját pénznemedben."
   ],
   [
    "Hogyan működik a WhatsApp a Viavóval?",
@@ -222,7 +222,7 @@
  "lPrivacy": "Adatvédelmi szabályzat",
  "lMessages": "Hogyan kezeli a Viavo az üzeneteidet",
  "cta": "Egy gomb. A saját nyelved. Elintézve.",
- "ctaSub": "Próbáld ki ingyen a Viavót: az új fiók ingyenes kreditekkel vagy a Viavo Plus ingyenes próbahetével indul.",
+ "ctaSub": "Próbáld ki ingyen a Viavót.",
  "fPrivacy": "Adatvédelem",
  "fTerms": "Felhasználási feltételek",
  "fMessengers": "Üzenetküldők",
@@ -240,5 +240,25 @@
   "receive": "A Viavo felolvassa a csatlakoztatás után érkező új WhatsApp-üzeneteket és SMS-eket: a küldőt és az értesítés előnézeti szövegét, korábbi csevegéseket és mellékleteket nem. Az egyszer használatos kódokat tartalmazó SMS-eket és a rövid számokról érkező üzeneteket kihagyja.",
   "send": "A válasz csak akkor megy el, ha megerősítetted a címzettet és a szöveget. WhatsAppon a Viavo azoknak válaszol, akik a csatlakoztatás óta írtak neked; SMS-t bárkinek küldhetsz a kontaktjaid közül, a számot pedig a telefon maga írja be. WhatsAppon bárkit felhívhatsz a kontaktjaid közül, az autó kijelzőjéről is: elég annyit mondanod, hogy „Hívd fel Annát WhatsAppon”.",
   "setup": "Parkolás közben nyisd meg a Viavo beállításait, és kövesd a lépéseket: telepítsd a Viavo-parancsot, kapcsold be az automatizálását, és futtasd az ellenőrzést. Ugyanez az automatizálás kezeli a WhatsAppot, az SMS-eket, a WhatsApp- és Viber-hívásokat, és megnyitja a Viavót, amikor a CarPlay csatlakozik."
- }
+ },
+ "tryFree": "Próbáld ki ingyen",
+ "final": "A telefon a helyén. Kéz a kormányon.",
+ "chapters": {
+  "text": "Üzenetírás vezetés közben: 6-szor nagyobb balesetkockázat.",
+  "dial": "Tárcsázás vezetés közben: 12-szer nagyobb balesetkockázat.",
+  "reach": "A telefonért nyúlni: majdnem 5-ször nagyobb balesetkockázat."
+ },
+ "scenes": {
+  "text": [
+   "Mit írt Kati?",
+   "Kati: „Nyolcra itthon leszel?” Válaszolsz?",
+   "Igen, nyolcra otthon leszek",
+   "Elküldjem Katinak: „Igen, nyolcra otthon leszek”?"
+  ],
+  "dial": [
+   "Hívd fel Annát",
+   "Hívom Annát."
+  ]
+ },
+ "langsLead": "Beszélj természetesen, ahogy egy emberhez szólnál."
 }

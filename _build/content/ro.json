@@ -126,7 +126,7 @@
   "Calendar": "Calendar",
   "Reminders": "Mementouri"
  },
- "langsTitle": "31 de limbi, o voce nativă pentru fiecare",
+ "langsTitle": "32 de limbi, o voce nativă pentru fiecare",
  "legend": "Siri nu o vorbește",
  "langNames": {
   "sl": "slovenă",
@@ -184,7 +184,7 @@
   ],
   [
    "Ce limbi vorbește Viavo?",
-   "31: slovenă, urdu, arabă, cehă, chineză (simplificată și tradițională), coreeană, croată, ebraică, engleză, franceză, germană, greacă, hindi, indoneziană, italiană, japoneză, maghiară, neerlandeză, poloneză, portugheză, română, rusă, sârbă, slovacă, spaniolă, suedeză, thailandeză, turcă, ucraineană și vietnameză. Pentru fiecare limbă, ecranele aplicației și o voce de vorbitor nativ, feminină sau masculină."
+   "32: slovenă, urdu, bulgară, arabă, cehă, chineză (simplificată și tradițională), coreeană, croată, ebraică, engleză, franceză, germană, greacă, hindi, indoneziană, italiană, japoneză, maghiară, neerlandeză, poloneză, portugheză, română, rusă, sârbă, slovacă, spaniolă, suedeză, thailandeză, turcă, ucraineană și vietnameză. Pentru fiecare limbă, ecranele aplicației și o voce de vorbitor nativ, feminină sau masculină."
   ],
   [
    "Viavo înlocuiește Siri?",
@@ -208,7 +208,7 @@
   ],
   [
    "Cât costă?",
-   "Încercați Viavo fără niciun cost: un cont nou începe cu credite gratuite sau cu o săptămână de probă gratuită pentru Viavo Plus (doar una de persoană), atât la abonamentul lunar, cât și la cel anual. Prețurile le găsiți în App Store, în moneda dvs."
+   "Puteți încerca Viavo gratuit. Prețurile sunt în App Store, în moneda dvs."
   ],
   [
    "Cum funcționează WhatsApp cu Viavo?",
@@ -222,7 +222,7 @@
  "lPrivacy": "Politica de confidențialitate",
  "lMessages": "Cum gestionează Viavo mesajele dvs.",
  "cta": "Un buton. Limba dvs. Gata.",
- "ctaSub": "Încercați Viavo fără niciun cost: un cont nou începe cu credite gratuite sau cu o săptămână de probă gratuită pentru Viavo Plus.",
+ "ctaSub": "Încercați Viavo gratuit.",
  "fPrivacy": "Confidențialitate",
  "fTerms": "Termeni",
  "fMessengers": "Mesagerie",
@@ -240,5 +240,25 @@
   "receive": "Viavo citește cu voce tare mesajele noi din WhatsApp și SMS-urile primite după conectare: expeditorul și textul din previzualizarea notificării, nu conversațiile vechi sau atașamentele. SMS-urile cu coduri de unică folosință și mesajele de la numere scurte sunt omise.",
   "send": "Răspunsul pleacă doar după ce confirmați persoana și textul. Pe WhatsApp, Viavo răspunde persoanelor care v-au scris după conectare; puteți trimite un SMS oricui din contactele dvs., iar telefonul completează singur numărul. Pe WhatsApp puteți suna pe oricine din contacte, inclusiv de pe ecranul mașinii: e suficient să spuneți „Sună-o pe Ana pe WhatsApp”.",
   "setup": "Când sunteți parcat, deschideți Configurări în Viavo și urmați pașii: instalați scurtătura Viavo, activați-i automatizarea și rulați verificarea. Aceeași automatizare se ocupă de WhatsApp, SMS și apelurile pe WhatsApp și Viber, iar când se conectează CarPlay, deschide Viavo."
- }
+ },
+ "tryFree": "Încercați gratuit",
+ "final": "Telefonul rămâne jos. Mâinile pe volan.",
+ "chapters": {
+  "text": "Mesajele scrise la volan: risc de accident de 6 ori mai mare.",
+  "dial": "Formarea unui număr la volan: risc de accident de 12 ori mai mare.",
+  "reach": "Întinsul după telefon: risc de accident de aproape 5 ori mai mare."
+ },
+ "scenes": {
+  "text": [
+   "Ce scrie Ioana?",
+   "Ioana: „Ești acasă până la opt?” Răspund?",
+   "Da, sunt acasă până la opt",
+   "Îi trimit Ioanei: „Da, sunt acasă până la opt”?"
+  ],
+  "dial": [
+   "Sună-o pe Ana",
+   "O sun pe Ana."
+  ]
+ },
+ "langsLead": "Vorbiți firesc, cum i-ați spune unui om."
 }

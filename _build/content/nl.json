@@ -126,7 +126,7 @@
   "Calendar": "Agenda",
   "Reminders": "Herinneringen"
  },
- "langsTitle": "31 talen, elk met een moedertaalstem",
+ "langsTitle": "32 talen, elk met een moedertaalstem",
  "legend": "Siri spreekt deze taal niet",
  "langNames": {
   "sl": "Sloveens",
@@ -184,7 +184,7 @@
   ],
   [
    "Welke talen spreekt Viavo?",
-   "31: Sloveens, Urdu, Arabisch, Chinees (vereenvoudigd en traditioneel), Duits, Engels, Frans, Grieks, Hebreeuws, Hindi, Hongaars, Indonesisch, Italiaans, Japans, Koreaans, Kroatisch, Nederlands, Oekraïens, Pools, Portugees, Roemeens, Russisch, Servisch, Slowaaks, Spaans, Thai, Tsjechisch, Turks, Vietnamees en Zweeds. In elke taal: de schermen van de app en een moedertaalstem, een vrouwen- of mannenstem."
+   "32: Sloveens, Urdu, Bulgaars, Arabisch, Chinees (vereenvoudigd en traditioneel), Duits, Engels, Frans, Grieks, Hebreeuws, Hindi, Hongaars, Indonesisch, Italiaans, Japans, Koreaans, Kroatisch, Nederlands, Oekraïens, Pools, Portugees, Roemeens, Russisch, Servisch, Slowaaks, Spaans, Thai, Tsjechisch, Turks, Vietnamees en Zweeds. In elke taal: de schermen van de app en een moedertaalstem, een vrouwen- of mannenstem."
   ],
   [
    "Vervangt Viavo Siri?",
@@ -208,7 +208,7 @@
   ],
   [
    "Wat kost het?",
-   "Probeer Viavo gratis: elk nieuw account begint met gratis credits of een gratis proefweek van Viavo Plus, zowel bij het maand- als bij het jaarabonnement (één proefweek per persoon). De prijzen staan in de App Store, in je eigen valuta."
+   "Je kunt Viavo gratis proberen. De prijzen staan in de App Store, in je eigen valuta."
   ],
   [
    "Hoe werkt WhatsApp met Viavo?",
@@ -222,7 +222,7 @@
  "lPrivacy": "Privacybeleid",
  "lMessages": "Hoe Viavo met je berichten omgaat",
  "cta": "Eén knop. Jouw woorden. Geregeld.",
- "ctaSub": "Probeer Viavo gratis: elk nieuw account begint met gratis credits of een gratis proefweek van Viavo Plus.",
+ "ctaSub": "Probeer Viavo gratis.",
  "fPrivacy": "Privacy",
  "fTerms": "Voorwaarden",
  "fMessengers": "Berichtenapps",
@@ -240,5 +240,25 @@
   "receive": "Viavo leest nieuwe WhatsApp-berichten en sms’jes voor die na het koppelen binnenkomen: de afzender en de voorbeeldtekst van de melding, geen oude chats of bijlagen. Sms’jes met eenmalige codes en berichten van korte nummers worden overgeslagen.",
   "send": "Een antwoord wordt pas verstuurd als je ontvanger en tekst hebt bevestigd. Op WhatsApp antwoordt Viavo mensen die je sinds het koppelen een bericht hebben gestuurd; een sms kan naar iedereen in je contacten, en de telefoon vult het nummer zelf in. „Bel Anna via WhatsApp” werkt met elk opgeslagen contact en start het WhatsApp-gesprek, ook vanaf het autoscherm.",
   "setup": "Sta je geparkeerd, open dan Instellingen in Viavo en volg de stappen: installeer de Viavo-opdracht, zet de automatisering aan en controleer of het werkt. Dezelfde automatisering regelt WhatsApp, sms en bellen via WhatsApp en Viber, en opent Viavo zodra CarPlay verbonden is."
- }
+ },
+ "tryFree": "Probeer gratis",
+ "final": "Telefoon weg. Handen aan het stuur.",
+ "chapters": {
+  "text": "Appen achter het stuur: 6 keer meer kans op een ongeluk.",
+  "dial": "Een nummer intoetsen achter het stuur: 12 keer meer kans op een ongeluk.",
+  "reach": "Naar je telefoon grijpen: bijna 5 keer meer kans op een ongeluk."
+ },
+ "scenes": {
+  "text": [
+   "Wat schrijft Lotte?",
+   "Lotte: „Ben je om acht uur thuis?” Antwoorden?",
+   "Ja, om acht uur ben ik thuis",
+   "Naar Lotte sturen: „Ja, om acht uur ben ik thuis”?"
+  ],
+  "dial": [
+   "Bel Anna",
+   "Ik bel Anna."
+  ]
+ },
+ "langsLead": "Praat gewoon, zoals je tegen een mens praat."
 }

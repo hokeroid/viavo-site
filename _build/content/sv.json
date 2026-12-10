@@ -126,7 +126,7 @@
   "Calendar": "Kalender",
   "Reminders": "Påminnelser"
  },
- "langsTitle": "31 språk, alla med naturligt uttal",
+ "langsTitle": "32 språk, alla med naturligt uttal",
  "legend": "Siri talar det inte",
  "langNames": {
   "sl": "slovenska",
@@ -184,7 +184,7 @@
   ],
   [
    "Vilka språk talar Viavo?",
-   "31: slovenska, urdu, arabiska, engelska, franska, grekiska, hebreiska, hindi, indonesiska, italienska, japanska, kinesiska (förenklad och traditionell), koreanska, kroatiska, nederländska, polska, portugisiska, rumänska, ryska, serbiska, slovakiska, spanska, svenska, thailändska, tjeckiska, turkiska, tyska, ukrainska, ungerska och vietnamesiska. På varje språk finns appens skärmar och en röst med naturligt uttal, kvinnlig eller manlig."
+   "32: slovenska, urdu, bulgariska, arabiska, engelska, franska, grekiska, hebreiska, hindi, indonesiska, italienska, japanska, kinesiska (förenklad och traditionell), koreanska, kroatiska, nederländska, polska, portugisiska, rumänska, ryska, serbiska, slovakiska, spanska, svenska, thailändska, tjeckiska, turkiska, tyska, ukrainska, ungerska och vietnamesiska. På varje språk finns appens skärmar och en röst med naturligt uttal, kvinnlig eller manlig."
   ],
   [
    "Ersätter Viavo Siri?",
@@ -208,7 +208,7 @@
   ],
   [
    "Vad kostar det?",
-   "Prova Viavo gratis: varje nytt konto börjar med gratiskrediter eller en gratis provvecka med Viavo Plus, oavsett om du väljer månads- eller årsprenumeration (en gång per person). Priserna finns i App Store, i din valuta."
+   "Du kan prova Viavo gratis. Priserna finns i App Store, i din valuta."
   ],
   [
    "Hur fungerar WhatsApp med Viavo?",
@@ -222,7 +222,7 @@
  "lPrivacy": "Integritetspolicy",
  "lMessages": "Så hanterar Viavo dina meddelanden",
  "cta": "En knapp. Ditt språk. Klart.",
- "ctaSub": "Prova Viavo gratis: varje nytt konto börjar med gratiskrediter eller en gratis provvecka med Viavo Plus.",
+ "ctaSub": "Prova Viavo gratis.",
  "fPrivacy": "Integritet",
  "fTerms": "Villkor",
  "fMessengers": "Meddelandeappar",
@@ -240,5 +240,25 @@
   "receive": "Viavo läser upp nya meddelanden i WhatsApp och sms som kommer in efter anslutningen: avsändaren och texten i notisens förhandsvisning, inte gamla chattar eller bilagor. Sms med engångskoder och meddelanden från kortnummer hoppas över.",
   "send": "Ett svar skickas först när du har bekräftat mottagare och text. På WhatsApp kan Viavo svara alla som har skrivit till dig sedan anslutningen; ett sms kan gå till vem som helst bland dina kontakter, och telefonen fyller i numret själv. ”Ring Anna på WhatsApp” startar ett WhatsApp-samtal till vem som helst som finns sparad bland dina kontakter, även från bilens skärm.",
   "setup": "När du står parkerad, öppna Inställningar i Viavo och följ stegen: installera Viavo-genvägen, slå på automatiseringen och kontrollera att den fungerar. Samma automatisering sköter WhatsApp, sms och samtal i WhatsApp och Viber, och öppnar Viavo när CarPlay ansluts."
- }
+ },
+ "tryFree": "Prova gratis",
+ "final": "Mobilen ligger kvar. Händerna på ratten.",
+ "chapters": {
+  "text": "Sms:a vid ratten: 6 gånger högre olycksrisk.",
+  "dial": "Slå ett nummer vid ratten: 12 gånger högre olycksrisk.",
+  "reach": "Sträcka sig efter mobilen: nästan 5 gånger högre olycksrisk."
+ },
+ "scenes": {
+  "text": [
+   "Vad skriver Elin?",
+   "Elin: ”Är du hemma till åtta?” Svara?",
+   "Ja, hemma till åtta",
+   "Skicka till Elin: ”Ja, hemma till åtta”?"
+  ],
+  "dial": [
+   "Ring Anna",
+   "Ringer Anna."
+  ]
+ },
+ "langsLead": "Prata som vanligt, som du skulle prata med en människa."
 }

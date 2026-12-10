@@ -126,7 +126,7 @@
   "Calendar": "Takvim",
   "Reminders": "Anımsatıcılar"
  },
- "langsTitle": "31 dil, her birinde doğal bir ses",
+ "langsTitle": "32 dil, her birinde doğal bir ses",
  "legend": "Siri bu dili konuşmuyor",
  "langNames": {
   "sl": "Slovence",
@@ -184,7 +184,7 @@
   ],
   [
    "Viavo hangi dilleri konuşuyor?",
-   "31 dil: Slovence, Urduca, Almanca, Arapça, Çekçe, Çince (Basitleştirilmiş ve Geleneksel), Endonezce, Felemenkçe, Fransızca, Hırvatça, Hintçe, İbranice, İngilizce, İspanyolca, İsveççe, İtalyanca, Japonca, Korece, Lehçe, Macarca, Portekizce, Rumence, Rusça, Sırpça, Slovakça, Tayca, Türkçe, Ukraynaca, Vietnamca ve Yunanca. Her dilde uygulamanın ekranları ve anadili gibi konuşan bir ses var, kadın ya da erkek."
+   "32 dil: Slovence, Urduca, Bulgarca, Almanca, Arapça, Çekçe, Çince (Basitleştirilmiş ve Geleneksel), Endonezce, Felemenkçe, Fransızca, Hırvatça, Hintçe, İbranice, İngilizce, İspanyolca, İsveççe, İtalyanca, Japonca, Korece, Lehçe, Macarca, Portekizce, Rumence, Rusça, Sırpça, Slovakça, Tayca, Türkçe, Ukraynaca, Vietnamca ve Yunanca. Her dilde uygulamanın ekranları ve anadili gibi konuşan bir ses var, kadın ya da erkek."
   ],
   [
    "Siri'nin yerini mi alıyor?",
@@ -208,7 +208,7 @@
   ],
   [
    "Ücreti ne kadar?",
-   "Viavo'yu ücretsiz deneyin: Yeni bir hesap ücretsiz kredilerle ya da Viavo Plus'ın ücretsiz deneme haftasıyla başlar; deneme haftası hem aylık hem de yıllık planda geçerlidir (kişi başına bir kez). Fiyatlar App Store'da, kendi para biriminizde."
+   "Viavo'yu ücretsiz deneyebilirsiniz. Fiyatlar App Store'da, kendi para biriminizde."
   ],
   [
    "WhatsApp, Viavo ile nasıl çalışır?",
@@ -222,7 +222,7 @@
  "lPrivacy": "Gizlilik Politikası",
  "lMessages": "Viavo mesajlarınızı nasıl işler",
  "cta": "Tek düğme. Kendi sözleriniz. İş tamam.",
- "ctaSub": "Viavo'yu ücretsiz deneyin: Yeni bir hesap ücretsiz kredilerle ya da Viavo Plus'ın ücretsiz deneme haftasıyla başlar.",
+ "ctaSub": "Viavo'yu ücretsiz deneyin.",
  "fPrivacy": "Gizlilik",
  "fTerms": "Koşullar",
  "fMessengers": "Mesajlaşma",
@@ -240,5 +240,25 @@
   "receive": "Viavo, bağladıktan sonra gelen yeni WhatsApp mesajlarını ve SMS’leri sesli okur: kimden geldiğini ve bildirimdeki önizleme metnini; eski sohbetleri ve ekleri okumaz. Tek kullanımlık kod içeren SMS’ler ve kısa numaralardan gelen mesajlar atlanır.",
   "send": "Yanıt, yalnızca kişiyi ve metni onayladığınızda gönderilir. WhatsApp’ta Viavo, bağladığınızdan beri size yazmış kişilere yanıt verir; SMS ise rehberinizdeki herkese gidebilir, numarayı telefon kendisi doldurur. “Ayşe’yi WhatsApp’tan ara” gibi bir cümleyle rehberinizde kayıtlı herhangi biriyle WhatsApp araması başlatabilirsiniz, araç ekranından da.",
   "setup": "Park halindeyken Viavo Ayarları’nı açın ve adımları izleyin: “Viavo” kestirmesini yükleyin, otomasyonunu açın ve kontrolü başlatın. Aynı otomasyon WhatsApp’ı, SMS’i, WhatsApp ve Viber aramalarını yönetir; CarPlay bağlandığında da Viavo’yu açar."
- }
+ },
+ "tryFree": "Ücretsiz deneyin",
+ "final": "Telefon yerinde. Eller direksiyonda.",
+ "chapters": {
+  "text": "Direksiyonda mesaj yazmak: kaza riski 6 kat artar.",
+  "dial": "Direksiyonda numara çevirmek: kaza riski 12 kat artar.",
+  "reach": "Telefona uzanmak: kaza riski neredeyse 5 kat artar."
+ },
+ "scenes": {
+  "text": [
+   "Zeynep ne yazmış?",
+   "Zeynep: “Sekize kadar evde olur musun?” Yanıtlayayım mı?",
+   "Evet, sekize kadar evdeyim",
+   "Zeynep'e göndereyim mi: “Evet, sekize kadar evdeyim”?"
+  ],
+  "dial": [
+   "Ayşe'yi ara",
+   "Ayşe aranıyor."
+  ]
+ },
+ "langsLead": "Bir insana söyler gibi, doğal konuşun."
 }

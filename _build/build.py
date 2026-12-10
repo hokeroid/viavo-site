@@ -64,26 +64,8 @@ LANGS = [
     ('vi', 'vi', 'vi', 'Tiếng Việt', 'Vietnamese', 'ltr', 'vi_VN'),
 ]
 L = {x[0]: dict(zip(('code', 'folder', 'hreflang', 'native', 'english', 'dir', 'og'), x)) for x in LANGS}
-SITE_ONLY = {'bg'}
 GAP = ['pl', 'cs', 'sk', 'ro', 'el', 'hu', 'hr', 'sr', 'uk']  # Siri does not speak these (apple.com feature availability, VIA-466)
-# Pages that open with the Siri band (their language has no Siri, or the global English page). Elsewhere Siri speaks the
-# reader's language, so a general, smaller band about the nine sits further down, without a screen.
-STORY = set(GAP) | {'en'}
 LATIN_HEADLINES = {'en', 'hr', 'cs', 'sk', 'nl', 'fr', 'de', 'hu', 'id', 'it', 'pl', 'pt', 'ro', 'sr', 'es', 'sv', 'tr', 'vi'}
-
-APPS = [
-    ('nav', ['Apple Maps', 'Google Maps', 'Waze']),
-    ('music', ['Apple Music', 'Spotify', 'YouTube Music', 'Amazon Music', 'Deezer', 'Apple Podcasts']),
-    ('msg', ['WhatsApp', 'SMS', 'Telegram', 'Slack']),
-    ('home', ['HomeKit', 'Calendar', 'Reminders']),
-]
-APP_ICON = {'Apple Maps': 'apple_maps', 'Google Maps': 'google_maps', 'Waze': 'waze', 'Apple Music': 'apple_music',
-            'Spotify': 'spotify', 'YouTube Music': 'youtube_music', 'Amazon Music': 'amazon_music', 'Deezer': 'deezer',
-            'Apple Podcasts': 'apple_podcasts',
-            'WhatsApp': 'whatsapp', 'Telegram': 'telegram', 'Slack': 'slack', 'HomeKit': 'home', 'Calendar': 'calendar',
-            'Reminders': 'reminders'}
-GROUP_ICONS = ['road', 'music', 'people', 'plans', 'more', 'carplay']
-CONVO = [('route', 'road'), ('places', 'pin'), ('music', 'music'), ('messages', 'people')]
 
 SYMBOLS = '''<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
 <symbol id="i-road" viewBox="0 0 24 24"><path d="M12 3.5 18.5 19.5 12 16 5.5 19.5Z"/></symbol>
@@ -97,8 +79,10 @@ SYMBOLS = '''<svg width="0" height="0" style="position:absolute" aria-hidden="tr
 <symbol id="i-phone" viewBox="0 0 24 24"><rect x="6.5" y="2.5" width="11" height="19" rx="2.5"/><path d="M10.5 18.5h3"/></symbol>
 <symbol id="i-voice" viewBox="0 0 24 24"><path d="M4 10v4M8 7v10M12 4v16M16 7v10M20 10v4"/></symbol>
 </defs></svg>'''
-MARK = ('<svg class="mark" viewBox="6 3 92 92" aria-hidden="true"><g><path d="M34 27 L62 85 L90 27" opacity=".2"/>'
-        '<path d="M24 19 L52 77 L80 19" opacity=".45"/><path d="M14 11 L42 69 L70 11"/></g></svg>')
+MARK = ('<svg class="mark" viewBox="-4 -4 92 92" aria-hidden="true"><g><path d="M14 34 L42 76 L70 34" opacity=".45"/>'
+        '<path d="M14 8 L42 50 L70 8"/></g></svg>')
+MARK3 = ('<svg class="mark3" viewBox="-17 -7 118 118" aria-hidden="true"><g><path d="M14 41 L42 99 L70 41" opacity=".28"/>'
+         '<path d="M14 23 L42 81 L70 23" opacity=".55"/><path d="M14 5 L42 63 L70 5"/></g></svg>')
 BRAND = re.compile(r'((?:[֐-׿؀-ۿ]+-)?(?:Viavo Plus|Viavo|Siri|CarPlay|App Store|ChatGPT|Gemini|iPhone|AI))')
 
 e = html.escape
@@ -146,6 +130,9 @@ def css(r):
 
 
 JS_VERSION = None
+THEME = ('<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0B0C10">\n'
+         '<meta name="theme-color" media="(prefers-color-scheme: light)" content="#F4F3EF">')
+THEME_DARK = '<meta name="theme-color" content="#0B0C10">'
 ANSWER_LINKS = {}  # lang -> [(slug, label)], filled in main() from _build/seo/pages
 # Answer pages (VIA-473), live since the owner's yes on 2026-11-03; VIAVO_ANSWERS=0 builds without them.
 ANSWERS_LIVE = os.environ.get('VIAVO_ANSWERS', '1') == '1'
@@ -176,7 +163,7 @@ def auto_lang_script(available):
     return f'<script>{js}</script>\n'
 
 
-def head(lang, title, desc, canonical, r, alternates='', og_image=None, og_title=None, early=''):
+def head(lang, title, desc, canonical, r, alternates='', og_image=None, og_title=None, early='', dark=False):
     li = L[lang]
     preload = ''
     if lang in LATIN_HEADLINES:
@@ -184,7 +171,7 @@ def head(lang, title, desc, canonical, r, alternates='', og_image=None, og_title
                    f'<link rel="preload" href="{r}assets/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>')
     og = og_image or f'{BASE_URL}/assets/og/{lang}.jpg'
     return f'''<!doctype html>
-<html lang="{li["hreflang"]}" dir="{li["dir"]}">
+<html{' class="home"' if dark else ''} lang="{li["hreflang"]}" dir="{li["dir"]}">
 <head>
 <meta charset="utf-8">
 {early}<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
@@ -202,8 +189,7 @@ def head(lang, title, desc, canonical, r, alternates='', og_image=None, og_title
 <meta property="og:locale" content="{li["og"]}">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="apple-itunes-app" content="app-id={APP_ID}">
-<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0B0C10">
-<meta name="theme-color" media="(prefers-color-scheme: light)" content="#F4F3EF">
+{THEME_DARK if dark else THEME}
 <link rel="icon" href="{r}assets/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="{r}assets/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="{r}assets/apple-touch-icon.png">
@@ -272,42 +258,66 @@ def footer(T, lang, r, available, campaign=None):
 def mbar(T, lang, r):
     b = badge(lang, r, f'site-{lang}-bar').replace('{alt}', e(T['badgeAlt']))
     return (f'<div class="mbar" aria-hidden="false"><img class="ai" src="{r}assets/icon-120.png" alt="" width="40" height="40" loading="lazy">'
-            f'<span class="t">Viavo<br><small style="font-weight:500;color:var(--cap)">{brandsafe(T["eyebrow"])}</small></span>{b}</div>')
+            f'<span class="t">Viavo<small>{brandsafe(T["tryFree"])}</small></span>{b}</div>')
 
 
-def phone_lang(lang):
-    return lang if exists(f'assets/img/phone-{lang}-route-660.webp') else 'en'
+CH_ICONS = {'text': ('whatsapp', 'sms', 'telegram', 'slack'), 'dial': (),
+            'reach': ('apple_maps', 'google_maps', 'waze', 'apple_music', 'spotify', 'youtube_music')}
+CH_SCENES = (('text', 'home-messages'), ('dial', 'home-call'), ('reach', 'home-route'))
 
 
-# The hero's "it's done" card: a real CarPlay frame in the speaking state, with the driver's phrase, Viavo's reply (the text
-# the real app said, from the copy) and what happened. Shown only where carplay-<lang>-speaking exists; HERO_TALK=0 hides it.
-HERO_TALK = os.environ.get('HERO_TALK', '1') == '1'  # owner's yes 2026-11-03
-
-
-def speaking_screen(lang):
-    for k in (f'carplay-{lang}-speaking', f'carplay-{lang}-night-speaking'):
-        if exists(f'assets/img/{k}-1080.webp'):
-            return k
-    return None
-
-
-def hero_screen(lang):
-    for k in (f'carplay-{lang}-idle', f'carplay-{lang}-night-speaking', f'carplay-{lang}-listening'):
-        if exists(f'assets/img/{k}-1080.webp'):
-            return k
-    return 'carplay-en-idle'
-
-
-# Czech and Slovak typesetting keeps one-letter words (v, k, s, z, a, i, o, u) with the next word.
-NBSP_LANGS = {'cs', 'sk'}
+NBSP = {'cs': r'[vkszaiouVKSZAIOU]', 'sk': r'[vkszaiouVKSZAIOU]', 'ru': r'[а-яёА-ЯЁ]{1,2}', 'uk': r'[а-яієїґА-ЯІЄЇҐ]{1,2}',
+        'bg': r'[а-яА-Я]{1,2}'}
 
 
 def typeset(lang, page):
-    if lang not in NBSP_LANGS:
+    if lang not in NBSP:
         return page
     headpart, body = page.split('</head>', 1)
-    fix = lambda m: re.sub(r'(?<=[\s(>])([vkszaiouVKSZAIOU]) ', '\\1\u00a0', m.group(0))
+    short = re.compile(r'(?<=[\s(>«„])(' + NBSP[lang] + r') ')
+    dash = lang in ('ru', 'uk', 'bg')
+
+    def fix(m):
+        t = short.sub('\\1\u00a0', m.group(0))
+        return t.replace(' —', '\u00a0—') if dash else t
     return headpart + '</head>' + re.sub(r'>[^<]+<', fix, body)
+
+
+def hero_picture(r, alt):
+    src = lambda base, ws, ext: ', '.join(f'{r}assets/img/{base}-{w}.{ext} {w}w' for w in ws)
+    wide, tall = ('home-cabin', (1440, 2400)), ('home-car', (780, 1170))
+    return ('<picture class="bg">'
+            f'<source media="(min-width:900px)" type="image/avif" srcset="{src(*wide, "avif")}" sizes="112vw">'
+            f'<source media="(min-width:900px)" type="image/webp" srcset="{src(*wide, "webp")}" sizes="112vw">'
+            f'<source type="image/avif" srcset="{src(*tall, "avif")}" sizes="100vw">'
+            f'<source type="image/webp" srcset="{src(*tall, "webp")}" sizes="100vw">'
+            f'<img src="{r}assets/img/home-car-780.webp" width="1170" height="1755" alt="{e(alt)}" fetchpriority="high" decoding="async"></picture>')
+
+
+def nowrap_counts(html):
+    return re.sub(r'(?<![\w-])(\d+[-\u2011][^\s<]+)', r'<span class="nw">\1</span>', html)
+
+
+def subtitles(T, lines):
+    return ''.join(f'<p class="say">{T["qo"]}{e(x)}{T["qc"]}</p>' if i % 2 == 0 else f'<p class="reply">{brandsafe(x)}</p>'
+                   for i, x in enumerate(lines))
+
+
+def app_icons(names, r):
+    imgs = ''.join(f'<img src="{r}assets/img/app-sms.svg" alt="" width="36" height="36" loading="lazy">' if n == 'sms' else
+                   f'<img src="{r}assets/img/app-{n}-112.webp" alt="" width="36" height="36" loading="lazy">' for n in names)
+    return f'<div class="apps" aria-hidden="true">{imgs}</div>' if names else ''
+
+
+def cta(lang, T, r, campaign):
+    return (f'<div class="cta-row">{badge(lang, r, campaign).replace("{alt}", e(T["badgeAlt"]))}'
+            f'<p class="try">{brandsafe(T["tryFree"])}</p>{qr(lang, T, r)}</div>')
+
+
+def lang_link(c, lang, r):
+    cur = ' class="on" aria-current="true"' if c == lang else ''
+    href = r + (L[c]['folder'] + '/' if L[c]['folder'] else '')
+    return f'<a href="{href}" lang="{L[c]["hreflang"]}" hreflang="{L[c]["hreflang"]}"{cur}>{L[c]["native"]}</a>'
 
 
 def home(lang, T, available):
@@ -317,130 +327,75 @@ def home(lang, T, available):
     alts += f'<link rel="alternate" hreflang="x-default" href="{page_url("en")}">\n'
     m = T['meta']
     early = auto_lang_script(available) if lang == 'en' else ''
-    out = [head(lang, m['title'], m['description'], page_url(lang), r, alts, og_title=m['ogTitle'], early=early), '<body>', SYMBOLS,
-           header(T, lang, r, available)]
-    alt_badge = e(T['badgeAlt'])
-    q = T['qo'], T['qc']
-
-    # hero
-    talk = speaking_screen(lang) if HERO_TALK else None
-    talk_card = ''
-    if talk:
-        talk_card = (f'<div class="talk" style="--q:\'{q[0]}\' \'{q[1]}\'"><p class="drv"><q>{e(T["examples"][0])}</q></p>'
-                     f'<p class="via"><span class="who">Viavo</span>{brandsafe(T["replies"][0])}</p>'
-                     f'<p class="done"><svg aria-hidden="true"><use href="#i-road"/></svg><span>{brandsafe(T["done"][0])}</span></p></div>')
-    out.append(f'''<main id="main">
-<section class="hero" id="top"><div class="wrap">
-<h1 class="h1"><span>{brandsafe(T["h1a"])}</span> <span class="b">{brandsafe(T["h1b"])}</span></h1>
-<p class="lead">{brandsafe(T["sub"])}</p>
-<div class="cta-row">{badge(lang, r, f"site-{lang}-hero").replace("{alt}", alt_badge)}{qr(lang, T, r)}</div>
-<p class="hero-demo"><a class="ul" href="#say">{e(T["demoLabel"])}</a></p>
-<div class="hero-shot{"" if lang in STORY else " solo"}{" talking" if talk else ""}"><div class="glow"></div><div class="car"><div class="scr">{picture(talk or hero_screen(lang), (1080, 1920), "(max-width:760px) 230vw, 1060px", T["heroAlt"], r, 1920, 1080, eager=True)}</div></div>{talk_card}</div>
-</div></section>
-''')
-
-    # Siri band: start with the page's own language when Siri lacks it
-    order = ([lang] + [g for g in GAP if g != lang]) if lang in GAP else GAP
-    words = [T['bandWords'][g] for g in order]
-    shots = ''.join(picture(f'carplay-{g}-listening', (1080, 1920), '(max-width:760px) 230vw, 760px',
-                            f'Viavo, CarPlay, {L[g]["english"]}', r, 1920, 1080, hidden=i > 0) for i, g in enumerate(order))
-    names = T.get('langNames') or {}
-    rows = ''.join(f'<div class="{"on" if i == 0 else ""}"><b lang="{L[g]["hreflang"]}">{L[g]["native"]}</b><span>{e(names.get(g, L[g]["english"]))}</span></div>'
-                   for i, g in enumerate(order))
-    general = ''
+    S = safety_copy(lang)
+    H = S['home']
     folder_ = L[lang]['folder'] + '/' if L[lang]['folder'] else ''
-    band_more = ''.join(f'<p class="more"><a class="ul" href="{r}{folder_}{slug}/">{e(label)} →</a></p>'
-                        for slug, label in ANSWER_LINKS.get(lang, []) if slug == 'siri')
-    if lang in STORY:
-        out.append(f'''<section class="band" id="story" data-words='{e(json.dumps(words, ensure_ascii=False))}'><div class="wrap grid">
-<div class="car"><div class="scr">{shots}</div></div>
-<div class="txt"><h2 class="h2">{brandsafe(T["bandPre"])}<span class="w">{e(words[0])}</span>{e(T["bandPost"])} <span class="t">{brandsafe(T["bandTail"])}</span></h2>
-<p class="lead">{brandsafe(T["bandSub"])}</p>{band_more}
-<div class="gap">{rows}</div></div>
+    out = [head(lang, m['title'], m['description'], page_url(lang), r, alts, og_title=m['ogTitle'], early=early, dark=True),
+           '<body>', SYMBOLS, header(T, lang, r, available)]
+
+    out.append(f'''<main id="main">
+<section class="hero hm" id="top">{hero_picture(r, T["heroAlt"])}<div class="wrap in">
+<h1 class="h1"><span>{brandsafe(T["h1a"])}</span> <span class="b">{brandsafe(T["h1b"])}</span></h1>
+<p class="slogan">{brandsafe(H["title"])}</p>
+<p class="lead">{brandsafe(H["tiles"][0]["fix"])}</p>
+{cta(lang, T, r, f"site-{lang}-hero")}
 </div></section>
 ''')
-    elif lang not in SITE_ONLY:
-        plain = rows.replace('<div class="on">', '<div>')
-        general = (f'<section class="sec band-g" id="story"><div class="wrap"><h2 class="h2">{brandsafe(T["bandSub"])}</h2>'
-                   f'<div class="gap">{plain}</div></div></section>\n')
 
-    # it does it
-    pl = phone_lang(lang)
-    exs = ''.join(f'''<button class="ex" type="button" aria-pressed="{"true" if i == 0 else "false"}"><q>{e(T["examples"][i])}</q>
-<span class="rep"><span class="who">Viavo</span><span class="said">{brandsafe(T["replies"][i])}</span>
-<span class="done"><svg aria-hidden="true"><use href="#i-{icon}"/></svg><span>{brandsafe(T["done"][i])}</span></span></span></button>''' for i, (scr, icon) in enumerate(CONVO))
-    phones = ''.join(picture(f'phone-{pl}-{scr}', (660,), '300px', T['examples'][i], r, 1320, 2868, hidden=i > 0) for i, (scr, _) in enumerate(CONVO))
-    out.append(f'''<section class="sec say" id="say" style="--q:'{q[0]}' '{q[1]}'"><div class="wrap grid">
-<div class="txt"><h2 class="h2">{brandsafe(T["say"])}</h2><p class="lead">{brandsafe(T["sayLead"])}</p><div class="convo">{exs}</div>
-<div class="demo-download">{badge(lang, r, f"site-{lang}-demo").replace("{alt}", alt_badge)}{qr(lang, T, r)}</div></div>
-<div class="ph"><div class="phone"><div class="scr">{phones}<div class="island"></div></div></div></div>
+    route = [T['examples'][0], T['replies'][0]]
+    lines = {'text': T['scenes']['text'], 'dial': T['scenes']['dial'], 'reach': route}
+    chapters = ''
+    for i, (k, img) in enumerate(CH_SCENES):
+        chapters += (f'<article class="ch{" r" if i % 2 else ""}"><div class="wrap">'
+                     f'<div class="txt"><p class="num" aria-hidden="true">{e(S["x"][k])}</p><h2 class="h2">{nowrap_counts(brandsafe(T["chapters"][k]))}</h2>'
+                     f'<p class="lead">{brandsafe(S["page"]["riskFix"][k])}</p>{app_icons(CH_ICONS[k], r)}</div>'
+                     f'<figure class="scene">{picture(img, (780, 1100), "(min-width:900px) 552px, 100vw", "", r, 1100, 1375)}'
+                     f'<figcaption class="subs">{subtitles(T, lines[k])}</figcaption></figure></div></article>\n')
+    _, dingus = source('dingus')
+    study = re.sub(r'\s*[:：]\s*$', '', H['chart']['sub'])
+    out.append(f'''<section class="chs" id="features">
+{chapters}</section>
+<section class="study" id="safety"><div class="wrap"><p>{brandsafe(study)}. <a href="{e(dingus["url"])}" rel="noopener">{e(dingus["short"])}</a></p>
+<a class="ul" href="{safety_href(lang, r)}">{brandsafe(H["more"])} →</a></div></section>
+''')
+
+    order = [lang] + [g for g in GAP if g != lang] + [c for c, *_ in LANGS if c != lang and c not in GAP]
+    order = [c for c in order if c in available]
+    first, rest = order[:8], order[8:]
+    chips = ''.join(lang_link(c, lang, r) for c in first)
+    if rest:
+        chips += f'<details><summary>+{len(rest)}</summary><div class="rest">{"".join(lang_link(c, lang, r) for c in rest)}</div></details>'
+    n_ = re.match(r'^(\d+)\s*(.*)$', T['langsTitle'])
+    title = (f'<span class="num">{n_.group(1)}</span> <span class="t">{brandsafe(n_.group(2))}</span>' if n_
+             else f'<span class="t">{brandsafe(T["langsTitle"])}</span>')
+    siri = ''
+    if lang in GAP and T.get('bandPre'):
+        link = ''.join(f' <a class="ul" href="{r}{folder_}{slug}/">{e(label)} →</a>' for slug, label in ANSWER_LINKS.get(lang, []) if slug == 'siri')
+        siri = f'<p class="siri">{brandsafe(T["bandPre"])}{e(T["bandWords"][lang])}{e(T["bandPost"])} {brandsafe(T["bandTail"])}{link}</p>'
+    out.append(f'''<section class="lng" id="languages"><div class="wrap">
+<h2 class="h2">{title}</h2>
+<div class="body"><p class="lead">{brandsafe(T["langsLead"])}</p>{siri}<nav class="lchips" aria-label="{e(T["nLangMenu"])}">{chips}</nav></div>
+</div></section>
+<section class="final" id="download"><div class="wrap"><div class="glow">{MARK3}</div>
+<h2 class="h2">{brandsafe(T["final"])}</h2>
+{cta(lang, T, r, f"site-{lang}-cta")}
 </div></section>
 ''')
-    out.append(safety_block(lang, r))
 
-    # features
-    cards = ''
-    for i, (title, points, eg) in enumerate(T['groups']):
-        egt = eg if GROUP_ICONS[i] == 'carplay' else q[0] + eg + q[1]
+    q = T['qo'], T['qc']
+    groups = ''
+    for i, (gtitle, points, eg) in enumerate(T['groups']):
+        egt = eg if i == len(T['groups']) - 1 else q[0] + eg + q[1]
         lis = ''.join(f'<li>{brandsafe(p)}</li>' for p in points)
-        more = (f'<p class="more"><a class="ul" href="#whatsapp">{brandsafe(T["whatsapp"]["title"])} →</a></p>'
-                if GROUP_ICONS[i] == 'people' else '')
-        cards += (f'<div class="card"><div class="ico"><svg aria-hidden="true"><use href="#i-{GROUP_ICONS[i]}"/></svg></div>'
-                  f'<div class="in"><h3>{brandsafe(title)}</h3><ul>{lis}</ul>{more}<p class="eg">{brandsafe(egt)}</p></div></div>')
-    out.append(f'<section class="sec" id="features"><div class="wrap grid cards"><h2 class="h2">{brandsafe(T["can"])}</h2>{cards}</div></section>\n')
-    out.append(general)
+        groups += (f'<details><summary><span>{brandsafe(gtitle)}</span><span class="pm" aria-hidden="true"></span></summary>'
+                   f'<div class="a"><ul>{lis}</ul><p class="eg">{brandsafe(egt)}</p></div></details>')
+    out.append(f'<section class="sec faq can" id="can"><div class="wrap grid"><div class="hd"><h2 class="h2">{brandsafe(T["can"])}</h2><p class="lead">{brandsafe(T["sayLead"])}</p></div><div class="qa">{groups}</div></div></section>\n')
 
-    # works with
-    chips = ''.join(f'<button type="button" data-cat="{c}" aria-pressed="{"true" if c == "all" else "false"}">{e(T["cats"][c])}</button>'
-                    for c in ['all'] + [a for a, _ in APPS])
-    tiles = ''
-    for cat, names_ in APPS:
-        for n in names_:
-            src = f'{r}assets/img/app-{APP_ICON[n]}-112.webp' if n in APP_ICON else f'{r}assets/img/app-sms.svg'
-            tiles += f'<li data-cat="{cat}"><img src="{src}" alt="" width="56" height="56" loading="lazy">{e(T["appNames"].get(n, n))}</li>'
-    out.append(f'''<section class="sec works" id="works"><div class="wrap grid">
-<div class="txt"><h2 class="h2">{brandsafe(T["works"])}</h2><p class="lead">{brandsafe(T["worksSub"])}</p><p class="more"><a class="ul" href="#whatsapp">{brandsafe(T["whatsapp"]["title"])} →</a></p></div>
-<div class="apps"><div class="chips">{chips}</div><ul class="tiles">{tiles}</ul></div>
-</div></section>
-''')
-
-    # WhatsApp availability and setup, localized alongside the feature and FAQ copy.
-    wa = T['whatsapp']
-    guides = ''.join(f'<p><a href="{r}{folder_}{slug}/">{e(label)}</a></p>'
-                     for slug, label in ANSWER_LINKS.get(lang, []) if slug == 'whatsapp-carplay')
-    out.append(f'''<section class="sec works" id="whatsapp"><div class="wrap grid">
-<div class="txt"><h2 class="h2">{brandsafe(wa["title"])}</h2><p class="lead">{brandsafe(wa["availability"])}</p></div>
-<div class="prose"><p>{brandsafe(wa["receive"])}</p><p>{brandsafe(wa["send"])}</p><p>{brandsafe(wa["setup"])}</p>{guides}
-<p><a href="{r}messengers/{"ru/" if lang in ('ru', 'uk') else ""}">{e(T["lMessages"])}</a></p></div>
-</div></section>
-''')
-
-    # languages
-    cells = ''
-    for c, *_ in LANGS:
-        if c in SITE_ONLY:
-            continue
-        dot = '<span class="dot" aria-hidden="true"></span>' if c in GAP and lang not in SITE_ONLY else ''
-        tag = 'a' if c in available else 'div'
-        href = f' href="{r}{L[c]["folder"] + "/" if L[c]["folder"] else ""}"' if c in available else ''
-        cells += f'<li><{tag}{href} lang="{L[c]["hreflang"]}"><b>{L[c]["native"]}</b><span lang="{L[lang]["hreflang"]}">{e(names.get(c, L[c]["english"]))}</span>{dot}</{tag}></li>'
-    out.append(f'''<section class="sec langs" id="languages"><div class="wrap grid">
-<div class="txt"><h2 class="h2">{brandsafe(T["langsTitle"])}</h2><p class="legend">{'<span class="dot"></span>' if lang not in SITE_ONLY else ''}<span>{brandsafe(T["legend"])}</span></p></div>
-<ul class="lgrid">{cells}</ul>
-</div></section>
-''')
-
-    # steps
-    steps = ''.join(f'<div class="step"><span class="n">0{i + 1}</span><h3>{brandsafe(t)}</h3><p>{brandsafe(x)}</p></div>'
-                    for i, (t, x) in enumerate(T['stepItems']))
-    out.append(f'<section class="sec" id="start"><div class="wrap grid steps"><h2 class="h2">{brandsafe(T["steps"])}</h2>{steps}</div></section>\n')
-
-    # faq
     ru = lang in ('ru', 'uk')
     qas = ''
     for i, item in enumerate(T['faqItems']):
         qq, aa = item[0], item[1]
-        links = ''
+        links, anchor = '', ''
         if i == 0:
             links = ''.join(f'<div class="links"><a class="ul" href="{r}{folder_}{slug}/">{e(label)} →</a></div>'
                             for slug, label in ANSWER_LINKS.get(lang, []) if slug != 'siri')
@@ -448,18 +403,11 @@ def home(lang, T, available):
             links = (f'<div class="links"><a class="ul" href="{r}privacy/{"ru/" if ru else ""}">{e(T["lPrivacy"])}</a>'
                      f'<a class="ul" href="{r}messengers/{"ru/" if ru else ""}">{e(T["lMessages"])}</a></div>')
         if qq == T['whatsapp']['title']:
-            links = f'<div class="links"><a class="ul" href="#whatsapp">{brandsafe(qq)} →</a></div>'
-        qas += f'<details{" open" if i == 0 else ""}><summary><span>{brandsafe(qq)}</span><span class="pm" aria-hidden="true"></span></summary><div class="a"><p>{brandsafe(aa)}</p>{links}</div></details>'
-    out.append(f'<section class="sec faq" id="faq"><div class="wrap grid"><h2 class="h2">{brandsafe(T["faq"])}</h2><div class="qa">{qas}</div></div></section>\n')
-
-    # download
-    out.append(f'''<section class="dl" id="download"><div class="wrap">
-<img class="appicon" src="{r}assets/icon-208.png" alt="" width="104" height="104" loading="lazy">
-<h2 class="h2">{brandsafe(T["cta"])}</h2><p class="lead">{brandsafe(T["ctaSub"])}</p>
-<div class="cta-row">{badge(lang, r, f"site-{lang}-cta").replace("{alt}", alt_badge)}{qr(lang, T, r)}</div>
-</div></section>
-</main>
-''')
+            anchor = ' id="whatsapp"'
+            links = ''.join(f'<div class="links"><a class="ul" href="{r}{folder_}{slug}/">{e(label)} →</a></div>'
+                            for slug, label in ANSWER_LINKS.get(lang, []) if slug == 'whatsapp-carplay')
+        qas += f'<details{anchor}><summary><span>{brandsafe(qq)}</span><span class="pm" aria-hidden="true"></span></summary><div class="a"><p>{brandsafe(aa)}</p>{links}</div></details>'
+    out.append(f'<section class="sec faq" id="faq"><div class="wrap grid"><h2 class="h2">{brandsafe(T["faq"])}</h2><div class="qa">{qas}</div></div></section>\n</main>\n')
     out.append(footer(T, lang, r, available))
     out.append(mbar(T, lang, r))
     out.append('</body>\n</html>\n')
@@ -514,27 +462,6 @@ def dots(total, marked, cls):
 def road(S):
     segs = ''.join(f'<span class="sg"><i>{e(S["sec"].format(n=k))}</i><b></b><i>{e(S["m"].format(n=25 * k))}</i></span>' for k in range(1, 6))
     return f'<div class="road" aria-hidden="true">{segs}</div>'
-
-
-def safety_block(lang, r):
-    S = safety_copy(lang)
-    H = S['home']
-    C = H['chart']
-    links = ' · '.join(f'<a href="{e(src["url"])}" rel="noopener">{e(src["short"])}</a>' for src in (source(k)[1] for k in ('dingus', 'dingus19', 'erso')))
-    cards = (f'<div class="sf wide"><figure><h3>{brandsafe(C["title"])}</h3><figcaption class="l">{brandsafe(C["sub"])}</figcaption>{risk_bars(S, RISK_ORDER)}'
-             f'<p class="note">{uncited(C["handsfree"])}</p><p class="src">{e(S["page"]["sourcesTitle"])}: {links}</p></figure>'
-             f'<p class="fix"><span class="who">{e(S["with"])}</span>{brandsafe(C["fix"])}</p></div>')
-    for tile in H['tiles']:
-        _, src = source(tile['src'])
-        cards += (f'<div class="sf"><figure><p class="n">{e(tile["n"])}</p><figcaption class="l">{uncited(tile["label"])}</figcaption>{dots(100, 7, "d100")}'
-                  f'<p class="src">{e(S["source"])}: <a href="{e(src["url"])}" rel="noopener">{e(src["short"])}</a></p></figure>'
-                  f'<p class="fix"><span class="who">{e(S["with"])}</span>{brandsafe(tile["fix"])}</p></div>')
-    return f'''<section class="safety" id="safety"><div class="wrap">
-<p class="eyebrow">{brandsafe(H["eyebrow"])}</p><h2 class="h2">{brandsafe(H["title"])}</h2><p class="lead">{brandsafe(H["lead"])}</p>
-<div class="sfacts">{cards}</div>
-<div class="s-how"><p>{brandsafe(H["how"])}</p><a class="ul" href="{safety_href(lang, r)}">{brandsafe(H["more"])} →</a></div>
-</div></section>
-'''
 
 
 def safety_page(lang, T, available):
@@ -769,7 +696,7 @@ def answer_page(lang, slug, meta, body, T, available, pages):
     out = [page_head, '<body>', SYMBOLS, header(T, lang, r, available, page_paths=page_paths, campaign=campaign)]
     home_href = r + (folder + '/' if folder else '')
     if slug == 'whatsapp-carplay':
-        out_html.append(f'<p><a href="{home_href}#say">{e(T["demoLabel"])}</a></p>')
+        out_html.append(f'<p><a href="{home_href}#features">{e(T["demoLabel"])}</a></p>')
     out.append(f'''<main id="main" class="answer">
 <div class="wrap ans-head"><p class="eyebrow"><a href="{home_href}">Viavo</a></p><h1>{inline(meta["h1"])}</h1></div>
 <div class="wrap"><article class="prose ans">{"".join(out_html)}</article></div>

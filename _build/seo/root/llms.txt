@@ -1,10 +1,10 @@
 # Viavo
 
-> Viavo: AI Car Voice Assistant — a tap-to-talk voice assistant for drivers on iPhone and Apple CarPlay. Press one button, say what you need in your own words, and Viavo does it and answers out loud: routes in your navigator with stops on the way, places along the route, music, calls (also inside WhatsApp), WhatsApp and SMS messages read aloud and answered by voice, Telegram and Slack, email, reminders, calendar and questions. It speaks 31 languages with a native voice, including Polish, Czech, Slovak, Romanian, Greek, Hungarian, Croatian, Serbian and Ukrainian, which Siri does not speak.
+> Viavo: AI Car Voice Assistant — a tap-to-talk voice assistant for drivers on iPhone and Apple CarPlay. Press one button, say what you need in your own words, and Viavo does it and answers out loud: routes in your navigator with stops on the way, places along the route, music, calls (also inside WhatsApp), WhatsApp and SMS messages read aloud and answered by voice, Telegram and Slack, email, reminders, calendar and questions. It speaks 32 languages with a native voice, including Polish, Czech, Slovak, Romanian, Greek, Hungarian, Croatian, Serbian and Ukrainian, which Siri does not speak.
 
 Key facts:
 - Platforms: iPhone (iOS 17 or later) and Apple CarPlay. App Store: https://apps.apple.com/app/id6761760437
-- Price: free to try: a new account starts with free credits or a free week of Viavo Plus, on the monthly or the yearly plan (one free week per person); then a monthly or yearly subscription.
+- Price: free to try; prices are in the App Store, in the local currency.
 - How it starts: one big button on the CarPlay screen, no wake word; the steering-wheel voice button stays with Siri.
 - Works with Apple Maps, Google Maps, Waze; Apple Music, Spotify, YouTube Music, Amazon Music, Deezer.
 - Made by a small team in Serbia.
@@ -14,7 +14,7 @@ Key facts:
 On iOS 27 or later, through the one Viavo automation in Apple Shortcuts: Viavo reads new WhatsApp and SMS messages aloud (notification previews received after connecting, not past chats or attachments) and sends a reply after the driver confirms the person and the text. WhatsApp replies go to people who wrote after connecting; an SMS can go to anyone in the contacts, and the phone fills in the number. "Call Anna on WhatsApp" starts a WhatsApp call to a saved contact, from the CarPlay screen too; Viber calls start from the unlocked phone only. Telegram voice messages are played in the sender's own voice. On earlier iOS versions a WhatsApp or SMS message opens ready on the phone. Setup and data handling: https://viavo.app/messengers/.
 
 ## Pages
-- [Viavo — home (English)](https://viavo.app/): what Viavo does, languages, how to start
+- [Viavo — home (English)](https://viavo.app/): what Viavo does, research on phone use at the wheel, languages, questions
 - [Safety: the phone stays down, you stay in touch](https://viavo.app/safety/): research on phone use at the wheel (crash risk when dialling, texting, reaching for or talking on a hand-held phone; US states with hand-held bans), with sources, and what Viavo does by voice instead. In every site language at /<lang>/safety/.
 - [WhatsApp voice replies in CarPlay](https://viavo.app/whatsapp-carplay/): iPhone setup, a parked test and troubleshooting. The guide links to all 32 website localizations.
 - [ChatGPT in CarPlay: what it can and can't do](https://viavo.app/chatgpt-carplay/): chatbots in CarPlay talk but don't start routes, music, calls or messages; what Viavo does instead
@@ -28,7 +28,7 @@ On iOS 27 or later, through the one Viavo automation in Apple Shortcuts: Viavo r
 ## Other languages
 - [Slovenščina](https://viavo.app/sl/)
 - [اردو](https://viavo.app/ur/)
-- [Български](https://viavo.app/bg/): Bulgarian website and [help](https://viavo.app/support/bg/). [Voice assistant for CarPlay: Bulgarian availability](https://viavo.app/bg/glasov-asistent-carplay/) distinguishes the website translation from app interface and voice support.
+- [Български](https://viavo.app/bg/), [help in Bulgarian](https://viavo.app/support/bg/). [Voice assistant in Bulgarian for CarPlay](https://viavo.app/bg/glasov-asistent-carplay/).
 - [Polski](https://viavo.app/pl/)
 - [Italiano](https://viavo.app/it/)
 - [Hrvatski](https://viavo.app/hr/)

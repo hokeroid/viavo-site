@@ -126,7 +126,7 @@
   "Calendar": "Lịch",
   "Reminders": "Lời nhắc"
  },
- "langsTitle": "31 ngôn ngữ, đều có giọng bản ngữ",
+ "langsTitle": "32 ngôn ngữ, đều có giọng bản ngữ",
  "legend": "Siri không nói được tiếng này",
  "langNames": {
   "sl": "tiếng Slovenia",
@@ -184,7 +184,7 @@
   ],
   [
    "Viavo nói được những ngôn ngữ nào?",
-   "31 ngôn ngữ: tiếng Slovenia, tiếng Urdu, tiếng Ả Rập, Anh, Ba Lan, Bồ Đào Nha, Croatia, Do Thái, Đức, Hà Lan, Hàn, Hindi, Hungary, Hy Lạp, Indonesia, Nga, Nhật, Pháp, Romania, Séc, Serbia, Slovakia, Tây Ban Nha, Thái, Thổ Nhĩ Kỳ, Thụy Điển, Trung (giản thể và phồn thể), Ukraina, Việt và Ý. Ngôn ngữ nào cũng có giao diện ứng dụng và giọng bản ngữ, giọng nữ hoặc giọng nam."
+   "32 ngôn ngữ: tiếng Slovenia, tiếng Urdu, tiếng Bulgaria, tiếng Ả Rập, Anh, Ba Lan, Bồ Đào Nha, Croatia, Do Thái, Đức, Hà Lan, Hàn, Hindi, Hungary, Hy Lạp, Indonesia, Nga, Nhật, Pháp, Romania, Séc, Serbia, Slovakia, Tây Ban Nha, Thái, Thổ Nhĩ Kỳ, Thụy Điển, Trung (giản thể và phồn thể), Ukraina, Việt và Ý. Ngôn ngữ nào cũng có giao diện ứng dụng và giọng bản ngữ, giọng nữ hoặc giọng nam."
   ],
   [
    "Viavo có thay thế Siri không?",
@@ -208,7 +208,7 @@
   ],
   [
    "Viavo giá bao nhiêu?",
-   "Trải nghiệm Viavo miễn phí: tài khoản mới được tặng credit miễn phí hoặc một tuần dùng thử Viavo Plus miễn phí, áp dụng cho cả gói tháng lẫn gói năm (mỗi người chỉ được dùng thử một lần). Giá hiển thị trên App Store, theo đơn vị tiền tệ của bạn."
+   "Bạn có thể dùng thử Viavo miễn phí. Giá có trong App Store, theo đơn vị tiền tệ của bạn."
   ],
   [
    "WhatsApp hoạt động với Viavo như thế nào?",
@@ -222,7 +222,7 @@
  "lPrivacy": "Chính sách quyền riêng tư",
  "lMessages": "Cách Viavo xử lý tin nhắn của bạn",
  "cta": "Một nút bấm. Tiếng của bạn. Thế là xong.",
- "ctaSub": "Trải nghiệm Viavo miễn phí: tài khoản mới được tặng credit miễn phí hoặc một tuần dùng thử Viavo Plus miễn phí.",
+ "ctaSub": "Dùng thử Viavo miễn phí.",
  "fPrivacy": "Quyền riêng tư",
  "fTerms": "Điều khoản",
  "fMessengers": "Ứng dụng nhắn tin",
@@ -240,5 +240,25 @@
   "receive": "Viavo đọc to tin nhắn WhatsApp và SMS mới đến sau khi bạn kết nối: người gửi và nội dung xem trước của thông báo, không phải lịch sử trò chuyện hay tệp đính kèm. SMS chứa mã OTP và tin nhắn từ đầu số ngắn sẽ được bỏ qua.",
   "send": "Tin trả lời chỉ được gửi sau khi bạn xác nhận người nhận và nội dung. Trên WhatsApp, Viavo trả lời những người đã nhắn cho bạn từ khi bạn kết nối; còn SMS thì gửi được cho bất kỳ ai trong danh bạ, điện thoại tự điền số. Câu “Gọi cho Lan qua WhatsApp” sẽ bắt đầu cuộc gọi WhatsApp tới bất kỳ ai đã lưu trong danh bạ, kể cả từ màn hình xe.",
   "setup": "Khi đã đỗ xe, mở Cài đặt Viavo và làm theo các bước: cài phím tắt “Viavo”, bật tự động hóa của nó rồi chạy kiểm tra. Cũng chính tự động hóa này lo WhatsApp, SMS, cuộc gọi qua WhatsApp và Viber, đồng thời tự mở Viavo khi CarPlay kết nối."
- }
+ },
+ "tryFree": "Dùng thử miễn phí",
+ "final": "Điện thoại để yên. Tay trên vô lăng.",
+ "chapters": {
+  "text": "Nhắn tin khi lái xe: nguy cơ tai nạn cao gấp 6 lần.",
+  "dial": "Bấm số khi lái xe: nguy cơ tai nạn cao gấp 12 lần.",
+  "reach": "Với tay lấy điện thoại: nguy cơ tai nạn cao gần gấp 5 lần."
+ },
+ "scenes": {
+  "text": [
+   "Mai nhắn gì vậy?",
+   "Mai: “Trước tám giờ về tới nhà không?” Trả lời nhé?",
+   "Có, trước tám giờ",
+   "Gửi cho Mai: “Có, trước tám giờ” nhé?"
+  ],
+  "dial": [
+   "Gọi cho Lan",
+   "Đang gọi cho Lan."
+  ]
+ },
+ "langsLead": "Cứ nói tự nhiên, như nói với một người."
 }
