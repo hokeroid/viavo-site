@@ -303,7 +303,7 @@ def road_picture(r):
     return ('<div class="bgd" aria-hidden="true"><picture>'
             f'<source type="image/avif" srcset="{src("avif")}" sizes="100vw">'
             f'<source type="image/webp" srcset="{src("webp")}" sizes="100vw">'
-            f'<img src="{r}assets/img/home-road-1600.webp" width="1600" height="1067" alt="" loading="lazy" decoding="async"></picture></div>')
+            f'<img src="{r}assets/img/home-road-1600.webp" width="1600" height="1066" alt="" loading="lazy" decoding="async"></picture></div>')
 
 
 def nowrap_counts(html):
