@@ -287,6 +287,25 @@ def hero_picture(r, alt):
             f'<img src="{r}assets/img/home-car-780.webp" width="1170" height="1755" alt="{e(alt)}" fetchpriority="high" decoding="async"></picture>')
 
 
+def scene_picture(base, r):
+    src = lambda name, ws, ext: ', '.join(f'{r}assets/img/{name}-{w}.{ext} {w}w' for w in ws)
+    wide, tall = (f'{base}-d', (1000, 1500, 2048)), (base, (780, 1100))
+    return ('<picture>'
+            f'<source media="(min-width:900px)" type="image/avif" srcset="{src(*wide, "avif")}" sizes="50vw">'
+            f'<source media="(min-width:900px)" type="image/webp" srcset="{src(*wide, "webp")}" sizes="50vw">'
+            f'<source type="image/avif" srcset="{src(*tall, "avif")}" sizes="100vw">'
+            f'<source type="image/webp" srcset="{src(*tall, "webp")}" sizes="100vw">'
+            f'<img src="{r}assets/img/{base}-1100.webp" width="1100" height="1375" alt="" loading="lazy" decoding="async"></picture>')
+
+
+def road_picture(r):
+    src = lambda ext: ', '.join(f'{r}assets/img/home-road-{w}.{ext} {w}w' for w in (1600, 2400))
+    return ('<div class="bgd" aria-hidden="true"><picture>'
+            f'<source type="image/avif" srcset="{src("avif")}" sizes="100vw">'
+            f'<source type="image/webp" srcset="{src("webp")}" sizes="100vw">'
+            f'<img src="{r}assets/img/home-road-1600.webp" width="1600" height="1067" alt="" loading="lazy" decoding="async"></picture></div>')
+
+
 def nowrap_counts(html):
     return re.sub(r'(?<![\w-])(\d+[-\u2011][^\s<]+)', r'<span class="nw">\1</span>', html)
 
@@ -342,7 +361,7 @@ def home(lang, T, available):
         chapters += (f'<article class="ch{" r" if i % 2 else ""}"{" id=\"say\"" if i == 0 else ""}><div class="wrap">'
                      f'<div class="txt"><p class="num" aria-hidden="true">{e(S["x"][k])}</p><h2 class="h2">{nowrap_counts(brandsafe(T["chapters"][k]))}</h2>'
                      f'<p class="lead">{brandsafe(S["page"]["riskFix"][k])}</p>{app_icons(CH_ICONS[k], r)}</div>'
-                     f'<figure class="scene">{picture(img, (780, 1100), "(min-width:900px) 552px, 100vw", "", r, 1100, 1375)}'
+                     f'<figure class="scene">{scene_picture(img, r)}'
                      f'<figcaption class="subs">{subtitles(T, lines[k])}</figcaption></figure></div></article>\n')
     _, dingus = source('dingus')
     study = re.sub(r'\s*[:：]\s*$', '', H['chart']['sub'])
@@ -372,7 +391,7 @@ def home(lang, T, available):
 <h2 class="h2">{title}</h2>
 <div class="body"><p class="lead">{brandsafe(T["langsLead"])}</p>{siri}<nav class="lchips" aria-label="{e(T["nLangMenu"])}">{chips}</nav></div>
 </div></section>
-<section class="final" id="download"><div class="wrap"><div class="glow">{MARK3}</div>
+<section class="final" id="download">{road_picture(r)}<div class="wrap"><div class="glow">{MARK3}</div>
 <h2 class="h2">{brandsafe(T["final"])}</h2>
 {cta(lang, T, r, f"site-{lang}-cta")}
 </div></section>

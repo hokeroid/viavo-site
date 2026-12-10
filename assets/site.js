@@ -88,10 +88,13 @@
     hit('lang_switch');
   }));
 
-  document.querySelectorAll('.lchips details').forEach(d => d.addEventListener('toggle', () => {
-    const first = d.open && d.querySelector('.rest a');
-    if (first) first.focus({ preventScroll: true });
-  }));
+  document.querySelectorAll('.lchips details').forEach(d => {
+    if (matchMedia('(min-width:900px)').matches) d.open = true;
+    d.querySelector('summary').addEventListener('click', () => setTimeout(() => {
+      const first = d.open && d.querySelector('.rest a');
+      if (first) first.focus({ preventScroll: true });
+    }));
+  });
 
   // Language menu closes on an outside click or Escape
   const menu = document.querySelector('.lang');
