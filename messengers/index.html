@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>How Viavo handles your messages</title>
-<meta name="description" content="Message and email connections. Updated 24 November 2026. This page explains the mechanics; the Privacy Policy is the binding document.">
+<meta name="description" content="Message and email connections. Updated 10 December 2026. This page explains the mechanics; the Privacy Policy is the binding document.">
 <link rel="canonical" href="https://viavo.app/messengers/">
 <link rel="alternate" hreflang="en" href="https://viavo.app/messengers/">
 <link rel="alternate" hreflang="ru" href="https://viavo.app/messengers/ru/">
@@ -12,7 +12,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Viavo">
 <meta property="og:title" content="How Viavo handles your messages">
-<meta property="og:description" content="Message and email connections. Updated 24 November 2026. This page explains the mechanics; the Privacy Policy is the binding document.">
+<meta property="og:description" content="Message and email connections. Updated 10 December 2026. This page explains the mechanics; the Privacy Policy is the binding document.">
 <meta property="og:url" content="https://viavo.app/messengers/">
 <meta property="og:image" content="https://viavo.app/assets/og/en.jpg">
 <meta property="og:image:width" content="1200">
@@ -50,7 +50,7 @@
 </div></div></header>
 <main id="main">
 <div class="wrap doc-nav"><nav class="tabs"><a href="../privacy/">Privacy Policy</a><a href="../terms/">Terms</a><a href="../messengers/" aria-current="page">How Viavo handles your messages</a><a href="../support/">Support</a></nav><a class="alt-lang" href="../messengers/ru/" hreflang="ru">Русский</a></div>
-<div class="wrap doc-head"><h1>How Viavo handles your messages</h1><p class="meta">Message and email connections. Updated 24 November 2026. This page explains the mechanics; the <a href="../privacy/">Privacy Policy</a> is the binding document.</p><details class="toc-m"><summary>Contents<span class="chev"></span></summary><ol><li><a href="#s1">1. Telegram and Slack: account access</a></li><li><a href="#s2">2. Telegram and Slack: reading and sending</a></li><li><a href="#s3">3. Telegram and Slack: storage</a></li><li><a href="#s4">4. Who processes text</a></li><li><a href="#s5">5. Telegram and Slack: controls</a></li><li><a href="#s6">6. Email: reading on request</a></li><li><a href="#s7">7. WhatsApp and SMS: notification reading, sending and calls</a></li></ol></details></div>
+<div class="wrap doc-head"><h1>How Viavo handles your messages</h1><p class="meta">Message and email connections. Updated 10 December 2026. This page explains the mechanics; the <a href="../privacy/">Privacy Policy</a> is the binding document.</p><details class="toc-m"><summary>Contents<span class="chev"></span></summary><ol><li><a href="#s1">1. Telegram and Slack: account access</a></li><li><a href="#s2">2. Telegram and Slack: reading and sending</a></li><li><a href="#s3">3. Telegram and Slack: storage</a></li><li><a href="#s4">4. Who processes text</a></li><li><a href="#s5">5. Telegram and Slack: controls</a></li><li><a href="#s6">6. Email: reading on request</a></li><li><a href="#s7">7. WhatsApp and SMS: notification reading, sending and calls</a></li></ol></details></div>
 <div class="wrap grid doc"><nav class="toc" aria-label="Contents"><b>Contents</b><ol><li><a href="#s1">1. Telegram and Slack: account access</a></li><li><a href="#s2">2. Telegram and Slack: reading and sending</a></li><li><a href="#s3">3. Telegram and Slack: storage</a></li><li><a href="#s4">4. Who processes text</a></li><li><a href="#s5">5. Telegram and Slack: controls</a></li><li><a href="#s6">6. Email: reading on request</a></li><li><a href="#s7">7. WhatsApp and SMS: notification reading, sending and calls</a></li></ol></nav><article class="prose"><p>Telegram and Slack are read when you ask; their fetched source messages are not retained on Viavo’s server after the request is processed. The assistant’s retelling enters conversation history. Email and notification automations work differently, as explained separately below.</p>
 <p><strong>WhatsApp and SMS availability.</strong> Notification reading and separately enabled background sending for WhatsApp and SMS/iMessage work on iOS 27 or later, set up through the one “Viavo” automation; the app checks device support before offering it. A WhatsApp message goes only to someone whose message Viavo has received; an SMS can also go to a person in your contacts. Every send waits until you confirm the person and the text. Viber messages are not supported; calls inside WhatsApp and Viber are described in section 7.</p>
 
@@ -67,7 +67,7 @@
 <h2 id="s2">2. Telegram and Slack: reading and sending</h2>
 <ol>
   <li>You say, for example, “what did Anna write?”. Your words become text (by ElevenLabs’ speech recognition, or on the phone if you chose on-device recognition).</li>
-  <li>The language model (Anthropic’s Claude) decides what is needed: find the chat named Anna, read its unread messages.</li>
+  <li>The language model (hosted by Fireworks AI or Anthropic) decides what is needed: find the chat named Anna, read its unread messages.</li>
   <li>Our server connects to Telegram or Slack as you, through their official interfaces, the way a Telegram app on a second device would, and fetches only that: the list of your chats to find the right one, and the messages of that one chat. “What’s new?” fetches the chats with unread messages and the last few messages in each; a search fetches the matches. Nothing is downloaded in bulk and nothing is kept.</li>
   <li>The text of those messages is given to the language model so it can tell you what they say. For a voice message, the audio is downloaded, turned into text by OpenAI’s speech recognition, and the audio is discarded. When you ask to hear a Telegram voice message (“play Anna’s voice message”), its audio is downloaded, converted on our server to the format your phone plays and played to you inside the reply in the sender’s own voice; it is not kept.</li>
   <li>The reply is spoken to you by ElevenLabs, with Microsoft Azure Speech or OpenAI as fallbacks. The connection to the messenger is closed as soon as the reply is composed.</li>
@@ -89,6 +89,7 @@
 <table>
 <tr><th>Who</th><th>What they receive</th></tr>
 <tr><td>Telegram, Slack</td><td>The same requests your own Telegram or Slack app would make, from your own account. Viavo uses the official Telegram API with its own application identifier, and a Slack user token with the permissions listed on the “Allow” page.</td></tr>
+<tr><td>Fireworks AI (DeepSeek)</td><td>Your request and message, email or saved notification text selected for the answer, with the applicable conversation context. Fireworks AI processes it to produce the reply and does not use it to train models.</td></tr>
 <tr><td>Anthropic (Claude)</td><td>Your request and message, email or saved notification text selected for the answer, with the applicable conversation context. Anthropic processes it to produce the reply and does not use it to train models.</td></tr>
 <tr><td>OpenAI</td><td>Voice-message audio for transcription; answer text when providing backup speech. For automatic message reading: sender and group names and notification preview text.</td></tr>
 <tr><td>ElevenLabs</td><td>Your recorded request for speech recognition; answer text when providing speech. For automatic message reading: sender and group names and notification preview text.</td></tr>
