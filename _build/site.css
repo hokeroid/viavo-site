@@ -446,6 +446,7 @@ html:lang(ur) .ans-head h1,html:lang(ur) .h2{line-height:1.5}
 .siri{margin-top:12px;font-size:16px;line-height:1.55;color:var(--text)}
 .siri .ul{margin-inline-start:4px;font-size:15px}
 .siri.g{font-size:14px;line-height:1.55;color:var(--cap)}
+.siri .nine{display:block;margin-bottom:2px;color:var(--sec)}
 .lchips{margin-top:24px;display:flex;flex-wrap:wrap;gap:8px}
 .lchips a,.lchips summary{height:36px;padding:0 14px;border-radius:18px;background:var(--surface);display:inline-flex;align-items:center;font-weight:600;font-size:14px;line-height:1;color:var(--sec);white-space:nowrap;cursor:pointer}
 .lchips a:hover,.lchips summary:hover{color:var(--text)}

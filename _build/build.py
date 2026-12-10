@@ -367,7 +367,7 @@ def home(lang, T, available):
         siri = f'<p class="siri" id="story">{brandsafe(T["bandPre"])}{e(T["bandWords"][lang])}{e(T["bandPost"])} {brandsafe(T["bandTail"])}{link}</p>'
     elif T.get('bandSub'):
         nine = ', '.join(f'<span lang="{L[g]["hreflang"]}">{L[g]["native"]}</span>' for g in GAP)
-        siri = f'<p class="siri g" id="story">{nine}: {brandsafe(T["bandSub"])}</p>'
+        siri = f'<p class="siri g" id="story"><span class="nine">{nine}</span> {brandsafe(T["bandSub"])}</p>'
     out.append(f'''<section class="lng" id="languages"><div class="wrap">
 <h2 class="h2">{title}</h2>
 <div class="body"><p class="lead">{brandsafe(T["langsLead"])}</p>{siri}<nav class="lchips" aria-label="{e(T["nLangMenu"])}">{chips}</nav></div>
