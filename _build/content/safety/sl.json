@@ -25,8 +25,7 @@
   "chart": {
    "title": "S telefonom v roki je verjetnost nesreče do 12-krat večja.",
    "sub": "Kolikokrat večja je verjetnost nesreče kot pri pozorni vožnji:",
-   "fix": "Kličete po imenu, z glasom, zato številke ne izbirate ročno. Sporočila slišite na glas, odgovor pa narekujete (iOS 27).",
-   "handsfree": "Ponovna analiza istih podatkov, objavljena leta 2019, je ločila držanje telefona od pogovora: sam pogovor, bodisi s telefonom v roki bodisi prostoročno, ni bil povezan z večjim tveganjem za nesrečo, držanje telefona v roki pa je bilo povezano s približno dvakrat večjim tveganjem."
+   "fix": "Kličete po imenu, z glasom, zato številke ne izbirate ročno. Sporočila slišite na glas, odgovor pa narekujete (iOS 27)."
   },
   "tiles": [
    {
@@ -36,7 +35,6 @@
     "fix": "Telefon ostane odložen: sporočila, klici in poti z glasom, z enim gumbom na zaslonu avtomobila."
    }
   ],
-  "how": "Viavo je en velik gumb na zaslonu avtomobila. Sporočila vam prebere na glas, z glasom pa pošljete odgovor, pokličete ali nastavite pot, zato telefon ostane odložen, pogled pa na cesti.",
   "more": "Kaj pravijo raziskave"
  },
  "page": {

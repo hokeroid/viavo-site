@@ -34,7 +34,6 @@
  },
  "bandSub": "Siri neovláda ani jeden z týchto deviatich jazykov. Viavo ich ovláda všetky.",
  "say": "Neodpovie len slovami. Zariadi to.",
- "sayLead": "Jedno tlačidlo a Viavo sa postará o trasu, miesta po ceste, hudbu, hovory, správy aj o vaše otázky. Odpovedá nahlas, takže oči máte stále na ceste.",
  "examples": [
   "Odvez ma domov cez benzínku",
   "Dobrá reštaurácia po ceste",
@@ -46,12 +45,6 @@
   "Po ceste, asi o hodinu: Koliba Starý mlyn, 4,7 hviezdičky podľa 1 200 recenzií, otvorená do 23:00. Hostia chvália pstruha na grile. Mám ju pridať ako zastávku?",
   "Tu je niečo na cestu: svižný mix do auta, 40 skladieb. Príjemnú jazdu!",
   "Tri nové chaty. Zuzana sa pýta, či budete doma do ôsmej. Tím presunul zajtrajší hovor na desiatu. Brat vám poslal fotky z Tatier. Chcete odpovedať Zuzane?"
- ],
- "done": [
-  "Trasa sa otvorí vo vašej navigácii",
-  "Hodnotenie, otváracie hodiny a recenzie nahlas",
-  "Hrá v Spotify alebo v Apple Music",
-  "Zhrnutie nahlas, odpoveď nadiktujete"
  ],
  "can": "Čo Viavo dokáže",
  "groups": [
@@ -114,70 +107,7 @@
    "Až šesť vlastných rýchlych príkazov"
   ]
  ],
- "works": "Funguje s vašimi aplikáciami",
- "worksSub": "A ďalšie aplikácie otvorí podľa názvu.",
- "cats": {
-  "all": "Všetky",
-  "nav": "Navigácia",
-  "music": "Hudba",
-  "radio": "Rádio",
-  "msg": "Správy",
-  "home": "Domácnosť a plány"
- },
- "appNames": {
-  "Calendar": "Kalendár",
-  "Reminders": "Pripomienky"
- },
  "langsTitle": "32 jazykov, každý s hlasom rodeného hovoriaceho",
- "legend": "Siri tento jazyk neovláda",
- "langNames": {
-  "sl": "slovinčina",
-  "ur": "urdčina",
-  "ar": "Arabčina",
-  "zh-hans": "Čínština (zjednodušená)",
-  "zh-hant": "Čínština (tradičná)",
-  "hr": "Chorvátčina",
-  "cs": "Čeština",
-  "nl": "Holandčina",
-  "en": "Angličtina",
-  "fr": "Francúzština",
-  "de": "Nemčina",
-  "el": "Gréčtina",
-  "he": "Hebrejčina",
-  "hi": "Hindčina",
-  "hu": "Maďarčina",
-  "id": "Indonézština",
-  "it": "Taliančina",
-  "ja": "Japončina",
-  "ko": "Kórejčina",
-  "pl": "Poľština",
-  "pt": "Portugalčina",
-  "ro": "Rumunčina",
-  "ru": "Ruština",
-  "sr": "Srbčina",
-  "sk": "Slovenčina",
-  "es": "Španielčina",
-  "sv": "Švédčina",
-  "th": "Thajčina",
-  "tr": "Turečtina",
-  "uk": "Ukrajinčina",
-  "vi": "Vietnamčina"
- },
- "steps": "Na cestu v troch krokoch",
- "stepItems": [
-  [
-   "Získajte Viavo",
-   "Stiahnite si ho z App Store do svojho iPhonu."
-  ],
-  [
-   "Pripojte CarPlay",
-   "Viavo sa objaví na obrazovke vášho auta."
-  ],
-  [
-   "Klepnite a hovorte",
-   "Jedno tlačidlo. Povedzte to tak, ako by ste to povedali človeku."
-  ]
- ],
  "faq": "Časté otázky",
  "faqItems": [
   [
@@ -223,7 +153,6 @@
  ],
  "lPrivacy": "Zásady ochrany súkromia",
  "lMessages": "Ako Viavo narába s vašimi správami",
- "cta": "Jedno tlačidlo. Váš jazyk. Hotovo.",
  "ctaSub": "Vyskúšajte Viavo zadarmo.",
  "fPrivacy": "Ochrana súkromia",
  "fTerms": "Podmienky používania",
@@ -233,9 +162,7 @@
  "tm": "Apple, logo Apple, CarPlay, iPhone a Siri sú ochranné známky spoločnosti Apple Inc. App Store je servisná známka spoločnosti Apple Inc.",
  "badgeAlt": "Stiahnuť v App Store",
  "scan": "Naskenujte iPhonom",
- "getApp": "Stiahnuť aplikáciu",
  "skip": "Preskočiť na obsah",
- "close": "Zavrieť",
  "whatsapp": {
   "title": "Ako funguje WhatsApp vo Viavo?",
   "availability": "Funguje v iOS 27 alebo novšom cez jedinú automatizáciu Viavo. V starších verziách iOS sa správa otvorí v telefóne pripravená a stačí klepnúť na Odoslať.",

@@ -81,6 +81,6 @@ While parked, open Viavo’s Settings and follow the steps: install the Viavo sh
 
 **Is Viavo free?** You can try it for free. Prices are in the App Store, in your currency.
 
-**Which languages?** 31, each with a native voice, including nine that Siri doesn't speak: Polish, Czech, Slovak, Romanian, Greek, Hungarian, Croatian, Serbian and Ukrainian.
+**Which languages?** 32, each with a native voice, including nine that Siri doesn't speak: Polish, Czech, Slovak, Romanian, Greek, Hungarian, Croatian, Serbian and Ukrainian.
 
 *Last checked: 15 November 2026. Sources: Apple, OpenAI, Google, ZDNET.*

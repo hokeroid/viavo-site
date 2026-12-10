@@ -32,7 +32,6 @@
  },
  "bandSub": "Siri talar inget av de här nio språken. Viavo talar alla.",
  "say": "Den svarar inte bara. Den gör jobbet.",
- "sayLead": "Ett tryck på knappen, så sköter Viavo rutten, ställen längs vägen, musiken, samtalen och meddelandena och svarar högt på dina frågor. Blicken stannar på vägen.",
  "examples": [
   "Kör hem, med ett tankstopp",
   "En bra restaurang på vägen",
@@ -44,12 +43,6 @@
   "Längs vägen, om ungefär en timme: Gamla Kvarnen, 4,7 stjärnor, 1 200 omdömen, öppet till kl. 23. Gästerna berömmer den grillade öringen. Ska jag lägga till den som ett stopp?",
   "Här är något för bilresan: en peppig mix att köra till, 40 låtar. Trevlig resa!",
   "Tre nya chattar. Anna undrar om du är hemma till åtta. Teamet har flyttat morgondagens samtal till tio. Din bror har skickat bilder från kusten. Vill du svara Anna?"
- ],
- "done": [
-  "Rutten öppnas i din navigeringsapp",
-  "Betyg, öppettider och omdömen läses upp",
-  "Spelas i Spotify eller Apple Music",
-  "Läser upp kontentan, du dikterar ett svar"
  ],
  "can": "Det här kan Viavo",
  "groups": [
@@ -112,70 +105,7 @@
    "Upp till sex egna snabbkommandon"
   ]
  ],
- "works": "Fungerar med dina appar",
- "worksSub": "Och den öppnar andra appar när du säger namnet.",
- "cats": {
-  "all": "Alla",
-  "nav": "Navigering",
-  "music": "Musik",
-  "radio": "Radio",
-  "msg": "Meddelanden",
-  "home": "Hem och planer"
- },
- "appNames": {
-  "Calendar": "Kalender",
-  "Reminders": "Påminnelser"
- },
  "langsTitle": "32 språk, alla med naturligt uttal",
- "legend": "Siri talar det inte",
- "langNames": {
-  "sl": "slovenska",
-  "ur": "urdu",
-  "ar": "Arabiska",
-  "zh-hans": "Kinesiska (förenklad)",
-  "zh-hant": "Kinesiska (traditionell)",
-  "hr": "Kroatiska",
-  "cs": "Tjeckiska",
-  "nl": "Nederländska",
-  "en": "Engelska",
-  "fr": "Franska",
-  "de": "Tyska",
-  "el": "Grekiska",
-  "he": "Hebreiska",
-  "hi": "Hindi",
-  "hu": "Ungerska",
-  "id": "Indonesiska",
-  "it": "Italienska",
-  "ja": "Japanska",
-  "ko": "Koreanska",
-  "pl": "Polska",
-  "pt": "Portugisiska",
-  "ro": "Rumänska",
-  "ru": "Ryska",
-  "sr": "Serbiska",
-  "sk": "Slovakiska",
-  "es": "Spanska",
-  "sv": "Svenska",
-  "th": "Thailändska",
-  "tr": "Turkiska",
-  "uk": "Ukrainska",
-  "vi": "Vietnamesiska"
- },
- "steps": "På väg i tre steg",
- "stepItems": [
-  [
-   "Skaffa Viavo",
-   "Ladda ned den från App Store på din iPhone."
-  ],
-  [
-   "Anslut CarPlay",
-   "Viavo visas på bilens skärm."
-  ],
-  [
-   "Tryck och prata",
-   "En knapp. Säg det precis som till en människa."
-  ]
- ],
  "faq": "Frågor",
  "faqItems": [
   [
@@ -221,7 +151,6 @@
  ],
  "lPrivacy": "Integritetspolicy",
  "lMessages": "Så hanterar Viavo dina meddelanden",
- "cta": "En knapp. Ditt språk. Klart.",
  "ctaSub": "Prova Viavo gratis.",
  "fPrivacy": "Integritet",
  "fTerms": "Villkor",
@@ -231,9 +160,7 @@
  "tm": "Apple, Apple-logotypen, CarPlay, iPhone och Siri är varumärken som tillhör Apple Inc. App Store är ett servicemärke som tillhör Apple Inc.",
  "badgeAlt": "Hämta i App Store",
  "scan": "Skanna med din iPhone",
- "getApp": "Hämta appen",
  "skip": "Hoppa till innehållet",
- "close": "Stäng",
  "whatsapp": {
   "title": "Hur fungerar WhatsApp med Viavo?",
   "availability": "Fungerar på iOS 27 eller senare, via en enda Viavo-automatisering. På äldre iOS-versioner öppnas meddelandet färdigskrivet på telefonen och du trycker på Skicka.",

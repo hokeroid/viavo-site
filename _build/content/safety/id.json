@@ -25,8 +25,7 @@
   "chart": {
    "title": "Dengan ponsel di tangan, kemungkinan kecelakaan hingga 12 kali lebih besar.",
    "sub": "Berapa kali lebih besar kemungkinan kecelakaan, dibandingkan mengemudi dengan fokus:",
-   "fix": "Anda menelepon cukup dengan menyebut nama, jadi tidak ada nomor yang ditekan dengan tangan. Pesan dibacakan dan dibalas dengan suara (iOS 27).",
-   "handsfree": "Pada tahun 2019, analisis ulang atas data yang sama memisahkan memegang ponsel dari berbicara di telepon: percakapannya sendiri, baik sambil memegang ponsel maupun hands-free, tidak terkait dengan risiko kecelakaan yang lebih tinggi, sedangkan memegang ponsel di tangan terkait dengan risiko sekitar dua kali lipat."
+   "fix": "Anda menelepon cukup dengan menyebut nama, jadi tidak ada nomor yang ditekan dengan tangan. Pesan dibacakan dan dibalas dengan suara (iOS 27)."
   },
   "tiles": [
    {
@@ -36,7 +35,6 @@
     "fix": "Ponsel tetap di tempatnya: pesan, telepon, dan rute dengan suara, dari satu tombol di layar mobil."
    }
   ],
-  "how": "Viavo adalah satu tombol besar di layar mobil. Viavo membacakan pesan Anda, mengirim balasan, menelepon, dan mengatur rute dengan suara, jadi ponsel tetap di tempatnya dan mata Anda tetap ke jalan.",
   "more": "Apa kata penelitian"
  },
  "page": {

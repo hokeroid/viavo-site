@@ -32,7 +32,6 @@
  },
  "bandSub": "Siri không nói được tiếng nào trong chín thứ tiếng này. Viavo nói được tất cả.",
  "say": "Không chỉ trả lời. Mà còn làm giúp bạn.",
- "sayLead": "Chỉ một nút bấm, Viavo lo lộ trình, điểm dừng dọc đường, nhạc, cuộc gọi, tin nhắn và trả lời câu hỏi của bạn bằng giọng nói, để mắt bạn luôn nhìn đường.",
  "examples": [
   "Về nhà, ghé đổ xăng nhé",
   "Nhà hàng ngon trên đường đi",
@@ -44,12 +43,6 @@
   "Trên đường đi, khoảng một tiếng nữa: quán Cối Xay Gió, 4,7 sao từ 1.200 lượt đánh giá, mở cửa đến 23:00. Thực khách khen món cá hồi nướng. Thêm quán này làm điểm dừng nhé?",
   "Đây là nhạc cho chuyến đi: một playlist sôi động để lái xe, 40 bài. Chúc bạn đi đường vui vẻ!",
   "Có ba cuộc trò chuyện mới. Lan hỏi bạn có về nhà trước tám giờ không. Nhóm đã dời cuộc gọi ngày mai sang mười giờ. Anh trai bạn gửi ảnh chụp ở biển. Bạn có muốn trả lời Lan không?"
- ],
- "done": [
-  "Lộ trình mở trong ứng dụng dẫn đường của bạn",
-  "Đọc to đánh giá, giờ mở cửa và nhận xét",
-  "Phát trên Spotify hoặc Apple Music",
-  "Nghe ý chính, nói để trả lời"
  ],
  "can": "Viavo làm được gì",
  "groups": [
@@ -112,70 +105,7 @@
    "Tối đa sáu lệnh nhanh của riêng bạn"
   ]
  ],
- "works": "Hoạt động với các ứng dụng của bạn",
- "worksSub": "Và mở cả ứng dụng khác khi bạn nói tên.",
- "cats": {
-  "all": "Tất cả",
-  "nav": "Dẫn đường",
-  "music": "Âm nhạc",
-  "radio": "Radio",
-  "msg": "Tin nhắn",
-  "home": "Nhà và kế hoạch"
- },
- "appNames": {
-  "Calendar": "Lịch",
-  "Reminders": "Lời nhắc"
- },
  "langsTitle": "32 ngôn ngữ, đều có giọng bản ngữ",
- "legend": "Siri không nói được tiếng này",
- "langNames": {
-  "sl": "tiếng Slovenia",
-  "ur": "tiếng Urdu",
-  "ar": "Tiếng Ả Rập",
-  "zh-hans": "Tiếng Trung (Giản thể)",
-  "zh-hant": "Tiếng Trung (Phồn thể)",
-  "hr": "Tiếng Croatia",
-  "cs": "Tiếng Séc",
-  "nl": "Tiếng Hà Lan",
-  "en": "Tiếng Anh",
-  "fr": "Tiếng Pháp",
-  "de": "Tiếng Đức",
-  "el": "Tiếng Hy Lạp",
-  "he": "Tiếng Do Thái",
-  "hi": "Tiếng Hindi",
-  "hu": "Tiếng Hungary",
-  "id": "Tiếng Indonesia",
-  "it": "Tiếng Ý",
-  "ja": "Tiếng Nhật",
-  "ko": "Tiếng Hàn",
-  "pl": "Tiếng Ba Lan",
-  "pt": "Tiếng Bồ Đào Nha",
-  "ro": "Tiếng Romania",
-  "ru": "Tiếng Nga",
-  "sr": "Tiếng Serbia",
-  "sk": "Tiếng Slovakia",
-  "es": "Tiếng Tây Ban Nha",
-  "sv": "Tiếng Thụy Điển",
-  "th": "Tiếng Thái",
-  "tr": "Tiếng Thổ Nhĩ Kỳ",
-  "uk": "Tiếng Ukraina",
-  "vi": "Tiếng Việt"
- },
- "steps": "Ba bước là lên đường",
- "stepItems": [
-  [
-   "Cài Viavo",
-   "Tải ứng dụng từ App Store về iPhone của bạn."
-  ],
-  [
-   "Kết nối CarPlay",
-   "Viavo hiện trên màn hình xe của bạn."
-  ],
-  [
-   "Nhấn và nói",
-   "Một nút bấm. Cứ nói như khi trò chuyện với người thật."
-  ]
- ],
  "faq": "Câu hỏi thường gặp",
  "faqItems": [
   [
@@ -221,7 +151,6 @@
  ],
  "lPrivacy": "Chính sách quyền riêng tư",
  "lMessages": "Cách Viavo xử lý tin nhắn của bạn",
- "cta": "Một nút bấm. Tiếng của bạn. Thế là xong.",
  "ctaSub": "Dùng thử Viavo miễn phí.",
  "fPrivacy": "Quyền riêng tư",
  "fTerms": "Điều khoản",
@@ -231,9 +160,7 @@
  "tm": "Apple, logo Apple, CarPlay, iPhone và Siri là nhãn hiệu của Apple Inc. App Store là nhãn hiệu dịch vụ của Apple Inc.",
  "badgeAlt": "Tải về trên App Store",
  "scan": "Quét mã bằng iPhone",
- "getApp": "Tải ứng dụng",
  "skip": "Chuyển đến nội dung",
- "close": "Đóng",
  "whatsapp": {
   "title": "WhatsApp hoạt động với Viavo như thế nào?",
   "availability": "Hoạt động trên iOS 27 trở lên, qua một tự động hóa Viavo duy nhất. Trên các phiên bản iOS cũ hơn, tin nhắn được soạn sẵn và mở trên điện thoại, bạn chỉ cần chạm Gửi.",

@@ -32,7 +32,6 @@
  },
  "bandSub": "Siri bu dokuz dilin hiçbirini konuşmuyor. Viavo hepsini konuşuyor.",
  "say": "Yanıt vermekle kalmaz. İşi yapar.",
- "sayLead": "Tek düğme yeter: Viavo rotayı, yol üstündeki yerleri, müziği, aramaları, mesajları ve sorularınızı sesli olarak halleder, gözleriniz yoldan ayrılmaz.",
  "examples": [
   "Eve gidelim, benzin de alalım",
   "Yol üstünde iyi bir restoran",
@@ -44,12 +43,6 @@
   "Yolunuz üzerinde, yaklaşık bir saat sonra: Eski Değirmen Lokantası, 1.200 yorumda 4,7 puan, 23.00'e kadar açık. Izgara alabalığı çok övülüyor. Mola olarak ekleyeyim mi?",
   "Yol için bir şeyler: enerjik bir sürüş listesi, 40 şarkı. İyi yolculuklar!",
   "Üç yeni sohbet var. Elif, sekize kadar evde olup olmayacağınızı soruyor. Ekip yarınki görüşmeyi saat ona aldı. Kardeşiniz sahilden fotoğraf gönderdi. Elif'e cevap yazalım mı?"
- ],
- "done": [
-  "Rota, navigasyon uygulamanızda açılır",
-  "Puanlar, saatler ve yorumlar sesli",
-  "Spotify'da ya da Apple Music'te çalar",
-  "Özeti dinleyin, yanıtı dikte edin"
  ],
  "can": "Viavo neler yapabilir",
  "groups": [
@@ -112,70 +105,7 @@
    "En fazla altı hızlı komutunuz"
   ]
  ],
- "works": "Uygulamalarınızla çalışır",
- "worksSub": "Başka uygulamaları da adını söylediğinizde açar.",
- "cats": {
-  "all": "Tümü",
-  "nav": "Navigasyon",
-  "music": "Müzik",
-  "radio": "Radyo",
-  "msg": "Mesajlar",
-  "home": "Ev ve planlar"
- },
- "appNames": {
-  "Calendar": "Takvim",
-  "Reminders": "Anımsatıcılar"
- },
  "langsTitle": "32 dil, her birinde doğal bir ses",
- "legend": "Siri bu dili konuşmuyor",
- "langNames": {
-  "sl": "Slovence",
-  "ur": "Urduca",
-  "ar": "Arapça",
-  "zh-hans": "Çince (Basitleştirilmiş)",
-  "zh-hant": "Çince (Geleneksel)",
-  "hr": "Hırvatça",
-  "cs": "Çekçe",
-  "nl": "Felemenkçe",
-  "en": "İngilizce",
-  "fr": "Fransızca",
-  "de": "Almanca",
-  "el": "Yunanca",
-  "he": "İbranice",
-  "hi": "Hintçe",
-  "hu": "Macarca",
-  "id": "Endonezce",
-  "it": "İtalyanca",
-  "ja": "Japonca",
-  "ko": "Korece",
-  "pl": "Lehçe",
-  "pt": "Portekizce",
-  "ro": "Rumence",
-  "ru": "Rusça",
-  "sr": "Sırpça",
-  "sk": "Slovakça",
-  "es": "İspanyolca",
-  "sv": "İsveççe",
-  "th": "Tayca",
-  "tr": "Türkçe",
-  "uk": "Ukraynaca",
-  "vi": "Vietnamca"
- },
- "steps": "Yola çıkmak için üç adım",
- "stepItems": [
-  [
-   "Viavo'yu yükleyin",
-   "iPhone'unuza App Store'dan indirin."
-  ],
-  [
-   "CarPlay'e bağlayın",
-   "Viavo, aracınızın ekranında görünür."
-  ],
-  [
-   "Basın ve konuşun",
-   "Tek düğme. Bir insana nasıl söylerseniz öyle söyleyin."
-  ]
- ],
  "faq": "Sorular",
  "faqItems": [
   [
@@ -221,7 +151,6 @@
  ],
  "lPrivacy": "Gizlilik Politikası",
  "lMessages": "Viavo mesajlarınızı nasıl işler",
- "cta": "Tek düğme. Kendi sözleriniz. İş tamam.",
  "ctaSub": "Viavo'yu ücretsiz deneyin.",
  "fPrivacy": "Gizlilik",
  "fTerms": "Koşullar",
@@ -231,9 +160,7 @@
  "tm": "Apple, Apple logosu, CarPlay, iPhone ve Siri, Apple Inc.'in ticari markalarıdır. App Store, Apple Inc.'in hizmet markasıdır.",
  "badgeAlt": "App Store'dan İndirin",
  "scan": "iPhone'unuzla okutun",
- "getApp": "Uygulamayı indirin",
  "skip": "İçeriğe geç",
- "close": "Kapat",
  "whatsapp": {
   "title": "WhatsApp, Viavo ile nasıl çalışır?",
   "availability": "iOS 27 veya üzerinde, tek bir Viavo otomasyonuyla çalışır. Daha eski iOS sürümlerinde mesaj telefonunuzda hazır açılır, Gönder’e dokunmanız yeterli.",

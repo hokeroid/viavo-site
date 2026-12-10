@@ -25,8 +25,7 @@
   "chart": {
    "title": "Med telefonen i handen är risken för en olycka upp till 12 gånger högre.",
    "sub": "Hur många gånger högre risken för en olycka är jämfört med uppmärksam körning:",
-   "fix": "Du ringer med namn och med rösten, så inget nummer slås för hand. Meddelanden läses upp och besvaras med rösten (iOS 27).",
-   "handsfree": "En ny analys från 2019 av samma data skilde mellan att hålla telefonen och att prata: själva samtalet, med telefonen i handen eller med handsfree, var inte förknippat med en högre olycksrisk; att hålla telefonen i handen var däremot förknippat med ungefär dubbelt så hög risk."
+   "fix": "Du ringer med namn och med rösten, så inget nummer slås för hand. Meddelanden läses upp och besvaras med rösten (iOS 27)."
   },
   "tiles": [
    {
@@ -36,7 +35,6 @@
     "fix": "Telefonen ligger kvar: meddelanden, samtal och rutter med rösten, från en knapp på bilens skärm."
    }
   ],
-  "how": "Viavo är en stor knapp på bilens skärm. Den läser upp dina meddelanden, skickar dina svar, ringer och lägger upp rutten, allt med rösten. Så ligger telefonen kvar och blicken stannar på vägen.",
   "more": "Vad forskningen säger"
  },
  "page": {

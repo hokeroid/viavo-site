@@ -32,7 +32,6 @@
  },
  "bandSub": "Siri ne govori nijedan od ovih devet jezika. Viavo ih govori sve.",
  "say": "Ne samo da odgovori, nego to i uradi.",
- "sayLead": "Jedno dugme i Viavo preuzima rutu, mesta usput, muziku, pozive, poruke i tvoja pitanja. Odgovara naglas, a pogled ti ostaje na putu.",
  "examples": [
   "Vodi me kući, usput da svratim na pumpu",
   "Dobar restoran usput",
@@ -44,12 +43,6 @@
   "Usput, za otprilike sat vremena: kafana „Stara vodenica“, ocena 4,7 na osnovu 1.200 recenzija, radi do 23 časa. Gosti hvale pastrmku na žaru. Da je dodam kao stajanje?",
   "Evo nečeg za put: živahan miks za vožnju, 40 pesama. Uživajte!",
   "Tri nova razgovora. Ana pita da li ćete biti kod kuće do osam. Tim je pomerio sutrašnji poziv na deset. Brat vam je poslao slike sa mora. Želite li da odgovorite Ani?"
- ],
- "done": [
-  "Ruta se otvara u tvojoj navigaciji",
-  "Ocene, radno vreme i recenzije, naglas",
-  "Svira u aplikaciji Spotify ili Apple Music",
-  "Pročita suštinu, a ti izdiktiraš odgovor"
  ],
  "can": "Šta Viavo ume",
  "groups": [
@@ -112,67 +105,7 @@
    "Do šest tvojih brzih komandi"
   ]
  ],
- "works": "Radi sa tvojim aplikacijama",
- "worksSub": "A druge aplikacije otvara po nazivu.",
- "cats": {
-  "all": "Sve",
-  "nav": "Navigacija",
-  "music": "Muzika",
-  "radio": "Radio",
-  "msg": "Poruke",
-  "home": "Kuća i planovi"
- },
- "appNames": {},
  "langsTitle": "32 jezika, svaki sa glasom izvornog govornika",
- "legend": "Siri ga ne govori",
- "langNames": {
-  "sl": "slovenački",
-  "ur": "urdu",
-  "ar": "Arapski",
-  "zh-hans": "Kineski (pojednostavljeni)",
-  "zh-hant": "Kineski (tradicionalni)",
-  "hr": "Hrvatski",
-  "cs": "Češki",
-  "nl": "Holandski",
-  "en": "Engleski",
-  "fr": "Francuski",
-  "de": "Nemački",
-  "el": "Grčki",
-  "he": "Hebrejski",
-  "hi": "Hindi",
-  "hu": "Mađarski",
-  "id": "Indonežanski",
-  "it": "Italijanski",
-  "ja": "Japanski",
-  "ko": "Korejski",
-  "pl": "Poljski",
-  "pt": "Portugalski",
-  "ro": "Rumunski",
-  "ru": "Ruski",
-  "sr": "Srpski",
-  "sk": "Slovački",
-  "es": "Španski",
-  "sv": "Švedski",
-  "th": "Tajski",
-  "tr": "Turski",
-  "uk": "Ukrajinski",
-  "vi": "Vijetnamski"
- },
- "steps": "Na put u tri koraka",
- "stepItems": [
-  [
-   "Nabavi Viavo",
-   "Preuzmi ga sa App Store-a na svoj iPhone."
-  ],
-  [
-   "Poveži CarPlay",
-   "Viavo se pojavljuje na ekranu tvog automobila."
-  ],
-  [
-   "Pritisni i govori",
-   "Jedno dugme. Reci kao da pričaš sa čovekom."
-  ]
- ],
  "faq": "Pitanja",
  "faqItems": [
   [
@@ -218,7 +151,6 @@
  ],
  "lPrivacy": "Politika privatnosti",
  "lMessages": "Kako Viavo postupa sa tvojim porukama",
- "cta": "Jedno dugme. Tvoj jezik. Gotovo.",
  "ctaSub": "Isprobaj Viavo besplatno.",
  "fPrivacy": "Privatnost",
  "fTerms": "Uslovi korišćenja",
@@ -228,9 +160,7 @@
  "tm": "Apple, Apple logo, CarPlay, iPhone i Siri su zaštitni znaci kompanije Apple Inc. App Store je uslužni znak kompanije Apple Inc.",
  "badgeAlt": "Preuzmi sa App Store-a",
  "scan": "Skeniraj iPhone-om",
- "getApp": "Preuzmi aplikaciju",
  "skip": "Pređi na sadržaj",
- "close": "Zatvori",
  "whatsapp": {
   "title": "Kako WhatsApp radi sa Viavom?",
   "availability": "Radi na iOS-u 27 ili novijem, preko jedne automatizacije Viavo. Na starijim verzijama iOS-a poruka se otvara spremna na telefonu, a ti samo dodirneš Pošalji.",

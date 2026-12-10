@@ -1,6 +1,5 @@
 // Viavo site: small progressive enhancements. Without JS every section still shows its first state.
 (() => {
-  const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
   // Visits, counted on our own server without cookies (VIA-492): a random id for this tab only, no IP kept.
   const HIT = 'https://mjepxubktjnrkliidnzj.supabase.co/functions/v1/site-hit';
@@ -87,6 +86,11 @@
   document.querySelectorAll('a[hreflang], .ftr .fl a').forEach(a => a.addEventListener('click', () => {
     try { localStorage.setItem('viavo-lang', (a.getAttribute('hreflang') || a.lang || '').toLowerCase().replace('sr-latn', 'sr')); } catch (e) {}
     hit('lang_switch');
+  }));
+
+  document.querySelectorAll('.lchips details').forEach(d => d.addEventListener('toggle', () => {
+    const first = d.open && d.querySelector('.rest a');
+    if (first) first.focus({ preventScroll: true });
   }));
 
   // Language menu closes on an outside click or Escape

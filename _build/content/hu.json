@@ -32,7 +32,6 @@
  },
  "bandSub": "A Siri e kilenc nyelv egyikét sem beszéli. A Viavo mind a kilencet.",
  "say": "Nemcsak válaszol. El is intézi.",
- "sayLead": "Egy gombnyomás, és a Viavo útvonalat tervez, helyet keres útközben, zenét indít, telefonál, üzeneteket kezel, és hangosan válaszol a kérdéseidre, a szemed pedig az úton marad.",
  "examples": [
   "Haza, útközben tankolnék",
   "Van jó étterem útközben?",
@@ -44,12 +43,6 @@
   "Útközben, nagyjából egy óra múlva: Öreg Malom Csárda, 4,7-es értékelés 1 200 vélemény alapján, 23:00-ig van nyitva. A vendégek dicsérik a roston sült pisztrángot. Hozzáadjam megállóként?",
   "Itt egy kis zene az útra: lendületes autós mix, 40 dal. Jó utat!",
   "Három új chat. Eszter kérdezi, hogy nyolcra otthon leszel-e. A csapat tízre tette át a holnapi hívást. A bátyád fotókat küldött a Balatonról. Válaszolsz Eszternek?"
- ],
- "done": [
-  "Az útvonal a navigációdban nyílik meg",
-  "Értékelést, nyitvatartást és véleményeket is felolvas",
-  "A Spotifyban vagy az Apple Musicban szól",
-  "Elmondja a lényeget, a választ pedig lediktálod"
  ],
  "can": "Amit a Viavo tud",
  "groups": [
@@ -112,70 +105,7 @@
    "Legfeljebb hat saját gyorsparancs"
   ]
  ],
- "works": "Működik az appjaiddal",
- "worksSub": "Más appokat pedig név szerint nyit meg.",
- "cats": {
-  "all": "Összes",
-  "nav": "Navigáció",
-  "music": "Zene",
-  "radio": "Rádió",
-  "msg": "Üzenetek",
-  "home": "Otthon és tervek"
- },
- "appNames": {
-  "Calendar": "Naptár",
-  "Reminders": "Emlékeztetők"
- },
  "langsTitle": "32 nyelv, mindegyik anyanyelvi hangon",
- "legend": "A Siri nem beszéli",
- "langNames": {
-  "sl": "szlovén",
-  "ur": "urdu",
-  "ar": "Arab",
-  "zh-hans": "Kínai (egyszerűsített)",
-  "zh-hant": "Kínai (hagyományos)",
-  "hr": "Horvát",
-  "cs": "Cseh",
-  "nl": "Holland",
-  "en": "Angol",
-  "fr": "Francia",
-  "de": "Német",
-  "el": "Görög",
-  "he": "Héber",
-  "hi": "Hindi",
-  "hu": "Magyar",
-  "id": "Indonéz",
-  "it": "Olasz",
-  "ja": "Japán",
-  "ko": "Koreai",
-  "pl": "Lengyel",
-  "pt": "Portugál",
-  "ro": "Román",
-  "ru": "Orosz",
-  "sr": "Szerb",
-  "sk": "Szlovák",
-  "es": "Spanyol",
-  "sv": "Svéd",
-  "th": "Thai",
-  "tr": "Török",
-  "uk": "Ukrán",
-  "vi": "Vietnámi"
- },
- "steps": "Három lépés, és indulhatsz",
- "stepItems": [
-  [
-   "Töltsd le a Viavót",
-   "Az App Store-ból, az iPhone-odra."
-  ],
-  [
-   "Csatlakoztasd a CarPlay-t",
-   "A Viavo megjelenik az autód kijelzőjén."
-  ],
-  [
-   "Nyomd meg, és beszélj",
-   "Egy gomb. Mondd úgy, ahogy egy embernek mondanád."
-  ]
- ],
  "faq": "Gyakori kérdések",
  "faqItems": [
   [
@@ -221,7 +151,6 @@
  ],
  "lPrivacy": "Adatvédelmi szabályzat",
  "lMessages": "Hogyan kezeli a Viavo az üzeneteidet",
- "cta": "Egy gomb. A saját nyelved. Elintézve.",
  "ctaSub": "Próbáld ki ingyen a Viavót.",
  "fPrivacy": "Adatvédelem",
  "fTerms": "Felhasználási feltételek",
@@ -231,9 +160,7 @@
  "tm": "Az Apple, az Apple-logó, a CarPlay, az iPhone és a Siri az Apple Inc. védjegyei. Az App Store az Apple Inc. szolgáltatási védjegye.",
  "badgeAlt": "Letöltés az App Store-ból",
  "scan": "Olvasd be az iPhone-oddal",
- "getApp": "Töltsd le az appot",
  "skip": "Ugrás a tartalomhoz",
- "close": "Bezárás",
  "whatsapp": {
   "title": "Hogyan működik a WhatsApp a Viavóval?",
   "availability": "iOS 27 vagy újabb rendszeren működik, egyetlen Viavo-automatizálással. Korábbi iOS-verziókon az üzenet készen nyílik meg a telefonon, és csak a Küldés gombra kell koppintanod.",

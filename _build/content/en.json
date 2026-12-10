@@ -34,7 +34,6 @@
  },
  "bandSub": "Siri doesn’t speak any of these nine. Viavo speaks all of them.",
  "say": "It doesn’t just answer. It does it.",
- "sayLead": "One button, and Viavo handles the route, places on the way, music, calls, messages and your questions out loud, so your eyes stay on the road.",
  "examples": [
   "Take me home, with a stop for gas",
   "A good restaurant on the way",
@@ -46,12 +45,6 @@
   "On your way, about an hour from now: Old Mill Tavern, 4.7 stars from 1,200 reviews, open until 11 pm. Reviewers praise the grilled trout. Shall I add it as a stop?",
   "Here’s something for the road: an upbeat driving mix, 40 songs. Enjoy the ride.",
   "Three new chats. Anna asks if you’ll be home by eight. The team moved tomorrow’s call to ten. Your brother sent photos from the coast. Want to reply to Anna?"
- ],
- "done": [
-  "The route opens in your navigator",
-  "Ratings, hours and reviews, out loud",
-  "Plays in Spotify or Apple Music",
-  "Reads the gist, you dictate a reply"
  ],
  "can": "What Viavo can do",
  "groups": [
@@ -114,35 +107,7 @@
    "Up to six of your own quick commands"
   ]
  ],
- "works": "Works with your apps",
- "worksSub": "And it opens other apps by name.",
- "cats": {
-  "all": "All",
-  "nav": "Navigation",
-  "music": "Music",
-  "radio": "Radio",
-  "msg": "Messages",
-  "home": "Home and plans"
- },
- "appNames": {},
  "langsTitle": "32 languages, a native voice in each",
- "legend": "Siri doesn’t speak it",
- "langNames": {},
- "steps": "Three steps to the road",
- "stepItems": [
-  [
-   "Get Viavo",
-   "Download it from the App Store on your iPhone."
-  ],
-  [
-   "Connect CarPlay",
-   "Viavo appears on your car’s screen."
-  ],
-  [
-   "Press and speak",
-   "One button. Say it the way you’d say it to a person."
-  ]
- ],
  "faq": "Questions",
  "faqItems": [
   [
@@ -188,7 +153,6 @@
  ],
  "lPrivacy": "Privacy Policy",
  "lMessages": "How Viavo handles your messages",
- "cta": "One button. Your language. Done.",
  "ctaSub": "Try Viavo for free.",
  "fPrivacy": "Privacy",
  "fTerms": "Terms",
@@ -198,9 +162,7 @@
  "tm": "Apple, the Apple logo, CarPlay, iPhone and Siri are trademarks of Apple Inc. App Store is a service mark of Apple Inc.",
  "badgeAlt": "Download on the App Store",
  "scan": "Scan with your iPhone",
- "getApp": "Get the app",
  "skip": "Skip to content",
- "close": "Close",
  "whatsapp": {
   "title": "How does WhatsApp work with Viavo?",
   "availability": "Works on iOS 27 or later, through the one Viavo automation. On earlier iOS versions, a message opens ready on your phone and you tap Send.",

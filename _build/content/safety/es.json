@@ -25,8 +25,7 @@
   "chart": {
    "title": "Con el teléfono en la mano, un accidente es hasta 12 veces más probable.",
    "sub": "Cuántas veces más probable es un accidente que con una conducción atenta:",
-   "fix": "Llamas por nombre con la voz, así que no se marca nada a mano. Los mensajes se leen en voz alta y se responden por voz (iOS 27).",
-   "handsfree": "En 2019, un nuevo análisis de los mismos datos distinguió entre sostener el teléfono y hablar: la conversación en sí, con el teléfono en la mano o con manos libres, no se asoció con un mayor riesgo de accidente, mientras que sostener el teléfono en la mano se asoció con alrededor del doble de riesgo."
+   "fix": "Llamas por nombre con la voz, así que no se marca nada a mano. Los mensajes se leen en voz alta y se responden por voz (iOS 27)."
   },
   "tiles": [
    {
@@ -36,7 +35,6 @@
     "fix": "El teléfono se queda en su sitio: mensajes, llamadas y rutas por voz, desde un botón en la pantalla del coche."
    }
   ],
-  "how": "Viavo es un gran botón en la pantalla del coche. Lee tus mensajes en voz alta, envía tus respuestas, llama y prepara tu ruta, todo por voz. Así el teléfono se queda en su sitio y tu vista, en la carretera.",
   "more": "Qué dice la investigación"
  },
  "page": {

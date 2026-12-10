@@ -25,8 +25,7 @@
   "chart": {
    "title": "Telefon elinizdeyken kaza olasılığı 12 kata kadar artıyor.",
    "sub": "Dikkatli sürüşe kıyasla kaza olasılığı kaç kat daha yüksek:",
-   "fix": "Kişileri adlarını söyleyerek ararsınız; elle numara çevirmezsiniz. Mesajlar sesli okunur, siz de sesle yanıtlarsınız (iOS 27).",
-   "handsfree": "Aynı verilerin 2019’da yayımlanan yeni bir analizi, telefonu elde tutmak ile konuşmayı birbirinden ayırdı: konuşmanın kendisi, ister elde telefonla ister eller serbest yapılsın, daha yüksek bir kaza riskiyle ilişkili bulunmadı; telefonu elde tutmak ise yaklaşık iki kat daha yüksek bir riskle ilişkili bulundu."
+   "fix": "Kişileri adlarını söyleyerek ararsınız; elle numara çevirmezsiniz. Mesajlar sesli okunur, siz de sesle yanıtlarsınız (iOS 27)."
   },
   "tiles": [
    {
@@ -36,7 +35,6 @@
     "fix": "Telefon yerinde kalır: mesajlar, aramalar ve rotalar sesle, araç ekranındaki tek düğmeden."
    }
   ],
-  "how": "Viavo, araç ekranında tek büyük bir düğmedir. Mesajlarınızı sesli okur, yanıtlarınızı gönderir, arar ve rotanızı sesle ayarlar; böylece telefon yerinde kalır, gözleriniz de yoldan ayrılmaz.",
   "more": "Araştırmalar ne diyor"
  },
  "page": {

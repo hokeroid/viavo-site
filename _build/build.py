@@ -68,13 +68,6 @@ GAP = ['pl', 'cs', 'sk', 'ro', 'el', 'hu', 'hr', 'sr', 'uk']  # Siri does not sp
 LATIN_HEADLINES = {'en', 'hr', 'cs', 'sk', 'nl', 'fr', 'de', 'hu', 'id', 'it', 'pl', 'pt', 'ro', 'sr', 'es', 'sv', 'tr', 'vi'}
 
 SYMBOLS = '''<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
-<symbol id="i-road" viewBox="0 0 24 24"><path d="M12 3.5 18.5 19.5 12 16 5.5 19.5Z"/></symbol>
-<symbol id="i-music" viewBox="0 0 24 24"><path d="M9 17.5V5.5l10-2v12"/><circle cx="6.5" cy="17.5" r="2.5"/><circle cx="16.5" cy="15.5" r="2.5"/></symbol>
-<symbol id="i-people" viewBox="0 0 24 24"><path d="M5 4.5h14a1.5 1.5 0 0 1 1.5 1.5v9a1.5 1.5 0 0 1-1.5 1.5H10l-4.5 3.5v-3.5H5A1.5 1.5 0 0 1 3.5 15V6A1.5 1.5 0 0 1 5 4.5Z"/></symbol>
-<symbol id="i-plans" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15.5" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/></symbol>
-<symbol id="i-more" viewBox="0 0 24 24"><rect x="4" y="4" width="6.5" height="6.5" rx="1.8"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="1.8"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="1.8"/><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1.8"/></symbol>
-<symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-6.5-6-6.5-11a6.5 6.5 0 0 1 13 0c0 5-6.5 11-6.5 11Z"/><circle cx="12" cy="10" r="2.3"/></symbol>
-<symbol id="i-carplay" viewBox="0 0 24 24"><rect x="3" y="4.5" width="18" height="12.5" rx="2.5"/><circle cx="12" cy="10.75" r="2.75"/><path d="M9 20h6"/></symbol>
 <symbol id="i-down" viewBox="0 0 24 24"><path d="M12 4v11M7 10.5l5 5 5-5M5 19.5h14"/></symbol>
 <symbol id="i-phone" viewBox="0 0 24 24"><rect x="6.5" y="2.5" width="11" height="19" rx="2.5"/><path d="M10.5 18.5h3"/></symbol>
 <symbol id="i-voice" viewBox="0 0 24 24"><path d="M4 10v4M8 7v10M12 4v16M16 7v10M20 10v4"/></symbol>
@@ -111,13 +104,12 @@ def exists(p):
     return (ROOT / p).exists()
 
 
-def picture(base, widths, sizes, alt, r, w, h, eager=False, cls='', hidden=False):
+def picture(base, widths, sizes, alt, r, w, h):
     srcs = lambda ext: ', '.join(f'{r}assets/img/{base}-{x}.{ext} {x}w' for x in widths)
-    load = 'fetchpriority="high"' if eager else 'loading="lazy"'
-    return (f'<picture{" hidden" if hidden else ""}{f" class={cls}" if cls else ""}>'
+    return (f'<picture>'
             f'<source type="image/avif" srcset="{srcs("avif")}" sizes="{sizes}">'
             f'<source type="image/webp" srcset="{srcs("webp")}" sizes="{sizes}">'
-            f'<img src="{r}assets/img/{base}-{widths[0]}.webp" width="{w}" height="{h}" alt="{e(alt)}" {load} decoding="async"></picture>')
+            f'<img src="{r}assets/img/{base}-{widths[0]}.webp" width="{w}" height="{h}" alt="{e(alt)}" loading="lazy" decoding="async"></picture>')
 
 
 def css(r):
@@ -263,6 +255,7 @@ def mbar(T, lang, r):
 
 CH_ICONS = {'text': ('whatsapp', 'sms', 'telegram', 'slack'), 'dial': (),
             'reach': ('apple_maps', 'google_maps', 'waze', 'apple_music', 'spotify', 'youtube_music')}
+STOP = {'ja': '。', 'zh-hans': '。', 'zh-hant': '。', 'hi': '।', 'ur': '۔', 'th': ''}
 CH_SCENES = (('text', 'home-messages'), ('dial', 'home-call'), ('reach', 'home-route'))
 
 
@@ -346,7 +339,7 @@ def home(lang, T, available):
     lines = {'text': T['scenes']['text'], 'dial': T['scenes']['dial'], 'reach': route}
     chapters = ''
     for i, (k, img) in enumerate(CH_SCENES):
-        chapters += (f'<article class="ch{" r" if i % 2 else ""}"><div class="wrap">'
+        chapters += (f'<article class="ch{" r" if i % 2 else ""}"{" id=\"say\"" if i == 0 else ""}><div class="wrap">'
                      f'<div class="txt"><p class="num" aria-hidden="true">{e(S["x"][k])}</p><h2 class="h2">{nowrap_counts(brandsafe(T["chapters"][k]))}</h2>'
                      f'<p class="lead">{brandsafe(S["page"]["riskFix"][k])}</p>{app_icons(CH_ICONS[k], r)}</div>'
                      f'<figure class="scene">{picture(img, (780, 1100), "(min-width:900px) 552px, 100vw", "", r, 1100, 1375)}'
@@ -355,7 +348,7 @@ def home(lang, T, available):
     study = re.sub(r'\s*[:：]\s*$', '', H['chart']['sub'])
     out.append(f'''<section class="chs" id="features">
 {chapters}</section>
-<section class="study" id="safety"><div class="wrap"><p>{brandsafe(study)}. <a href="{e(dingus["url"])}" rel="noopener">{e(dingus["short"])}</a></p>
+<section class="study" id="safety"><div class="wrap"><p>{brandsafe(study)}{STOP.get(lang, ".")} <a href="{e(dingus["url"])}" rel="noopener">{e(dingus["short"])}</a></p>
 <a class="ul" href="{safety_href(lang, r)}">{brandsafe(H["more"])} →</a></div></section>
 ''')
 
@@ -364,14 +357,17 @@ def home(lang, T, available):
     first, rest = order[:8], order[8:]
     chips = ''.join(lang_link(c, lang, r) for c in first)
     if rest:
-        chips += f'<details><summary>+{len(rest)}</summary><div class="rest">{"".join(lang_link(c, lang, r) for c in rest)}</div></details>'
+        chips += f'<details><summary aria-label="{e(T["nLanguages"])}: +{len(rest)}">+{len(rest)}</summary><div class="rest">{"".join(lang_link(c, lang, r) for c in rest)}</div></details>'
     n_ = re.match(r'^(\d+)\s*(.*)$', T['langsTitle'])
     title = (f'<span class="num">{n_.group(1)}</span> <span class="t">{brandsafe(n_.group(2))}</span>' if n_
              else f'<span class="t">{brandsafe(T["langsTitle"])}</span>')
     siri = ''
     if lang in GAP and T.get('bandPre'):
         link = ''.join(f' <a class="ul" href="{r}{folder_}{slug}/">{e(label)} →</a>' for slug, label in ANSWER_LINKS.get(lang, []) if slug == 'siri')
-        siri = f'<p class="siri">{brandsafe(T["bandPre"])}{e(T["bandWords"][lang])}{e(T["bandPost"])} {brandsafe(T["bandTail"])}{link}</p>'
+        siri = f'<p class="siri" id="story">{brandsafe(T["bandPre"])}{e(T["bandWords"][lang])}{e(T["bandPost"])} {brandsafe(T["bandTail"])}{link}</p>'
+    elif T.get('bandSub'):
+        nine = ', '.join(f'<span lang="{L[g]["hreflang"]}">{L[g]["native"]}</span>' for g in GAP)
+        siri = f'<p class="siri g" id="story">{nine}: {brandsafe(T["bandSub"])}</p>'
     out.append(f'''<section class="lng" id="languages"><div class="wrap">
 <h2 class="h2">{title}</h2>
 <div class="body"><p class="lead">{brandsafe(T["langsLead"])}</p>{siri}<nav class="lchips" aria-label="{e(T["nLangMenu"])}">{chips}</nav></div>
@@ -389,24 +385,30 @@ def home(lang, T, available):
         lis = ''.join(f'<li>{brandsafe(p)}</li>' for p in points)
         groups += (f'<details><summary><span>{brandsafe(gtitle)}</span><span class="pm" aria-hidden="true"></span></summary>'
                    f'<div class="a"><ul>{lis}</ul><p class="eg">{brandsafe(egt)}</p></div></details>')
-    out.append(f'<section class="sec faq can" id="can"><div class="wrap grid"><div class="hd"><h2 class="h2">{brandsafe(T["can"])}</h2><p class="lead">{brandsafe(T["sayLead"])}</p></div><div class="qa">{groups}</div></div></section>\n')
+    out.append(f'<section class="sec faq can" id="can"><div class="wrap grid"><div class="hd"><h2 class="h2">{brandsafe(T["can"])}</h2><p class="lead">{brandsafe(T["sub"])}</p></div><div class="qa">{groups}</div></div></section>\n')
 
     ru = lang in ('ru', 'uk')
     qas = ''
+    wa = T['whatsapp']
+    wa_i = next((i for i, item in enumerate(T['faqItems']) if item[0] == wa['title']),
+                next((i for i, item in enumerate(T['faqItems']) if 'WhatsApp' in item[0]), None))
     for i, item in enumerate(T['faqItems']):
         qq, aa = item[0], item[1]
-        links, anchor = '', ''
+        links, anchor, more = '', '', ''
         if i == 0:
             links = ''.join(f'<div class="links"><a class="ul" href="{r}{folder_}{slug}/">{e(label)} →</a></div>'
                             for slug, label in ANSWER_LINKS.get(lang, []) if slug != 'siri')
         if i == len(T['faqItems']) - 1:
             links = (f'<div class="links"><a class="ul" href="{r}privacy/{"ru/" if ru else ""}">{e(T["lPrivacy"])}</a>'
                      f'<a class="ul" href="{r}messengers/{"ru/" if ru else ""}">{e(T["lMessages"])}</a></div>')
-        if qq == T['whatsapp']['title']:
+        if i == wa_i:
             anchor = ' id="whatsapp"'
-            links = ''.join(f'<div class="links"><a class="ul" href="{r}{folder_}{slug}/">{e(label)} →</a></div>'
-                            for slug, label in ANSWER_LINKS.get(lang, []) if slug == 'whatsapp-carplay')
-        qas += f'<details{anchor}><summary><span>{brandsafe(qq)}</span><span class="pm" aria-hidden="true"></span></summary><div class="a"><p>{brandsafe(aa)}</p>{links}</div></details>'
+            keys = ('receive', 'send', 'setup') if item[0] == wa['title'] else ('availability', 'receive', 'send', 'setup')
+            more = ''.join(f'<p>{brandsafe(wa[k])}</p>' for k in keys)
+            if i != 0:
+                links = ''.join(f'<div class="links"><a class="ul" href="{r}{folder_}{slug}/">{e(label)} →</a></div>'
+                                for slug, label in ANSWER_LINKS.get(lang, []) if slug == 'whatsapp-carplay')
+        qas += f'<details{anchor}><summary><span>{brandsafe(qq)}</span><span class="pm" aria-hidden="true"></span></summary><div class="a"><p>{brandsafe(aa)}</p>{more}{links}</div></details>'
     out.append(f'<section class="sec faq" id="faq"><div class="wrap grid"><h2 class="h2">{brandsafe(T["faq"])}</h2><div class="qa">{qas}</div></div></section>\n</main>\n')
     out.append(footer(T, lang, r, available))
     out.append(mbar(T, lang, r))
@@ -439,10 +441,6 @@ def cited(text, S):
         n, _ = source(m.group(1))
         return f'<sup class="ref"><a href="#src-{n}" aria-label="{e(S["source"])} {n}">{n}</a></sup>'
     return re.sub(r'\[\[(\w+)\]\]', ref, brandsafe(text))
-
-
-def uncited(text):
-    return brandsafe(re.sub(r'\s*\[\[\w+\]\]', '', text))
 
 
 def risk_bars(S, keys, fixes=None):

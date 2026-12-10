@@ -25,8 +25,7 @@
   "chart": {
    "title": "Com o celular na mão, um acidente é até 12 vezes mais provável.",
    "sub": "Quantas vezes um acidente é mais provável, em comparação com a direção atenta:",
-   "fix": "Você liga pelo nome, com a voz, então nada é discado à mão. As mensagens são lidas em voz alta e respondidas por voz (iOS 27).",
-   "handsfree": "Em 2019, uma nova análise dos mesmos dados distinguiu entre segurar o celular e falar: a conversa em si, com ou sem o celular na mão, não foi associada a um risco maior de acidente, enquanto segurar o celular foi associado a um risco cerca de duas vezes maior."
+   "fix": "Você liga pelo nome, com a voz, então nada é discado à mão. As mensagens são lidas em voz alta e respondidas por voz (iOS 27)."
   },
   "tiles": [
    {
@@ -36,7 +35,6 @@
     "fix": "O celular fica de lado: mensagens, ligações e rotas por voz, com um botão na tela do carro."
    }
   ],
-  "how": "O Viavo é um botão grande na tela do carro. Ele lê suas mensagens em voz alta, envia suas respostas, faz ligações e traça sua rota, tudo por voz. Assim o celular fica de lado e seus olhos ficam na estrada.",
   "more": "O que dizem as pesquisas"
  },
  "page": {

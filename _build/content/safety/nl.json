@@ -25,8 +25,7 @@
   "chart": {
    "title": "Met een telefoon in je hand is de kans op een ongeval tot 12 keer zo groot.",
    "sub": "Hoeveel keer zo groot de kans op een ongeval is als bij aandachtig rijden:",
-   "fix": "Je belt op naam, met je stem, dus er wordt niets met de hand ingetoetst. Berichten worden voorgelezen en je antwoordt met je stem (iOS 27).",
-   "handsfree": "Een heranalyse uit 2019 van dezelfde gegevens hield het vasthouden van de telefoon en het praten uit elkaar: het gesprek zelf, met de telefoon in de hand of handsfree, hing niet samen met een hogere kans op een ongeval, terwijl het vasthouden van de telefoon in de hand samenhing met een ongeveer twee keer zo grote kans."
+   "fix": "Je belt op naam, met je stem, dus er wordt niets met de hand ingetoetst. Berichten worden voorgelezen en je antwoordt met je stem (iOS 27)."
   },
   "tiles": [
    {
@@ -36,7 +35,6 @@
     "fix": "De telefoon blijft liggen: berichten, gesprekken en routes met je stem, via één knop op het autoscherm."
    }
   ],
-  "how": "Viavo is één grote knop op het autoscherm. Het leest je berichten voor, verstuurt je antwoorden, belt en zet je route klaar, allemaal met je stem. Zo blijft je telefoon liggen en houd je je ogen op de weg.",
   "more": "Wat onderzoek zegt"
  },
  "page": {

@@ -32,7 +32,6 @@
  },
  "bandSub": "Siri no habla ninguno de estos nueve idiomas. Viavo los habla todos.",
  "say": "No solo responde. Pasa a la acción.",
- "sayLead": "Un botón y Viavo se encarga de la ruta, los lugares en el camino, la música, las llamadas y los mensajes, y responde a tus preguntas en voz alta. Tú, con la vista al frente.",
  "examples": [
   "A casa, pasando por una gasolinera",
   "Un buen restaurante en el camino",
@@ -44,12 +43,6 @@
   "En tu ruta, dentro de una hora más o menos: Mesón El Viejo Molino, 4,7 estrellas con 1200 reseñas, abierto hasta las 23:00. Los clientes destacan la trucha a la parrilla. ¿Lo añado como parada?",
   "Aquí tienes algo para el viaje: un mix animado para la carretera, 40 canciones. ¡Disfruta del trayecto!",
   "Tres chats nuevos. Ana pregunta si estarás en casa para las ocho. El equipo cambió la llamada de mañana a las diez. Tu hermano te mandó fotos de la costa. ¿Quieres responder a Ana?"
- ],
- "done": [
-  "La ruta se abre en tu app de navegación",
-  "Valoraciones, horarios y reseñas, en voz alta",
-  "Suena en Spotify o Apple Music",
-  "Escucha el resumen y dicta la respuesta"
  ],
  "can": "Lo que Viavo sabe hacer",
  "groups": [
@@ -112,70 +105,7 @@
    "Hasta seis comandos rápidos a tu medida"
   ]
  ],
- "works": "Funciona con tus apps",
- "worksSub": "Y abre otras apps con solo decir su nombre.",
- "cats": {
-  "all": "Todas",
-  "nav": "Navegación",
-  "music": "Música",
-  "radio": "Radio",
-  "msg": "Mensajes",
-  "home": "Casa y planes"
- },
- "appNames": {
-  "Calendar": "Calendario",
-  "Reminders": "Recordatorios"
- },
  "langsTitle": "32 idiomas, con voz nativa en cada uno",
- "legend": "Siri no lo habla",
- "langNames": {
-  "sl": "esloveno",
-  "ur": "urdu",
-  "ar": "Árabe",
-  "zh-hans": "Chino (simplificado)",
-  "zh-hant": "Chino (tradicional)",
-  "hr": "Croata",
-  "cs": "Checo",
-  "nl": "Neerlandés",
-  "en": "Inglés",
-  "fr": "Francés",
-  "de": "Alemán",
-  "el": "Griego",
-  "he": "Hebreo",
-  "hi": "Hindi",
-  "hu": "Húngaro",
-  "id": "Indonesio",
-  "it": "Italiano",
-  "ja": "Japonés",
-  "ko": "Coreano",
-  "pl": "Polaco",
-  "pt": "Portugués",
-  "ro": "Rumano",
-  "ru": "Ruso",
-  "sr": "Serbio",
-  "sk": "Eslovaco",
-  "es": "Español",
-  "sv": "Sueco",
-  "th": "Tailandés",
-  "tr": "Turco",
-  "uk": "Ucraniano",
-  "vi": "Vietnamita"
- },
- "steps": "Tres pasos y en marcha",
- "stepItems": [
-  [
-   "Instala Viavo",
-   "Descárgalo del App Store en tu iPhone."
-  ],
-  [
-   "Conecta CarPlay",
-   "Viavo aparece entre tus apps de CarPlay."
-  ],
-  [
-   "Toca y habla",
-   "Un botón. Dilo como se lo dirías a una persona."
-  ]
- ],
  "faq": "Preguntas frecuentes",
  "faqItems": [
   [
@@ -221,7 +151,6 @@
  ],
  "lPrivacy": "Política de privacidad",
  "lMessages": "Cómo trata Viavo tus mensajes",
- "cta": "Un botón. Tu idioma. Listo.",
  "ctaSub": "Prueba Viavo gratis.",
  "fPrivacy": "Privacidad",
  "fTerms": "Términos",
@@ -231,9 +160,7 @@
  "tm": "Apple, el logotipo de Apple, CarPlay, iPhone y Siri son marcas comerciales de Apple Inc. App Store es una marca de servicio de Apple Inc.",
  "badgeAlt": "Descárgalo en el App Store",
  "scan": "Escanea con tu iPhone",
- "getApp": "Descarga la app",
  "skip": "Ir al contenido",
- "close": "Cerrar",
  "whatsapp": {
   "title": "¿Cómo funciona WhatsApp con Viavo?",
   "availability": "Funciona desde iOS 27, con una sola automatización de Viavo. En versiones anteriores de iOS, el mensaje se abre listo en el teléfono y tú tocas Enviar.",

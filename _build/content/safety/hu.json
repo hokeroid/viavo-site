@@ -25,8 +25,7 @@
   "chart": {
    "title": "Telefonnal a kézben akár 12-szer valószínűbb a baleset.",
    "sub": "Hányszor valószínűbb a baleset, mint figyelmes vezetés közben:",
-   "fix": "Hanggal, név szerint telefonálsz, így semmit sem tárcsázol kézzel. Az üzeneteket a Viavo felolvassa, te pedig hanggal válaszolsz rájuk (iOS 27).",
-   "handsfree": "Ugyanezen adatok egy 2019-es újraelemzése elkülönítette a telefon kézben tartását a beszélgetéstől: maga a beszélgetés, akár kézben tartott telefonnal, akár kihangosítva, nem járt együtt nagyobb balesetkockázattal, a telefon kézben tartása viszont nagyjából kétszeres kockázattal járt együtt."
+   "fix": "Hanggal, név szerint telefonálsz, így semmit sem tárcsázol kézzel. Az üzeneteket a Viavo felolvassa, te pedig hanggal válaszolsz rájuk (iOS 27)."
   },
   "tiles": [
    {
@@ -36,7 +35,6 @@
     "fix": "A telefon a helyén marad: üzenetek, hívások és útvonalak hanggal, egyetlen gombbal az autó kijelzőjén."
    }
   ],
-  "how": "A Viavo egy nagy gomb az autó kijelzőjén. Felolvassa az üzeneteidet, elküldi a válaszaidat, telefonál és beállítja az útvonalat, mindezt hanggal, így a telefon a helyén marad, a szemed pedig az úton.",
   "more": "Mit mondanak a kutatások"
  },
  "page": {

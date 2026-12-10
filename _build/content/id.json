@@ -32,7 +32,6 @@
  },
  "bandSub": "Siri tidak bisa satu pun dari sembilan bahasa ini. Viavo bisa semuanya.",
  "say": "Bukan sekadar menjawab. Viavo langsung bertindak.",
- "sayLead": "Cukup satu tombol, dan Viavo mengurus rute, tempat singgah di jalan, musik, telepon, pesan, dan pertanyaan Anda dengan suara, jadi mata tetap fokus ke jalan.",
  "examples": [
   "Pulang, mampir isi bensin dulu",
   "Restoran enak di jalan",
@@ -44,12 +43,6 @@
   "Di rute Anda, sekitar sejam lagi: Rumah Makan Kincir Tua, bintang 4,7 dari 1.200 ulasan, buka sampai pukul 23.00. Pengunjung memuji gurame bakarnya. Mau saya tambahkan sebagai tempat singgah?",
   "Ini musik untuk di jalan: mix berkendara yang ceria, 40 lagu. Selamat menikmati perjalanan!",
   "Ada tiga obrolan baru. Sari bertanya apakah Anda sudah di rumah sebelum jam delapan. Tim memindahkan rapat besok ke jam sepuluh. Kakak Anda mengirim foto dari pantai. Mau membalas Sari?"
- ],
- "done": [
-  "Rute terbuka di aplikasi navigasi Anda",
-  "Rating, jam buka, dan ulasan, dibacakan",
-  "Diputar di Spotify atau Apple Music",
-  "Dengar intinya, diktekan balasan"
  ],
  "can": "Yang bisa dilakukan Viavo",
  "groups": [
@@ -112,70 +105,7 @@
    "Hingga enam perintah cepat buatan Anda sendiri"
   ]
  ],
- "works": "Bekerja dengan aplikasi Anda",
- "worksSub": "Aplikasi lain juga bisa dibuka, cukup sebut namanya.",
- "cats": {
-  "all": "Semua",
-  "nav": "Navigasi",
-  "music": "Musik",
-  "radio": "Radio",
-  "msg": "Pesan",
-  "home": "Rumah dan rencana"
- },
- "appNames": {
-  "Calendar": "Kalender",
-  "Reminders": "Pengingat"
- },
  "langsTitle": "32 bahasa, masing-masing dengan suara penutur asli",
- "legend": "Siri tidak bisa bahasa ini",
- "langNames": {
-  "sl": "Slovenia",
-  "ur": "Urdu",
-  "ar": "Arab",
-  "zh-hans": "Tionghoa (Sederhana)",
-  "zh-hant": "Tionghoa (Tradisional)",
-  "hr": "Kroasia",
-  "cs": "Ceko",
-  "nl": "Belanda",
-  "en": "Inggris",
-  "fr": "Prancis",
-  "de": "Jerman",
-  "el": "Yunani",
-  "he": "Ibrani",
-  "hi": "Hindi",
-  "hu": "Hungaria",
-  "id": "Indonesia",
-  "it": "Italia",
-  "ja": "Jepang",
-  "ko": "Korea",
-  "pl": "Polandia",
-  "pt": "Portugis",
-  "ro": "Rumania",
-  "ru": "Rusia",
-  "sr": "Serbia",
-  "sk": "Slovakia",
-  "es": "Spanyol",
-  "sv": "Swedia",
-  "th": "Thai",
-  "tr": "Turki",
-  "uk": "Ukraina",
-  "vi": "Vietnam"
- },
- "steps": "Tiga langkah, siap berangkat",
- "stepItems": [
-  [
-   "Dapatkan Viavo",
-   "Unduh dari App Store di iPhone Anda."
-  ],
-  [
-   "Hubungkan CarPlay",
-   "Viavo muncul di layar mobil Anda."
-  ],
-  [
-   "Tekan dan bicara",
-   "Satu tombol. Ucapkan seperti saat bicara dengan orang lain."
-  ]
- ],
  "faq": "Pertanyaan",
  "faqItems": [
   [
@@ -221,7 +151,6 @@
  ],
  "lPrivacy": "Kebijakan Privasi",
  "lMessages": "Cara Viavo menangani pesan Anda",
- "cta": "Satu tombol. Bahasa Anda. Beres.",
  "ctaSub": "Coba Viavo gratis.",
  "fPrivacy": "Privasi",
  "fTerms": "Ketentuan",
@@ -231,9 +160,7 @@
  "tm": "Apple, logo Apple, CarPlay, iPhone, dan Siri adalah merek dagang Apple Inc. App Store adalah merek layanan Apple Inc.",
  "badgeAlt": "Unduh di App Store",
  "scan": "Pindai dengan iPhone Anda",
- "getApp": "Dapatkan aplikasinya",
  "skip": "Langsung ke konten",
- "close": "Tutup",
  "whatsapp": {
   "title": "Bagaimana WhatsApp bekerja dengan Viavo?",
   "availability": "Berfungsi di iOS 27 atau lebih baru, lewat satu otomatisasi Viavo. Di versi iOS sebelumnya, pesan terbuka siap di ponsel dan Anda tinggal mengetuk Kirim.",

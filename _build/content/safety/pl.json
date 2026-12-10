@@ -25,8 +25,7 @@
   "chart": {
    "title": "Z telefonem w ręce ryzyko wypadku jest do 12 razy większe.",
    "sub": "Ile razy większe jest ryzyko wypadku w porównaniu z uważną jazdą:",
-   "fix": "Dzwonisz głosem, po imieniu, więc nie wybierasz numeru ręcznie. Wiadomości są czytane na głos, a Ty odpowiadasz na nie głosem (iOS 27).",
-   "handsfree": "W ponownej analizie tych samych danych, opublikowanej w 2019 roku, oddzielono trzymanie telefonu od rozmowy: sama rozmowa, czy to z telefonem w ręce, czy przez zestaw głośnomówiący, nie wiązała się z wyższym ryzykiem wypadku, natomiast trzymanie telefonu w ręce wiązało się z około dwukrotnie wyższym ryzykiem."
+   "fix": "Dzwonisz głosem, po imieniu, więc nie wybierasz numeru ręcznie. Wiadomości są czytane na głos, a Ty odpowiadasz na nie głosem (iOS 27)."
   },
   "tiles": [
    {
@@ -36,7 +35,6 @@
     "fix": "Telefon zostaje na miejscu: wiadomości, połączenia i trasy głosem, jednym przyciskiem na ekranie samochodu."
    }
   ],
-  "how": "Viavo to jeden duży przycisk na ekranie samochodu. Czyta Ci wiadomości na głos, a głosem wysyłasz odpowiedzi, dzwonisz i wyznaczasz trasę, więc telefon zostaje na miejscu, a wzrok na drodze.",
   "more": "Co mówią badania"
  },
  "page": {

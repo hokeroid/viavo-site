@@ -32,7 +32,6 @@
  },
  "bandSub": "Siri spreekt geen van deze negen talen. Viavo spreekt ze allemaal.",
  "say": "Viavo antwoordt niet alleen, maar regelt het ook.",
- "sayLead": "Eén druk op de knop en Viavo regelt je route, plekken onderweg, muziek, gesprekken en berichten, en beantwoordt je vragen hardop. Zo houd je je ogen op de weg.",
  "examples": [
   "Naar huis, met een tankstop",
   "Een goed restaurant onderweg",
@@ -44,12 +43,6 @@
   "Onderweg, over ongeveer een uur: Herberg De Oude Molen, 4,7 sterren op basis van 1.200 reviews, open tot 23.00 uur. Gasten zijn lovend over de gegrilde forel. Zal ik die als tussenstop toevoegen?",
   "Iets voor onderweg: een vrolijke mix voor in de auto, 40 nummers. Fijne rit!",
   "Drie nieuwe chats. Anna vraagt of je om acht uur thuis bent. Het team heeft de call van morgen naar tien uur verzet. Je broer heeft foto’s van de kust gestuurd. Wil je Anna antwoorden?"
- ],
- "done": [
-  "De route opent in je navigatie-app",
-  "Sterren, openingstijden en reviews, hardop",
-  "Speelt af in Spotify of Apple Music",
-  "Hoor de kern, dicteer een antwoord"
  ],
  "can": "Wat Viavo kan",
  "groups": [
@@ -112,70 +105,7 @@
    "Tot zes eigen snelle opdrachten"
   ]
  ],
- "works": "Werkt met je apps",
- "worksSub": "En andere apps opent Viavo gewoon op naam.",
- "cats": {
-  "all": "Alle",
-  "nav": "Navigatie",
-  "music": "Muziek",
-  "radio": "Radio",
-  "msg": "Berichten",
-  "home": "Thuis en planning"
- },
- "appNames": {
-  "Calendar": "Agenda",
-  "Reminders": "Herinneringen"
- },
  "langsTitle": "32 talen, elk met een moedertaalstem",
- "legend": "Siri spreekt deze taal niet",
- "langNames": {
-  "sl": "Sloveens",
-  "ur": "Urdu",
-  "ar": "Arabisch",
-  "zh-hans": "Chinees (vereenvoudigd)",
-  "zh-hant": "Chinees (traditioneel)",
-  "hr": "Kroatisch",
-  "cs": "Tsjechisch",
-  "nl": "Nederlands",
-  "en": "Engels",
-  "fr": "Frans",
-  "de": "Duits",
-  "el": "Grieks",
-  "he": "Hebreeuws",
-  "hi": "Hindi",
-  "hu": "Hongaars",
-  "id": "Indonesisch",
-  "it": "Italiaans",
-  "ja": "Japans",
-  "ko": "Koreaans",
-  "pl": "Pools",
-  "pt": "Portugees",
-  "ro": "Roemeens",
-  "ru": "Russisch",
-  "sr": "Servisch",
-  "sk": "Slowaaks",
-  "es": "Spaans",
-  "sv": "Zweeds",
-  "th": "Thai",
-  "tr": "Turks",
-  "uk": "Oekraïens",
-  "vi": "Vietnamees"
- },
- "steps": "In drie stappen op weg",
- "stepItems": [
-  [
-   "Installeer Viavo",
-   "Download de app uit de App Store op je iPhone."
-  ],
-  [
-   "Verbind met CarPlay",
-   "Viavo verschijnt op het scherm van je auto."
-  ],
-  [
-   "Druk en praat",
-   "Eén knop. Zeg het zoals je het tegen iemand zou zeggen."
-  ]
- ],
  "faq": "Vragen",
  "faqItems": [
   [
@@ -221,7 +151,6 @@
  ],
  "lPrivacy": "Privacybeleid",
  "lMessages": "Hoe Viavo met je berichten omgaat",
- "cta": "Eén knop. Jouw woorden. Geregeld.",
  "ctaSub": "Probeer Viavo gratis.",
  "fPrivacy": "Privacy",
  "fTerms": "Voorwaarden",
@@ -231,9 +160,7 @@
  "tm": "Apple, het Apple-logo, CarPlay, iPhone en Siri zijn handelsmerken van Apple Inc. App Store is een dienstmerk van Apple Inc.",
  "badgeAlt": "Download in de App Store",
  "scan": "Scan met je iPhone",
- "getApp": "Download de app",
  "skip": "Ga naar de inhoud",
- "close": "Sluit",
  "whatsapp": {
   "title": "Hoe werkt WhatsApp met Viavo?",
   "availability": "Werkt op iOS 27 of nieuwer, via één Viavo-automatisering. Op oudere iOS-versies opent het bericht kant-en-klaar op je telefoon en tik je alleen nog op Stuur.",

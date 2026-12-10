@@ -32,7 +32,6 @@
  },
  "bandSub": "Viavo lahko uporabljate v vseh teh jezikih.",
  "say": "Kaj lahko rečete v avtu?",
- "sayLead": "Izberite primer in si oglejte, kako Viavo odgovori ali izvede vašo zahtevo.",
  "examples": [
   "Pelji me domov, vmes se ustavi na bencinski črpalki",
   "Poišči dobro restavracijo na poti",
@@ -44,12 +43,6 @@
   "Ob poti je gostilna z oceno 4,7. Gostje priporočajo postrv. Jo dodam kot postanek?",
   "Predvajam izbor glasbe za na pot.",
   "Ana sprašuje, ali boš ob osmih doma. Ji želiš odgovoriti?"
- ],
- "done": [
-  "Pot se odpre v navigaciji",
-  "Ocene in odpiralni čas slišite na glas",
-  "Glasba se začne predvajati",
-  "Sporočilo poslušate in odgovor narekujete"
  ],
  "can": "Kaj zmore Viavo",
  "groups": [
@@ -106,67 +99,7 @@
    "Bližnjice za pogoste ukaze"
   ]
  ],
- "works": "Povezava z vašimi aplikacijami",
- "worksSub": "Odprete jih lahko tudi po imenu.",
- "cats": {
-  "all": "Vse",
-  "nav": "Navigacija",
-  "music": "Glasba",
-  "radio": "Radio",
-  "msg": "Sporočila",
-  "home": "Dom in opravila"
- },
- "appNames": {},
  "langsTitle": "32 jezikov, vsak z naravnim glasom",
- "legend": "Jeziki, ki jih Siri ne govori",
- "langNames": {
-  "ar": "arabščina",
-  "cs": "češčina",
-  "de": "nemščina",
-  "el": "grščina",
-  "en": "angleščina",
-  "es": "španščina",
-  "fr": "francoščina",
-  "he": "hebrejščina",
-  "hi": "hindijščina",
-  "hr": "hrvaščina",
-  "hu": "madžarščina",
-  "id": "indonezijščina",
-  "it": "italijanščina",
-  "ja": "japonščina",
-  "ko": "korejščina",
-  "nl": "nizozemščina",
-  "pl": "poljščina",
-  "pt": "portugalščina",
-  "ro": "romunščina",
-  "ru": "ruščina",
-  "sk": "slovaščina",
-  "sl": "slovenščina",
-  "sr": "srbščina",
-  "sv": "švedščina",
-  "th": "tajščina",
-  "tr": "turščina",
-  "uk": "ukrajinščina",
-  "ur": "urdujščina",
-  "vi": "vietnamščina",
-  "zh-hans": "poenostavljena kitajščina",
-  "zh-hant": "tradicionalna kitajščina"
- },
- "steps": "Prvi koraki",
- "stepItems": [
-  [
-   "Prenesite Viavo",
-   "Na iPhonu odprite App Store in namestite aplikacijo."
-  ],
-  [
-   "Povežite CarPlay",
-   "Na zaslonu avtomobila odprite Viavo."
-  ],
-  [
-   "Tapnite in povejte",
-   "Vprašajte tako, kot bi vprašali sopotnika."
-  ]
- ],
  "faq": "Pogosta vprašanja",
  "faqItems": [
   [
@@ -188,7 +121,6 @@
  ],
  "lPrivacy": "Pravilnik o zasebnosti (angleško)",
  "lMessages": "Kako Viavo ravna s sporočili (angleško)",
- "cta": "Preizkusite Viavo v avtu",
  "ctaSub": "Na iPhone namestite Viavo in ga odprite na zaslonu CarPlay.",
  "fPrivacy": "Zasebnost",
  "fTerms": "Pogoji uporabe",
@@ -198,9 +130,7 @@
  "tm": "Apple, CarPlay in iPhone so blagovne znamke družbe Apple Inc.",
  "badgeAlt": "Prenesite v trgovini App Store",
  "scan": "Skenirajte z iPhonom",
- "getApp": "Prenesite aplikacijo",
  "skip": "Preskoči na vsebino",
- "close": "Zapri",
  "whatsapp": {
   "title": "Kako WhatsApp deluje z aplikacijo Viavo?",
   "availability": "Za branje in pošiljanje z glasom potrebujete iOS 27 ali novejši in avtomatizacijo Viavo. V starejših različicah iOS pošiljanje pripravljenega sporočila dokončate na iPhonu.",
